@@ -1,0 +1,7 @@
+push171 white-room landing sound. All files are SELF-GENERATED in code for MojoMagicTV (numpy synthesis, seed 1046):
+no samples, no recordings, nothing downloaded. No third-party rights.
+44.1 kHz, 160 kbps MP3 + Vorbis OGG, two-pass loudnorm to -20 LUFS. Seamless loops.
+  mojo-landing_-_room-a-studio-hum     30 s  room bed: soft 60 Hz mains hum + quiet air handling (Mojo's pick A)
+  mojo-landing_-_tv-a-crt-lounge       32 s  TV montage bed: mellow retro synth loop through a small CRT speaker + faint static (Mojo's pick A)
+  mojo-landing_-_knob-detent           ~0.1 s rotary knob click (SFX bus, 0.8 x main)
+  mojo-landing_-_channel-static        0.9 s channel-change static burst on Enter (SFX bus)
