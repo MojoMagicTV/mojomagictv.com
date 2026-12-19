@@ -71,3 +71,12 @@ footer.foot .foot__merch:focus-visible { outline: 2px solid #f2c500; outline-off
   .detail:has(.rrx__btn) .rrx__btn { min-height: 44px; }
   .detail:has(.rrx__btn) a[href] { display: inline-flex; align-items: center; min-height: 40px; }
 }
+
+/* hotfix283: never show EDIT ME placeholders on live site */
+.bmap__edit,
+[data-editme],
+.bmap__empty,
+.btn--edit,
+a[href="#edit-me"] {
+  display: none !important;
+}
