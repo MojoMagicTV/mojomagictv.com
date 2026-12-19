@@ -1,0 +1,73 @@
+/* push282: pre-launch polish (YOS-2, ROB-1, footer Merch link restyle) */
+
+/* Footer Merch link: plain footer link, gold text only (Mojo: "match the size with the other links, only color in gold") */
+footer.foot button.foot__merch,
+footer.foot .foot__merch {
+  font: inherit;
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+  letter-spacing: normal;
+  text-transform: none;
+  vertical-align: baseline;
+  color: #e8c266;
+  background: transparent;
+  border: 0 none;
+  border-radius: 0;
+  padding: 0;
+  margin: 0;
+  box-shadow: none;
+  min-height: 0;
+  min-width: 0;
+  cursor: pointer;
+}
+footer.foot .foot__merch:hover,
+footer.foot .foot__merch:focus-visible {
+  color: #f6d77e;
+  background: transparent;
+  border-color: transparent;
+}
+footer.foot .foot__merch:focus-visible { outline: 2px solid #f2c500; outline-offset: 3px; box-shadow: none; }
+
+@media (max-width: 760px) {
+  /* Dr. Yoshi: name matches the 64 px mobile scale used by the other characters */
+  .detail.theme-yoshi .detail__name { font-size: 64px; }
+
+  /* the BUSHI + KaptainKJ badges and hanko stamp move to their own row under the bigger name so nothing is cut off */
+  .detail.theme-yoshi .detail__name { padding-bottom: 50px; }
+  .detail.theme-yoshi .detail__name .emc-badge { position: absolute; left: 0; top: auto; bottom: 0; margin: 0; }
+  .detail.theme-yoshi .detail__name .ys-kjbadge { position: absolute; left: 56px; top: auto; bottom: 0; margin: 0; }
+  .detail.theme-yoshi .detail__name:after { position: absolute; left: 108px; top: auto; bottom: 8px; margin: 0; }
+
+  /* Dr. Yoshi mobile touch targets (>= 40 px) */
+  .detail.theme-yoshi .detail__back { min-height: 44px; }
+  .detail.theme-yoshi .detail__links .btn,
+  .detail.theme-yoshi .detail__links a.btn { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; }
+  .detail.theme-yoshi .ys-kjbadge { width: 44px; height: 44px; }
+  .detail.theme-yoshi .world__link { display: inline-flex; align-items: center; min-height: 40px; padding-top: 6px; padding-bottom: 6px; }
+  .detail.theme-yoshi a[href] { display: inline-flex; align-items: center; min-height: 40px; }
+  .detail.theme-yoshi .m-dot--credit { min-width: 40px; min-height: 40px; }
+
+  /* Pose dots: keep the small dots visually, give each a >= 40 px touch box */
+  .detail.theme-yoshi .pose-dots { gap: 0; padding: 0 4px; align-items: center; }
+  .detail.theme-yoshi .pose-dot,
+  .detail.theme-yoshi .pose-dot[aria-current="true"] {
+    width: 40px; height: 40px; min-width: 40px; min-height: 40px;
+    background-color: transparent;
+    background-image: radial-gradient(circle at 50% 50%, #ece4d657 0 4.5px, transparent 5px);
+    background-repeat: no-repeat;
+  }
+  .detail.theme-yoshi .pose-dot:hover { background-color: transparent; background-image: radial-gradient(circle at 50% 50%, #ece4d69e 0 4.5px, transparent 5px); }
+  .detail.theme-yoshi .pose-dot[aria-current="true"] {
+    width: 44px; min-width: 44px;
+    background-image: linear-gradient(color-mix(in srgb, var(--c, #d8c9a8) 62%, #e8e0d2), color-mix(in srgb, var(--c, #d8c9a8) 62%, #e8e0d2));
+    background-size: 24px 9px; background-position: 50% 50%; background-repeat: no-repeat;
+    border-radius: 999px;
+  }
+
+  /* RobRun mobile touch targets */
+  .detail:has(.rrx__btn) .detail__back { min-height: 44px; }
+  .detail:has(.rrx__btn) .rrx__btn { min-height: 44px; }
+  .detail:has(.rrx__btn) a[href] { display: inline-flex; align-items: center; min-height: 40px; }
+}

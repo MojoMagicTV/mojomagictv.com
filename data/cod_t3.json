@@ -1,0 +1,40 @@
+{
+ "_readme": "CoD Tourney 3 · The Bot and The Beast: Special Duos (Jul 2022): clip hub (batch 31, scripts/build_hubs_31.py). One object per post; add more any time. thumb = local file in /public; watch = canonical URL(s) opening in a new tab. All links are MojoMagicTV's own posts.",
+ "updated": "2026-10-31",
+ "title": "CoD Tourney 3 · The Bot and The Beast: Special Duos (Jul 2022)",
+ "items": [
+  {
+   "id": "igCgC8FtZlvjH",
+   "kind": "Instagram",
+   "title": "The Bot and The Beast: Special Duos Tournament (title card, game logo cropped out)",
+   "date": "2022-07-15",
+   "vertical": false,
+   "watch": {
+    "instagram": "https://www.instagram.com/p/CgC8FtZlvjH/"
+   },
+   "thumb": "/hub/cod/igCgC8FtZlvjH.webp"
+  },
+  {
+   "id": "igCgC8Mp8FIsp",
+   "kind": "Instagram",
+   "title": "Are you a BOT? Tag a BEAST to carry you",
+   "date": "2022-07-15",
+   "vertical": false,
+   "watch": {
+    "instagram": "https://www.instagram.com/p/CgC8Mp8FIsp/"
+   },
+   "thumb": "/hub/cod/igCgC8Mp8FIsp.webp"
+  },
+  {
+   "id": "igCgC8CuVlZvK",
+   "kind": "Instagram",
+   "title": "Are you a BEAST? Tag a BOT to carry",
+   "date": "2022-07-15",
+   "vertical": false,
+   "watch": {
+    "instagram": "https://www.instagram.com/p/CgC8CuVlZvK/"
+   },
+   "thumb": "/hub/cod/igCgC8CuVlZvK.webp"
+  }
+ ]
+}

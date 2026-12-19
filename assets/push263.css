@@ -1,0 +1,7 @@
+/* push263 (MOJ-119): Off Camera title padding. OFF CAMERA sat 1px from the left edge and 7px from the top of
+   .offov__win; give it comfortable left + top padding, aligned with the Professional card / shelf content below,
+   and keep it clear of the top-right X. */
+.offpage.offov .offcam--page > .offcam__head { box-sizing: border-box; padding: 22px 72px 0 26px; }
+@media (max-width: 760px) {
+  .offpage.offov .offcam--page > .offcam__head { padding: 12px 56px 0 16px; }
+}

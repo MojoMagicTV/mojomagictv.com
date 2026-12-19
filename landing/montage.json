@@ -1,0 +1,30 @@
+{
+ "_note": "t929u DRAFT: single approved REV2 montage (Mojo approved t929u). Source/provenance: /workspace/landing_montage_907/rev2/clips.json. cuts = montage_in times of shots 2..16 (for restrained static on cuts). Sound: only 7.0 s of no-music ARC dialogue (see sound-rights.md).",
+ "clips": [
+  {
+   "src": "./media/montage_960x720.mp4",
+   "poster": "./media/poster.jpg",
+   "title": "REV2 channel montage",
+   "source": "/workspace/landing_montage_907/rev2/clips.json",
+   "loop": true,
+   "duration": 42.4,
+   "cuts": [
+    2.8,
+    5.4,
+    8.2,
+    10.8,
+    13.6,
+    17.2,
+    19.6,
+    22.2,
+    24.6,
+    27.2,
+    29.4,
+    32.2,
+    34.4,
+    36.6,
+    40.0
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "_readme": "Game Shows · Tournaments: clip hub (batch 43, scripts/build_hubs_43_host.py). All links are MojoMagicTV's own posts; views as shown on the platform on 2026-10-31.",
+ "updated": "2026-10-31",
+ "title": "Game Shows · Tournaments",
+ "items": [
+  {
+   "views": 9,
+   "id": "ReliableFamousMarjoramPanicVis",
+   "kind": "Twitch clip",
+   "title": "Demon VS Demon: 1 v 1 KillRace Tournament, co-hosted with Pleepy",
+   "date": "2022-06-18",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/ReliableFamousMarjoramPanicVis-ScMQfsmFyVRe5xXg"
+   },
+   "desc": "Clipped live from the tournament stream.",
+   "thumb": "/hub/host/ReliableFamousMarjoramPanicVis.webp",
+   "vertical": false
+  }
+ ]
+}

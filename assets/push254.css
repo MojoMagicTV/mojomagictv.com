@@ -1,0 +1,33 @@
+/* push254 */
+/* Almazrah face idle dropout: the az-hole mask cuts his head out of the hero <img> while a face
+   movement plays, and the WebGL canvas on top is the only thing showing his face then. If that
+   canvas is not painted (drawing buffer dropped / context hiccup), the hole shows the background
+   as an empty head silhouette. Keep the hero face underneath: the canvas draws the same pixels
+   over it, so the movement looks the same, and a blank canvas can no longer erase his face. */
+html:not(.motion-off) .detail:not(.is-swapping) .detail__art.az-hole .detail__img {
+  -webkit-mask-image: linear-gradient(#000 84%, #0000 100%);
+  mask-image: linear-gradient(#000 84%, #0000 100%);
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+  -webkit-mask-position: 0 0;
+  mask-position: 0 0;
+  -webkit-mask-composite: source-over;
+  mask-composite: add;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+}
+
+/* smokeyfromttv shoutout card on #/almazrah/view (same panel look as "Officer on duty") */
+.amx__shout254 { display: grid; grid-template-columns: minmax(0, 190px) minmax(0, 1fr); align-items: center; gap: 18px;
+  margin: 0 0 18px; padding: 12px; background: #00000040; border: 1px solid #ffffff12; border-radius: 10px;
+  color: inherit; text-decoration: none; transition: border-color .2s, background .2s; }
+.amx__shout254:hover, .amx__shout254:focus-visible { border-color: #b9a35a88; background: #0006; }
+.amx__shout254:focus-visible { outline: 2px solid #f2c50073; outline-offset: 2px; }
+.amx__shout254 img { display: block; width: 100%; height: auto; border-radius: 6px; box-shadow: 0 8px 22px #00000073; }
+.amx__shout254 .amx__shout254-k { display: block; letter-spacing: .22em; text-transform: uppercase; color: #a8b3a0; margin-bottom: 6px; font-size: 10px; }
+.amx__shout254 .amx__shout254-t { display: block; color: #f1ece2; font: 400 clamp(26px, 2.4vw, 34px)/1 Bebas Neue, Impact, sans-serif; letter-spacing: .04em; margin-bottom: 6px; }
+.amx__shout254 .amx__shout254-d { display: block; color: #d0cbc1; font-size: 13px; line-height: 1.45; }
+.amx__shout254 .amx__shout254-l { display: inline-block; margin-top: 10px; color: #e9dcb0; font-size: 12px; letter-spacing: .06em; }
+@media (max-width: 760px) {
+  .amx__shout254 { grid-template-columns: minmax(0, 132px) minmax(0, 1fr); gap: 12px; padding: 10px; }
+}

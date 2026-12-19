@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="360" viewBox="0 0 1600 360" preserveAspectRatio="xMidYMax slice">
+<defs><filter id="b" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".018 .05" numOctaves="3" seed="7"/><feDisplacementMap in="SourceGraphic" scale="14"/></filter>
+<linearGradient id="m" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#04110f" stop-opacity="1"/><stop offset=".75" stop-color="#07181a" stop-opacity=".55"/><stop offset="1" stop-color="#07181a" stop-opacity="0"/></linearGradient>
+<linearGradient id="r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#07181a" stop-opacity=".7"/><stop offset="1" stop-color="#07181a" stop-opacity="0"/></linearGradient></defs>
+<g filter="url(#b)">
+<path d="M0 330 C180 300 300 310 420 286 C520 268 560 262 640 214 C700 176 740 128 790 92 L842 92 C880 124 930 176 990 214 C1070 262 1130 272 1230 290 C1360 312 1460 300 1600 320 L1600 360 L0 360 Z" fill="url(#m)"/>
+<path d="M790 92 L842 92 C858 106 872 120 888 136 C870 130 862 146 846 134 C832 150 820 132 806 146 C796 134 780 142 768 132 C774 118 782 104 790 92 Z" fill="#d9e4de" fill-opacity=".26"/>
+<path d="M0 352 C220 320 380 336 560 318 C760 298 980 330 1200 314 C1380 302 1500 322 1600 312 L1600 360 L0 360 Z" fill="url(#r)"/>
+</g>
+<g transform="translate(150,226) scale(.9)" fill="#7e3a31" fill-opacity=".5" filter="url(#b)">
+<path d="M-62 0 C-30 8 30 8 62 0 L66 -10 C30 -2 -30 -2 -66 -10 Z"/><rect x="-50" y="14" width="100" height="7"/>
+<rect x="-40" y="4" width="8" height="120"/><rect x="32" y="4" width="8" height="120"/><rect x="-4" y="6" width="8" height="10"/>
+</g></svg>

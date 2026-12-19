@@ -1,0 +1,84 @@
+﻿/* push270: Habibi swipe shield, Tarkov mobile tile framing, mobile hero portrait pass, 18+ notice & PII hint */
+
+/* 1. Habibi face toy & interactive surfaces: prevent browser pan/swipe interference */
+canvas.hb-elastic,
+.hb-elastic {
+  touch-action: none !important;
+}
+
+/* 2. Mobile expanded Character Select tiles (<=760px; desktop untouched) */
+@media (width <= 760px) {
+  /* Tarkov: tarkov.webp has 38.7% transparent top padding; lift so helmet/face sit cleanly above text */
+  #card-tarkov.is-active .card__art {
+    height: 156% !important;
+    top: -46% !important;
+    bottom: auto !important;
+  }
+
+  /* 3. Mobile hero portraits across Game Shows, Sgt. Mojo, and all character/view pages */
+  .detail__portrait {
+    overflow-x: clip;
+    overflow-y: hidden;
+  }
+  .detail__art {
+    inset: 44px 0 0;
+  }
+  .detail__img:not(.pose--photo) {
+    height: calc(104% * var(--fs, 1));
+  }
+  /* Game Shows: host_bw.webp has 31.3% transparent bottom padding */
+  .detail.theme-host .detail__img:not(.pose--photo) {
+    height: 142% !important;
+    bottom: -142px !important;
+    -webkit-mask-image: linear-gradient(#000 56%, #0000 69%) !important;
+    mask-image: linear-gradient(#000 56%, #0000 69%) !important;
+  }
+  /* Sgt. Mojo: robrun_police_v3c.webp has 27.2% transparent bottom padding and 97% width fill */
+  .detail.theme-robrun .detail__img:not(.pose--photo) {
+    height: min(130%, calc(100vw * 1.1428)) !important;
+    bottom: -112px !important;
+    -webkit-mask-image: linear-gradient(#000 59%, #0000 73%) !important;
+    mask-image: linear-gradient(#000 59%, #0000 73%) !important;
+  }
+  /* Tarkov: tarkov_detail.webp has 11.5% top + 9.7% bottom transparent padding */
+  .detail.theme-tarkov .detail__img:not(.pose--photo) {
+    height: min(118%, calc(100vw * 1.1428)) !important;
+    bottom: -38px !important;
+  }
+  /* ARC Raiders (13% top pad) & MojoSCARS (14% top pad) */
+  .detail.theme-arc .detail__img:not(.pose--photo),
+  .detail.theme-mojoscars .detail__img:not(.pose--photo) {
+    height: 115% !important;
+    bottom: -8px !important;
+  }
+  .p270-mature[data-p270-loc="foot"] {
+    padding-bottom: 58px;
+  }
+}
+
+/* 4. Legal lightweight Mature Audience (18+) footer notice & leaderboard PII hint */
+.p270-mature {
+  margin: 12px auto 18px;
+  max-width: 680px;
+  padding: 0 18px;
+  font-size: 11px;
+  line-height: 1.5;
+  color: rgba(216, 212, 203, 0.56);
+  text-align: center;
+  letter-spacing: 0.01em;
+}
+.detail__content .p270-mature {
+  margin: 28px 0 8px;
+  padding: 14px 0 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  text-align: left;
+  max-width: 560px;
+}
+.p270-pii-hint {
+  margin: 6px 0 10px;
+  font-size: 11px;
+  line-height: 1.4;
+  color: rgba(235, 232, 224, 0.68);
+  letter-spacing: 0.01em;
+}
+

@@ -1,0 +1,43 @@
+{
+ "_readme": "Habibi · Fatima + Wives: clip hub (batch 31, scripts/build_hubs_31.py). One object per post; add more any time. thumb = local file in /public; watch = canonical URL(s) opening in a new tab. All links are MojoMagicTV's own posts.",
+ "updated": "2026-10-31",
+ "title": "Habibi · Fatima + Wives",
+ "items": [
+  {
+   "views": 278,
+   "id": "CovertConsiderateYogurtRickroll",
+   "kind": "Twitch clip",
+   "title": "Judge Fudge Tries Fatima's Garbanzo",
+   "date": "2023-10-01",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/CovertConsiderateYogurtRickroll-9l1UpccsnFd4atjC"
+   },
+   "thumb": "/hub/habibi/CovertConsiderateYogurtRickroll.webp",
+   "vertical": false
+  },
+  {
+   "views": 27,
+   "id": "ClearObliviousTraySmoocherZ",
+   "kind": "Twitch clip",
+   "title": "Hobo Habibi Loses His Fatima on Christmas Eve (Remix)",
+   "date": "2022-12-24",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/ClearObliviousTraySmoocherZ-vQA43W05PmBCFRuk"
+   },
+   "thumb": "/hub/habibi/ClearObliviousTraySmoocherZ.webp",
+   "vertical": false
+  },
+  {
+   "views": 5,
+   "id": "FamousFlaccidLarkDancingBanana",
+   "kind": "Twitch clip",
+   "title": "Don't wait up Fatima",
+   "date": "2023-09-20",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/FamousFlaccidLarkDancingBanana-9Ekud7nGRKIPQy6s"
+   },
+   "thumb": "/hub/habibi/FamousFlaccidLarkDancingBanana.webp",
+   "vertical": false
+  }
+ ]
+}

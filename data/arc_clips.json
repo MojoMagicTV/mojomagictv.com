@@ -1,0 +1,177 @@
+{
+ "_readme": "ARC Raiders · latest clips & posts (draft t1002/t1003, scripts/refresh_arc_clips.py). Newest first. VERTICAL items with a vertical thumbnail only (YouTube Shorts / portrait posts). Landscape videos and Twitch landscape-stream clips are omitted. Every link is a MojoMagicTV post (YouTube @mojomagictv, X @MoJoMagicTV1). Views as shown on the platform on 2026-11-13. Refresh this file with the script; do not fetch APIs from the browser.",
+ "updated": "2026-11-13",
+ "title": "ARC Raiders · latest clips & posts",
+ "items": [
+  {
+   "id": "Sasyslius-Y",
+   "kind": "Short",
+   "title": "Care Bear Lobbies, Many Plot Twists… I Was the Guy Shooting Them",
+   "date": "2026-11-10",
+   "views": 1282,
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=Sasyslius-Y"
+   },
+   "thumb": "/hub/arc/Sasyslius-Y_v.webp",
+   "vertical": true,
+   "width": 1080,
+   "height": 1920,
+   "source": "youtube"
+  },
+  {
+   "id": "s3S7WNMdano",
+   "kind": "Short",
+   "title": "Whips, Chokers, Paddles, We Got Them",
+   "date": "2026-11-08",
+   "views": 422,
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=s3S7WNMdano"
+   },
+   "thumb": "/hub/arc/s3S7WNMdano_v.webp",
+   "vertical": true,
+   "width": 1080,
+   "height": 1920,
+   "source": "youtube"
+  },
+  {
+   "id": "JSjB1_SPS88",
+   "kind": "Short",
+   "title": "You got a defib, homie?",
+   "date": "2026-11-03",
+   "views": 2441,
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=JSjB1_SPS88",
+    "x": "https://x.com/i/status/2117437902657556765"
+   },
+   "thumb": "/hub/arc/JSjB1_SPS88_v.webp",
+   "vertical": true,
+   "width": 1080,
+   "height": 1920,
+   "source": "youtube"
+  },
+  {
+   "id": "nG4pY-0KBlo",
+   "kind": "Short",
+   "title": "ARC Raiders Snap Hook Play Got Him Mad",
+   "date": "2026-01-24",
+   "views": 2803,
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=nG4pY-0KBlo",
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/RelatedHardAlpacaFunRun-65D5LembSDxOqRRW"
+   },
+   "thumb": "/hub/arc/nG4pY-0KBlo_v.webp",
+   "vertical": true,
+   "width": 720,
+   "height": 1280,
+   "source": "youtube"
+  },
+  {
+   "id": "ztUnN-R2oYs",
+   "kind": "Short",
+   "title": "Easy Way to Get FREE LOOT in ARC Raiders! #arcraiders",
+   "date": "2025-11-15",
+   "views": 879,
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=ztUnN-R2oYs",
+    "instagram": "https://www.instagram.com/p/DRFreHkCAvs/"
+   },
+   "thumb": "/hub/arc/ztUnN-R2oYs_v.webp",
+   "vertical": true,
+   "width": 1080,
+   "height": 1920,
+   "source": "youtube"
+  },
+  {
+   "id": "00wfLpP5ohA",
+   "kind": "Short",
+   "title": "ARC Raiders PVP: F YOUR QUEST, LET'S FIGHT!!",
+   "date": "2025-11-14",
+   "views": 939,
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=00wfLpP5ohA"
+   },
+   "thumb": "/hub/arc/00wfLpP5ohA_v.webp",
+   "vertical": true,
+   "width": 1080,
+   "height": 1920,
+   "source": "youtube"
+  },
+  {
+   "id": "x1988365113116815798",
+   "kind": "X post",
+   "title": "Come watch me LIVE on ARC Raiders being Friendly...",
+   "date": "2025-11-11",
+   "watch": {
+    "x": "https://x.com/i/status/1988365113116815798"
+   },
+   "thumb": "/hub/arc/x1988365113116815798.webp",
+   "vertical": true,
+   "width": 1080,
+   "height": 1920,
+   "source": "x"
+  },
+  {
+   "id": "2DXyV36pbWw",
+   "kind": "Short",
+   "title": "ARC Raiders Karma is Real",
+   "date": "2025-11-11",
+   "views": 1034,
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=2DXyV36pbWw"
+   },
+   "thumb": "/hub/arc/2DXyV36pbWw_v.webp",
+   "vertical": true,
+   "width": 1080,
+   "height": 1920,
+   "source": "youtube"
+  },
+  {
+   "id": "4pS4-VqtNvk",
+   "kind": "Short",
+   "title": "Arc Raiders Fighting for First",
+   "date": "2025-11-05",
+   "views": 896,
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=4pS4-VqtNvk"
+   },
+   "thumb": "/hub/arc/4pS4-VqtNvk_v.webp",
+   "vertical": true,
+   "width": 720,
+   "height": 1280,
+   "source": "youtube"
+  },
+  {
+   "id": "-zIoSPK7zY4",
+   "kind": "Short",
+   "title": "Met my new BEST friend in ARC Raiders, then he SHOT ME! #arcraiders #shorts #funnymonents",
+   "date": "2025-10-20",
+   "views": 1597,
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=-zIoSPK7zY4",
+    "x": "https://x.com/i/status/1980363178107433227"
+   },
+   "thumb": "/hub/arc/-zIoSPK7zY4.webp",
+   "vertical": true,
+   "width": 1080,
+   "height": 1920,
+   "source": "youtube"
+  },
+  {
+   "id": "nUktqrpDAJw",
+   "kind": "Short",
+   "title": "We leave no man behind.. unless they didn't have a mic #arcraiders",
+   "date": "2025-10-19",
+   "views": 2164,
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=nUktqrpDAJw",
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/RelentlessBrightAmazonYee-Y3xvIsqkaUa8c7W3",
+    "x": "https://x.com/i/status/1980030808950751625"
+   },
+   "thumb": "/hub/arc/nUktqrpDAJw_v.webp",
+   "vertical": true,
+   "width": 720,
+   "height": 1280,
+   "source": "youtube"
+  }
+ ]
+}

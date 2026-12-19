@@ -1,0 +1,43 @@
+{
+ "_readme": "Game Shows · eDate: clip hub (batch 43, scripts/build_hubs_43_host.py). All links are MojoMagicTV's own posts; views as shown on the platform on 2026-10-31.",
+ "updated": "2026-10-31",
+ "title": "Game Shows · eDate",
+ "items": [
+  {
+   "views": 695,
+   "id": "LovelyAssiduousWrenAMPTropPunch",
+   "kind": "Twitch clip",
+   "title": "Shirtless Grandpa makes an appearance during eDate",
+   "date": "2023-09-15",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/LovelyAssiduousWrenAMPTropPunch-qNZ4fTqdWt5Kn9r5"
+   },
+   "thumb": "/hub/host/LovelyAssiduousWrenAMPTropPunch.webp",
+   "vertical": false
+  },
+  {
+   "id": "rtmvXRlotrk",
+   "kind": "Short",
+   "title": "eDate would only follow me if I UwU",
+   "date": "2023-09-03",
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=rtmvXRlotrk"
+   },
+   "views": 158,
+   "vertical": false,
+   "thumb": "/hub/host/rtmvXRlotrk.webp"
+  },
+  {
+   "views": 51,
+   "id": "YummyBumblingYogurtDoritosChip",
+   "kind": "Twitch clip",
+   "title": "Do you eat? (eDate)",
+   "date": "2024-07-12",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/YummyBumblingYogurtDoritosChip-4le1Ni89_D-x-Lbz"
+   },
+   "thumb": "/hub/host/YummyBumblingYogurtDoritosChip.webp",
+   "vertical": false
+  }
+ ]
+}

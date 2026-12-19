@@ -1,0 +1,486 @@
+{
+ "_readme": "Dr. Yoshi + Dr. Tripp content hub. One object per clip; add more any time. kind: 'Stream VOD' | 'Video' | 'Short'. thumb = local file in /public. watch = canonical URLs (opens in a new tab). tags: 'yoshi' and/or 'tripp'. Titles are cleaned (server names and hashtags removed).",
+ "updated": "2026-10-31",
+ "items": [
+  {
+   "id": "ISnkbwg4ILE",
+   "kind": "Stream VOD",
+   "title": "#1 Arc Raider On My Block, then Dr. Yoshi Takes the Stage (RDR2 RP)",
+   "thumb": "/hub/yoshi_tripp/ISnkbwg4ILE.webp",
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=ISnkbwg4ILE"
+   },
+   "tags": [
+    "yoshi"
+   ]
+  },
+  {
+   "id": "nY0tMO7rKhM",
+   "kind": "Stream VOD",
+   "title": "Battlefield BR, then Dr. Yoshi Joins the Day of the Dead",
+   "thumb": "/hub/yoshi_tripp/nY0tMO7rKhM.webp",
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=nY0tMO7rKhM"
+   },
+   "tags": [
+    "yoshi"
+   ]
+  },
+  {
+   "id": "WzJmzpXhyRI",
+   "kind": "Stream VOD",
+   "title": "Arc Raiders Last Playtest Day, then Dr. Yoshi Takes the Stage 武士",
+   "thumb": "/hub/yoshi_tripp/WzJmzpXhyRI.webp",
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=WzJmzpXhyRI"
+   },
+   "tags": [
+    "yoshi"
+   ]
+  },
+  {
+   "id": "g0MIRbTkRUs",
+   "kind": "Stream VOD",
+   "title": "Ghost of Dr. Yoshi Vol. II",
+   "thumb": "/hub/yoshi_tripp/g0MIRbTkRUs.webp",
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=g0MIRbTkRUs"
+   },
+   "tags": [
+    "yoshi"
+   ]
+  },
+  {
+   "id": "6y44l3_yCNw",
+   "kind": "Stream VOD",
+   "title": "Ghost of Dr. Yoshi ヨッシーの幽霊",
+   "thumb": "/hub/yoshi_tripp/6y44l3_yCNw.webp",
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=6y44l3_yCNw"
+   },
+   "tags": [
+    "yoshi"
+   ]
+  },
+  {
+   "id": "wt4bQP3bTuI",
+   "kind": "Stream VOD",
+   "title": "Bushi Bushi Dr. Yoshi 🇯🇵",
+   "thumb": "/hub/yoshi_tripp/wt4bQP3bTuI.webp",
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=wt4bQP3bTuI"
+   },
+   "tags": [
+    "yoshi"
+   ]
+  },
+  {
+   "id": "5OQ6DBeA6Y8",
+   "kind": "Stream VOD",
+   "title": "Bojo Out West / Dr. Yoshi in the Wild West",
+   "thumb": "/hub/yoshi_tripp/5OQ6DBeA6Y8.webp",
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=5OQ6DBeA6Y8"
+   },
+   "tags": [
+    "yoshi"
+   ]
+  },
+  {
+   "id": "4pCKePECf_8",
+   "kind": "Stream VOD",
+   "title": "Bojo Out West / Dr. Yoshi in the Wild West",
+   "thumb": "/hub/yoshi_tripp/4pCKePECf_8.webp",
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=4pCKePECf_8"
+   },
+   "tags": [
+    "yoshi"
+   ]
+  },
+  {
+   "id": "QUyYiLif_uQ",
+   "kind": "Stream VOD",
+   "title": "Bojo Out West / Dr. Yoshi in the Wild West",
+   "thumb": "/hub/yoshi_tripp/QUyYiLif_uQ.webp",
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=QUyYiLif_uQ"
+   },
+   "tags": [
+    "yoshi"
+   ]
+  },
+  {
+   "id": "QMpjAz59Fw8",
+   "kind": "Stream VOD",
+   "title": "Bojo Out West / Dr. Yoshi in the Wild West",
+   "thumb": "/hub/yoshi_tripp/QMpjAz59Fw8.webp",
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=QMpjAz59Fw8"
+   },
+   "tags": [
+    "yoshi"
+   ]
+  },
+  {
+   "id": "EsnI3zXFg-M",
+   "kind": "Stream VOD",
+   "title": "Dr. Yoshi in the Wild West",
+   "thumb": "/hub/yoshi_tripp/EsnI3zXFg-M.webp",
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=EsnI3zXFg-M"
+   },
+   "tags": [
+    "yoshi"
+   ]
+  },
+  {
+   "id": "F1UxOrkx_Pc",
+   "kind": "Stream VOD",
+   "title": "Wild West RP Drama Comedy: Bojo / Yoshi 🇯🇵",
+   "thumb": "/hub/yoshi_tripp/F1UxOrkx_Pc.webp",
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=F1UxOrkx_Pc"
+   },
+   "tags": [
+    "yoshi"
+   ]
+  },
+  {
+   "id": "mC_kKbgzWq4",
+   "kind": "Stream VOD",
+   "title": "Wild West RP Drama Comedy: Dr. Yoshi 🇯🇵",
+   "thumb": "/hub/yoshi_tripp/mC_kKbgzWq4.webp",
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=mC_kKbgzWq4"
+   },
+   "tags": [
+    "yoshi"
+   ]
+  },
+  {
+   "id": "VV8ktFV513c",
+   "kind": "Stream VOD",
+   "title": "Wild West RP Drama Comedy: Dr. Yoshi",
+   "thumb": "/hub/yoshi_tripp/VV8ktFV513c.webp",
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=VV8ktFV513c"
+   },
+   "tags": [
+    "yoshi"
+   ]
+  },
+  {
+   "id": "EGlk444QBjU",
+   "kind": "Stream VOD",
+   "title": "Wild West RP Drama Comedy: Dr. Yoshi",
+   "thumb": "/hub/yoshi_tripp/EGlk444QBjU.webp",
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=EGlk444QBjU"
+   },
+   "tags": [
+    "yoshi"
+   ]
+  },
+  {
+   "id": "UR44tVP1QaE",
+   "kind": "Video",
+   "title": "Patty vs. Dr. Yoshi: Language Barriers",
+   "thumb": "/hub/yoshi_tripp/UR44tVP1QaE.webp",
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=UR44tVP1QaE"
+   },
+   "tags": [
+    "yoshi"
+   ]
+  },
+  {
+   "id": "dULgi0M9flA",
+   "kind": "Video",
+   "title": "Dr. Nagayoshi Meets Patty Lawless わが",
+   "thumb": "/hub/yoshi_tripp/dULgi0M9flA.webp",
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=dULgi0M9flA"
+   },
+   "tags": [
+    "yoshi"
+   ]
+  },
+  {
+   "id": "_8Ejbj9qVRw",
+   "kind": "Short",
+   "title": "How Do You Kill a Demon? 🎃 Dr. Yoshi Finds Out",
+   "thumb": "/hub/yoshi_tripp/_8Ejbj9qVRw.webp",
+   "watch": {
+    "youtube": "https://www.youtube.com/shorts/_8Ejbj9qVRw",
+    "tiktok": "https://www.tiktok.com/@mojomagictv/video/7702599466779561230"
+   },
+   "tags": [
+    "yoshi"
+   ]
+  },
+  {
+   "id": "5KKiVqC8UIA",
+   "kind": "Short",
+   "title": "Dr. Yoshi Renames the Gunsmith",
+   "thumb": "/hub/yoshi_tripp/5KKiVqC8UIA.webp",
+   "watch": {
+    "youtube": "https://www.youtube.com/shorts/5KKiVqC8UIA",
+    "tiktok": "https://www.tiktok.com/@mojomagictv/video/7701849520925166861"
+   },
+   "tags": [
+    "yoshi"
+   ]
+  },
+  {
+   "id": "0R0h-5-4qwM",
+   "kind": "Short",
+   "title": "Tripp and Yoshi Make a Wild West Kinda Bet!",
+   "thumb": "/hub/yoshi_tripp/0R0h-5-4qwM.webp",
+   "watch": {
+    "youtube": "https://www.youtube.com/shorts/0R0h-5-4qwM",
+    "tiktok": "https://www.tiktok.com/@mojomagictv/video/7566752486191598862"
+   },
+   "tags": [
+    "yoshi",
+    "tripp"
+   ],
+   "note": "with Dr. Tripp's player (another creator)"
+  },
+  {
+   "id": "o3PmugLQI4s",
+   "kind": "Short",
+   "title": "Dr. Tripp Performs a New Dance, \"A Doctor Thing\". Dr. Yoshi Has Questions!",
+   "thumb": "/hub/yoshi_tripp/o3PmugLQI4s.webp",
+   "watch": {
+    "youtube": "https://www.youtube.com/shorts/o3PmugLQI4s",
+    "tiktok": "https://www.tiktok.com/@mojomagictv/video/7566309912251256078"
+   },
+   "tags": [
+    "yoshi",
+    "tripp"
+   ],
+   "note": "with Dr. Tripp's player (another creator)"
+  },
+  {
+   "id": "rl13W8uWOag",
+   "kind": "Short",
+   "title": "Dr. Yoshi's Ranch Trolling with Spooky Sound Effects 🎃",
+   "thumb": "/hub/yoshi_tripp/rl13W8uWOag.webp",
+   "watch": {
+    "youtube": "https://www.youtube.com/shorts/rl13W8uWOag",
+    "tiktok": "https://www.tiktok.com/@mojomagictv/video/7565206063327350029"
+   },
+   "tags": [
+    "yoshi"
+   ]
+  },
+  {
+   "id": "WEh34gR9XNQ",
+   "kind": "Short",
+   "title": "Dr. Yoshi Creates a Hostile Work Environment on the Ranch",
+   "thumb": "/hub/yoshi_tripp/WEh34gR9XNQ.webp",
+   "watch": {
+    "youtube": "https://www.youtube.com/shorts/WEh34gR9XNQ",
+    "tiktok": "https://www.tiktok.com/@mojomagictv/video/7559718832227618061"
+   },
+   "tags": [
+    "yoshi"
+   ]
+  },
+  {
+   "id": "QE1niIYdOrI",
+   "kind": "Short",
+   "title": "Dr. Yoshi Meets American Ranch Life Pt. 4: A Thankful Fella",
+   "thumb": "/hub/yoshi_tripp/QE1niIYdOrI.webp",
+   "watch": {
+    "youtube": "https://www.youtube.com/shorts/QE1niIYdOrI",
+    "tiktok": "https://www.tiktok.com/@mojomagictv/video/7558219651184938254"
+   },
+   "tags": [
+    "yoshi"
+   ]
+  },
+  {
+   "id": "xcEV8IEX8cU",
+   "kind": "Short",
+   "title": "Dr. Yoshi Meets American Ranch Life Pt. 3: Katana",
+   "thumb": "/hub/yoshi_tripp/xcEV8IEX8cU.webp",
+   "watch": {
+    "youtube": "https://www.youtube.com/shorts/xcEV8IEX8cU",
+    "tiktok": "https://www.tiktok.com/@mojomagictv/video/7557516337145220407"
+   },
+   "tags": [
+    "yoshi"
+   ]
+  },
+  {
+   "id": "p9iY-TKCXPg",
+   "kind": "Short",
+   "title": "Dr. Yoshi Meets American Ranch Life Pt. 2: Toyota",
+   "thumb": "/hub/yoshi_tripp/p9iY-TKCXPg.webp",
+   "watch": {
+    "youtube": "https://www.youtube.com/shorts/p9iY-TKCXPg",
+    "tiktok": "https://www.tiktok.com/@mojomagictv/video/7556953101068930359"
+   },
+   "tags": [
+    "yoshi"
+   ]
+  },
+  {
+   "id": "92EZGQR6a0I",
+   "kind": "Short",
+   "title": "Dr. Yoshi Meets American Ranch Life Pt. 1: Cow Girl",
+   "thumb": "/hub/yoshi_tripp/92EZGQR6a0I.webp",
+   "watch": {
+    "youtube": "https://www.youtube.com/shorts/92EZGQR6a0I",
+    "tiktok": "https://www.tiktok.com/@mojomagictv/video/7556733155852422414"
+   },
+   "tags": [
+    "yoshi"
+   ]
+  },
+  {
+   "id": "r1yDUSFriqg",
+   "kind": "Short",
+   "title": "Dr. Yoshi Meets an Itchy Hobo, Offers Japanese Medicine!",
+   "thumb": "/hub/yoshi_tripp/r1yDUSFriqg.webp",
+   "watch": {
+    "youtube": "https://www.youtube.com/shorts/r1yDUSFriqg",
+    "tiktok": "https://www.tiktok.com/@mojomagictv/video/7556384216234216717"
+   },
+   "tags": [
+    "yoshi"
+   ]
+  },
+  {
+   "id": "Ph6J41Yr9HU",
+   "kind": "Short",
+   "title": "Dr. Yoshi Was a Gangster?",
+   "thumb": "/hub/yoshi_tripp/Ph6J41Yr9HU.webp",
+   "watch": {
+    "youtube": "https://www.youtube.com/shorts/Ph6J41Yr9HU",
+    "tiktok": "https://www.tiktok.com/@mojomagictv/video/7556065561780800782"
+   },
+   "tags": [
+    "yoshi"
+   ]
+  },
+  {
+   "id": "2khkw3LQwsg",
+   "kind": "Short",
+   "title": "Townsfolk Try to Make Sense of Dr. Nagayoshi, Give Him a Nickname",
+   "thumb": "/hub/yoshi_tripp/2khkw3LQwsg.webp",
+   "watch": {
+    "youtube": "https://www.youtube.com/shorts/2khkw3LQwsg",
+    "tiktok": "https://www.tiktok.com/@mojomagictv/video/7551917271166323982"
+   },
+   "tags": [
+    "yoshi"
+   ]
+  },
+  {
+   "id": "wf63K8EtvI8",
+   "kind": "Short",
+   "title": "Dr. Yoshi Meets the New Law, Shows Off His Katana かたな",
+   "thumb": "/hub/yoshi_tripp/wf63K8EtvI8.webp",
+   "watch": {
+    "youtube": "https://www.youtube.com/shorts/wf63K8EtvI8",
+    "tiktok": "https://www.tiktok.com/@mojomagictv/video/7548124793439030541"
+   },
+   "tags": [
+    "yoshi"
+   ]
+  },
+  {
+   "id": "tB1dg5oxD3g",
+   "kind": "Short",
+   "title": "Bojo Is Dr. Tripp's NOT Guest of Honor",
+   "thumb": "/hub/yoshi_tripp/tB1dg5oxD3g.webp",
+   "watch": {
+    "youtube": "https://www.youtube.com/shorts/tB1dg5oxD3g"
+   },
+   "tags": [
+    "tripp"
+   ]
+  },
+  {
+   "id": "xj_3IIZAjV4",
+   "kind": "Short",
+   "title": "Dr. Nagayoshi Hits a Power Up 長井 長義",
+   "thumb": "/hub/yoshi_tripp/xj_3IIZAjV4.webp",
+   "watch": {
+    "youtube": "https://www.youtube.com/shorts/xj_3IIZAjV4",
+    "tiktok": "https://www.tiktok.com/@mojomagictv/video/7542581460197330231"
+   },
+   "tags": [
+    "yoshi"
+   ]
+  },
+  {
+   "id": "T2iEsEeeGpw",
+   "kind": "Short",
+   "title": "Dr. Nagayoshi’s First American Saloon Experience",
+   "thumb": "/hub/yoshi_tripp/T2iEsEeeGpw.webp",
+   "watch": {
+    "youtube": "https://www.youtube.com/shorts/T2iEsEeeGpw",
+    "tiktok": "https://www.tiktok.com/@mojomagictv/video/7542525562611453198"
+   },
+   "tags": [
+    "yoshi"
+   ]
+  },
+  {
+   "id": "5wZf7SWy6VM",
+   "kind": "Short",
+   "title": "Dr. Nagayoshi Was a Gangstar?",
+   "thumb": "/hub/yoshi_tripp/5wZf7SWy6VM.webp",
+   "watch": {
+    "youtube": "https://www.youtube.com/shorts/5wZf7SWy6VM"
+   },
+   "tags": [
+    "yoshi"
+   ]
+  },
+  {
+   "id": "qGzkB3J2sNI",
+   "kind": "Short",
+   "title": "Dr. Tripp Is 2 for 2 on Good Ideas",
+   "thumb": "/hub/yoshi_tripp/qGzkB3J2sNI.webp",
+   "watch": {
+    "youtube": "https://www.youtube.com/shorts/qGzkB3J2sNI",
+    "tiktok": "https://www.tiktok.com/@mojomagictv/video/7534821795115830541"
+   },
+   "tags": [
+    "tripp"
+   ]
+  },
+  {
+   "id": "Wzpb-p3cwFo",
+   "kind": "Short",
+   "title": "2 Terrible Ideas ft. Dr. Tripp",
+   "thumb": "/hub/yoshi_tripp/Wzpb-p3cwFo.webp",
+   "watch": {
+    "youtube": "https://www.youtube.com/shorts/Wzpb-p3cwFo",
+    "tiktok": "https://www.tiktok.com/@mojomagictv/video/7534388438318058807"
+   },
+   "tags": [
+    "tripp"
+   ]
+  },
+  {
+   "id": "7546324430767574327",
+   "kind": "Short",
+   "title": "Dr. Tripp and Dr. Nagai Find Themselves in a Sticky Situation",
+   "thumb": "/hub/yoshi_tripp/7546324430767574327.webp",
+   "watch": {
+    "tiktok": "https://www.tiktok.com/@mojomagictv/video/7546324430767574327"
+   },
+   "tags": [
+    "yoshi",
+    "tripp"
+   ],
+   "note": "with Dr. Tripp's player (another creator)"
+  }
+ ]
+}

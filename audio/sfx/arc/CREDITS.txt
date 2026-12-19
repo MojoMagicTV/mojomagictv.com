@@ -1,0 +1,17 @@
+ARC-style original SFX set for MojoMagicTV's site, created 2026-11-04 by Grok Bot.
+SOURCES: none. Every sound was synthesized from scratch in Python (numpy/scipy oscillators, filtered noise, envelopes, tanh saturation), then levelled/encoded with ffmpeg.
+No recordings, samples, or third-party audio were used, and no game audio (Arc Raiders or any other) was sampled or referenced. Original work: free for commercial/monetized use, no attribution needed.
+Formats: WAV 48 kHz/24-bit, MP3 192k, OGG Vorbis q6. One-shots: -16 LUFS integrated, peaks <= -1 dBFS. Drone loop: -24 LUFS.
+
+servo_whir_short (0.45s, mono): detuned saw+square motor tone, pitch arc 500-1400 Hz, 37 Hz gear flutter, bandpassed noise.
+servo_whir_long (1.0s, mono): same servo model, 350-1100 Hz.
+hydraulic_stomp (1.3s, mono): sub sine thump 98->28 Hz, inharmonic metal clank partials, highpassed noise hiss.
+scan_chirp (1.4s, stereo): gated 14 Hz sine pulses sweeping 900-2700 Hz, panned left->right.
+alert_ping (0.99s, mono): two-tone 1450/980 Hz sine+square ping, x3.
+lock_on (1.5s, mono): accelerating rising beeps into held 1900 Hz tone.
+drone_hum_loop (5.0s, stereo): 55/110/165 Hz hum, 24 Hz rotor flutter, circular filtered noise; built periodic over 5 s so it loops seamlessly (use WAV/OGG for gapless looping; MP3 adds encoder padding).
+power_up (1.5s, mono): exponential saw sweep 60->1200 Hz, saturated.
+power_down (1.5s, mono): falling saw sweep 1230->30 Hz with slowing stutter.
+ui_click_mech (0.10s, mono): 2400 Hz tick + noise snap + 1600 Hz latch; too short for LUFS, peak -1 dBFS.
+electric_zap (0.6s, mono): gated highpassed noise crackle + 120 Hz buzz.
+arc_style_demo.mp3: all 11 in order, 0.5 s gaps (20.9 s).

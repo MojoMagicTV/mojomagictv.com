@@ -1,0 +1,55 @@
+{
+ "_readme": "Game Shows · MojoSCARS II, live: clip hub (batch 43, scripts/build_hubs_43_host.py). All links are MojoMagicTV's own posts; views as shown on the platform on 2026-10-31.",
+ "updated": "2026-10-31",
+ "title": "Game Shows · MojoSCARS II, live",
+ "items": [
+  {
+   "id": "igCb0svrcJgLU",
+   "kind": "Instagram",
+   "title": "MojoSCARS 2: the nominees (Comedy, Action, Drama)",
+   "date": "2022-04-01",
+   "vertical": false,
+   "watch": {
+    "instagram": "https://www.instagram.com/p/Cb0svrcJgLU/"
+   },
+   "thumb": "/hub/mojoscars/igCb0svrcJgLU.webp"
+  },
+  {
+   "id": "igCb2glBkASY2",
+   "kind": "Instagram",
+   "title": "MojoSCARS 2: the statue",
+   "date": "2022-04-02",
+   "vertical": false,
+   "watch": {
+    "instagram": "https://www.instagram.com/p/Cb2glBkASY2/"
+   },
+   "thumb": "/hub/mojoscars/igCb2glBkASY2.webp"
+  },
+  {
+   "views": 7,
+   "id": "AntediluvianRichFerretVoHiYo",
+   "kind": "Twitch clip",
+   "title": "Live: The MojOscars II",
+   "date": "2022-04-02",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/AntediluvianRichFerretVoHiYo-tmnTr3Ujtma8H7Sm"
+   },
+   "desc": "Clipped live during the show.",
+   "thumb": "/hub/host/AntediluvianRichFerretVoHiYo.webp",
+   "vertical": false
+  },
+  {
+   "views": 7,
+   "id": "GenerousAbnegateMochaRuleFive",
+   "kind": "Twitch clip",
+   "title": "Live: The MojOscars II (clip 2)",
+   "date": "2022-04-02",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/GenerousAbnegateMochaRuleFive-k5N26FYB5-w_rRGM"
+   },
+   "desc": "Clipped live during the show.",
+   "thumb": "/hub/host/GenerousAbnegateMochaRuleFive.webp",
+   "vertical": false
+  }
+ ]
+}

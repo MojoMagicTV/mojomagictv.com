@@ -1,0 +1,51 @@
+{
+ "_readme": "Minecraft · Build Battle 3 (Jun 2022): clip hub (batch 31, scripts/build_hubs_31.py). One object per post; add more any time. thumb = local file in /public; watch = canonical URL(s) opening in a new tab. All links are MojoMagicTV's own posts.",
+ "updated": "2026-10-31",
+ "title": "Minecraft · Build Battle 3 (Jun 2022)",
+ "items": [
+  {
+   "id": "v1502964244",
+   "kind": "Twitch highlight",
+   "title": "BuildBattle III Halftime show Featuring MusicByAlex",
+   "date": "2022-06-13",
+   "watch": {
+    "twitch": "https://www.twitch.tv/videos/1502964244"
+   },
+   "thumb": "/hub/minecraft/v1502964244.webp",
+   "vertical": false
+  },
+  {
+   "id": "CredulousVenomousSandstormDerp",
+   "kind": "Twitch clip",
+   "title": "Build Battle III Halftime show Featuring MusicByAlex",
+   "date": "2022-06-11",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/CredulousVenomousSandstormDerp-b-VwZ8Y1lH4bta-a"
+   },
+   "thumb": "/hub/minecraft/CredulousVenomousSandstormDerp.webp",
+   "vertical": false
+  },
+  {
+   "id": "hOqLCIkYExM",
+   "kind": "Short",
+   "title": "We built a giant stage in Minecraft, and then brought it to life!",
+   "date": "2022-06-16",
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=hOqLCIkYExM"
+   },
+   "thumb": "/hub/minecraft/hOqLCIkYExM.webp",
+   "vertical": false
+  },
+  {
+   "id": "tt7109894159212924206",
+   "kind": "TikTok",
+   "title": "We built a giant stage in Minecraft, and then brought it to life",
+   "date": "2022-06-16",
+   "vertical": true,
+   "watch": {
+    "tiktok": "https://www.tiktok.com/@mojomagictv/video/7109894159212924206"
+   },
+   "thumb": "/hub/minecraft/tt7109894159212924206.webp"
+  }
+ ]
+}

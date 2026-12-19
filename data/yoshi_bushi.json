@@ -1,0 +1,62 @@
+{
+ "_readme": "Dr. Yoshi · Bushi Bushi: the six clips that used to open from the BUSHI emote badge (characters.js emoteClips), now tiles in the notebook's Real clips. watch = original URL with the start time. Thumbs are local copies (YouTube frames; the TikTok cover was already local).",
+ "updated": "2026-12-12",
+ "title": "Dr. Yoshi · Bushi Bushi",
+ "items": [
+  {
+   "id": "tt7544831215233223950",
+   "kind": "TikTok",
+   "title": "言語の壁 \"Language barriers\"",
+   "vertical": true,
+   "watch": {
+    "tiktok": "https://www.tiktok.com/@mojomagictv/video/7544831215233223950"
+   },
+   "thumb": "/emotes/clip_tt_7544831215233223950.webp"
+  },
+  {
+   "id": "o3PmugLQI4s",
+   "kind": "YouTube",
+   "title": "Dr. Tripp dance: \"It's bushi bushi\"",
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=o3PmugLQI4s&t=20s"
+   },
+   "thumb": "/hub/yoshi/bushi_o3PmugLQI4s.webp"
+  },
+  {
+   "id": "wt4bQP3bTuI",
+   "kind": "YouTube",
+   "title": "Bushi Bushi Dr. Yoshi stream",
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=wt4bQP3bTuI&t=8484s"
+   },
+   "thumb": "/hub/yoshi/bushi_wt4bQP3bTuI.webp"
+  },
+  {
+   "id": "EsnI3zXFg-M",
+   "kind": "YouTube",
+   "title": "\"A bushy bushi type of day\"",
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=EsnI3zXFg-M&t=198s"
+   },
+   "thumb": "/hub/yoshi/bushi_EsnI3zXFg-M.webp"
+  },
+  {
+   "id": "aYBONOV-588",
+   "kind": "YouTube",
+   "title": "Bushy Bushi Sink",
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=aYBONOV-588&t=10510s"
+   },
+   "thumb": "/hub/yoshi/bushi_aYBONOV-588.webp"
+  },
+  {
+   "id": "16sey6Ss7C4",
+   "kind": "YouTube",
+   "title": "\"We'll do some bushi bushi\"",
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=16sey6Ss7C4&t=4219s"
+   },
+   "thumb": "/hub/yoshi/bushi_16sey6Ss7C4.webp"
+  }
+ ]
+}

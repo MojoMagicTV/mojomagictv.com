@@ -1,0 +1,20 @@
+{
+ "_readme": "Game Shows · Battle of the Emotes: clip hub (batch 43, scripts/build_hubs_43_host.py). All links are MojoMagicTV's own posts; views as shown on the platform on 2026-10-31.",
+ "updated": "2026-10-31",
+ "title": "Game Shows · Battle of the Emotes",
+ "items": [
+  {
+   "views": 5,
+   "id": "AbstemiousLachrymoseCrabCharlieBitMe",
+   "kind": "Twitch clip",
+   "title": "Battle Of The Emotes III... You Will Vote The Champion",
+   "date": "2022-07-09",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/AbstemiousLachrymoseCrabCharlieBitMe-EHbbnoDR1ipl3p0B"
+   },
+   "desc": "Clipped live. Chat votes the champion.",
+   "thumb": "/hub/host/AbstemiousLachrymoseCrabCharlieBitMe.webp",
+   "vertical": false
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "_readme": "ARC Raiders · stream VODs: clip hub (batch 42, scripts/build_hubs_42_arc.py). All links are MojoMagicTV's own posts; views as shown on the platform on 2026-10-31.",
+ "updated": "2026-10-31",
+ "title": "ARC Raiders · stream VODs",
+ "items": [
+  {
+   "id": "N_c6J32OlCU",
+   "kind": "Stream VOD",
+   "title": "Server Slam playtest",
+   "date": "2025-10-18",
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=N_c6J32OlCU"
+   },
+   "vertical": false,
+   "thumb": "/hub/arc/N_c6J32OlCU.webp",
+   "desc": "Live on Oct 18, 2025 · 3 h 49 min"
+  },
+  {
+   "id": "WzJmzpXhyRI",
+   "kind": "Stream VOD",
+   "title": "Rising against the machines: last playtest day",
+   "date": "2025-10-20",
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=WzJmzpXhyRI"
+   },
+   "vertical": false,
+   "thumb": "/hub/arc/WzJmzpXhyRI.webp",
+   "desc": "Live on Oct 20, 2025 · 3 h 42 min"
+  },
+  {
+   "id": "rFmQKSCM53s",
+   "kind": "Stream VOD",
+   "title": "Launch day: #1 ARC Raider on my block",
+   "date": "2025-10-31",
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=rFmQKSCM53s"
+   },
+   "vertical": false,
+   "thumb": "/hub/arc/rFmQKSCM53s.webp",
+   "desc": "Live on Oct 31, 2025 · 3 h 30 min"
+  },
+  {
+   "id": "cye4rybOMn8",
+   "kind": "Stream VOD",
+   "title": "Shoot First Saturday",
+   "date": "2026-01-18",
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=cye4rybOMn8"
+   },
+   "vertical": false,
+   "thumb": "/hub/arc/cye4rybOMn8.webp",
+   "desc": "Live on Jan 18, 2026 · 4 h 01 min"
+  },
+  {
+   "id": "ldEUD9RBxww",
+   "kind": "Stream VOD",
+   "title": "Winter storm ain't gonna stop me going topside",
+   "date": "2026-01-25",
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=ldEUD9RBxww"
+   },
+   "vertical": false,
+   "thumb": "/hub/arc/ldEUD9RBxww.webp",
+   "desc": "Live on Jan 25, 2026 · 3 h 07 min"
+  },
+  {
+   "id": "dunUbywNSBI",
+   "kind": "Stream VOD",
+   "title": "Hunting the topside for sport",
+   "date": "2026-02-04",
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=dunUbywNSBI"
+   },
+   "vertical": false,
+   "thumb": "/hub/arc/dunUbywNSBI.webp",
+   "desc": "Live on Feb 4, 2026 · 2 h 48 min"
+  },
+  {
+   "id": "QWNBe_lFTrA",
+   "kind": "Stream VOD",
+   "title": "Hunt or be hunted: aggro PVP Thursday",
+   "date": "2026-02-06",
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=QWNBe_lFTrA"
+   },
+   "vertical": false,
+   "thumb": "/hub/arc/QWNBe_lFTrA.webp",
+   "desc": "Live on Feb 6, 2026 · 3 h 52 min"
+  },
+  {
+   "id": "wDSf38pjO_s",
+   "kind": "Stream VOD",
+   "title": "Skipping the Super Bowl for Goop",
+   "date": "2026-02-09",
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=wDSf38pjO_s"
+   },
+   "vertical": false,
+   "thumb": "/hub/arc/wDSf38pjO_s.webp",
+   "desc": "Live on Feb 9, 2026 · 2 h 32 min"
+  }
+ ]
+}

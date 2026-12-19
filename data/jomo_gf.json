@@ -1,0 +1,59 @@
+{
+ "_readme": "Jomo's Canadian Girlfriend: clip hub (batch 31, scripts/build_hubs_31.py). One object per post; add more any time. thumb = local file in /public; watch = canonical URL(s) opening in a new tab. All links are MojoMagicTV's own posts. b37: sorted by views (Twitch GQL / YouTube / TikTok public pages, no login, read 2026-10-31); views + desc per item.",
+ "updated": "2026-10-31",
+ "title": "Jomo's Canadian Girlfriend",
+ "items": [
+  {
+   "id": "tt7048648017464823086",
+   "kind": "TikTok",
+   "title": "How Jomo reacted to his first-time chatter \"girlfren\"",
+   "date": "2022-01-02",
+   "vertical": true,
+   "watch": {
+    "tiktok": "https://www.tiktok.com/@mojomagictv/video/7048648017464823086"
+   },
+   "thumb": "/hub/jomo/tt7048648017464823086.webp",
+   "views": 727,
+   "desc": "How Jomo reacted when \"girlfren\" first showed up in chat."
+  },
+  {
+   "id": "BlatantAgitatedStarUncleNox",
+   "kind": "Twitch clip",
+   "title": "JoMo girlfren",
+   "date": "2021-12-23",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/BlatantAgitatedStarUncleNox-b6AsSHb2ULJsjTfF"
+   },
+   "thumb": "/hub/jomo/BlatantAgitatedStarUncleNox.webp",
+   "vertical": false,
+   "views": 45,
+   "desc": "Jomo talks about his girlfriend. She lives in Canada."
+  },
+  {
+   "id": "SavageSpikyGrouseSMOrc",
+   "kind": "Twitch clip",
+   "title": "JoMo girlfren: first time appearance",
+   "date": "2022-01-02",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/SavageSpikyGrouseSMOrc-ADQfLFgwppVAikoy"
+   },
+   "thumb": "/hub/jomo/SavageSpikyGrouseSMOrc.webp",
+   "vertical": false,
+   "views": 15,
+   "desc": "The girlfriend's first appearance (in chat)."
+  },
+  {
+   "id": "FastSuperPonyArgieB8",
+   "kind": "Twitch clip",
+   "title": "Jomo misses girlfrien",
+   "date": "2022-01-04",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/FastSuperPonyArgieB8-uRhCMgqIb5L_NbYC"
+   },
+   "thumb": "/hub/jomo/FastSuperPonyArgieB8.webp",
+   "vertical": false,
+   "views": 14,
+   "desc": "Jomo misses his girlfriend."
+  }
+ ]
+}
