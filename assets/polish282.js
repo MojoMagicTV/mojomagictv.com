@@ -91,3 +91,51 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
 })();
+
+/* hotfix283: remove EDIT ME badges and placeholders sitewide */
+(function () {
+  'use strict';
+  if (window.__hotfix283) return;
+  window.__hotfix283 = true;
+  var SEL = '[data-editme], .bmap__edit, .bmap__empty, .btn--edit, a[href="#edit-me"]';
+  var SKIP = { SCRIPT: 1, STYLE: 1, NOSCRIPT: 1, TEMPLATE: 1, HTML: 1, HEAD: 1, BODY: 1 };
+  var pending = false;
+
+  function isPlaceholderText(t) {
+    t = (t || '').replace(/\s+/g, ' ').trim();
+    return t === 'EDIT ME' || t.indexOf('EDIT ME:') === 0;
+  }
+
+  function clean() {
+    pending = false;
+    document.querySelectorAll('.bmap__empty').forEach(function (li) { var g = li.closest('.bmap__grp'); if (g) g.setAttribute('data-h283-empty', ''); });
+    document.querySelectorAll(SEL).forEach(function (el) { el.remove(); });
+    document.querySelectorAll('.bmap__grp[data-h283-empty]').forEach(function (g) {
+      if (g.querySelectorAll('ul li:not(.bmap__empty)').length === 0) g.remove();
+    });
+    var all = document.body ? document.body.querySelectorAll('*') : [];
+    for (var i = all.length - 1; i >= 0; i--) {
+      var el = all[i];
+      if (!el.isConnected || SKIP[el.tagName]) continue;
+      if (el.querySelector('li, .bmap__grp, .bmap') || /Dr\.\s*Moon/i.test(el.textContent || '')) continue;
+      if (!isPlaceholderText(el.textContent)) continue;
+      var top = el, p = el.parentElement;
+      while (p && !SKIP[p.tagName] && isPlaceholderText(p.textContent) && !/Dr\.\s*Moon/i.test(p.textContent || '')) { top = p; p = p.parentElement; }
+      top.remove();
+    }
+  }
+
+  function schedule() {
+    if (pending) return;
+    pending = true;
+    setTimeout(clean, 60);
+  }
+
+  function start() {
+    clean();
+    window.addEventListener('hashchange', schedule);
+    window.addEventListener('popstate', schedule);
+    if (document.body) new MutationObserver(schedule).observe(document.body, { childList: true, subtree: true, characterData: true });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start); else start();
+})();
