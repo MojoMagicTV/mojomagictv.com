@@ -1,0 +1,34 @@
+/* push269 (MOJ-129): Restraining Order Rush, mobile only.
+   Phone landscape is wider than 760px, so the phone full-screen rule (@media width<=760px) stopped applying and the
+   Rush window fell back to the framed desktop dialog. On touch phones in landscape, fill the visible viewport instead. */
+@media (pointer: coarse) and (orientation: landscape) and (max-height: 520px) and (max-width: 1100px) {
+  .rrwin.djh[data-ux] { position: fixed; inset: 0; }
+  .rrwin.djh[data-ux] .rrwin__in,
+  .rrwin.djh[data-ux] .djh__in.rrwin__in {
+    position: fixed !important; inset: 0 !important; margin: 0 !important;
+    width: 100vw !important; max-width: 100vw !important;
+    height: 100vh !important; height: 100dvh !important; max-height: 100dvh !important;
+    border-radius: 0 !important; border: 0 !important;
+    padding: max(4px, env(safe-area-inset-top)) max(6px, env(safe-area-inset-right)) max(4px, env(safe-area-inset-bottom)) max(6px, env(safe-area-inset-left)) !important;
+    gap: 2px !important; overflow: hidden !important;
+  }
+  .rrwin .rrwin__top { min-height: 0; }
+  .rrwin .rrwin__title { font-size: 15px !important; line-height: 1.1; }
+  .rrwin .rrwin__top .djh__close { min-width: 36px; min-height: 32px; }
+  .rrwin .rrwin__host { flex: 1 1 auto; min-height: 0; }
+  /* touch controls: compact, hugging the left / right edges so thumbs stay off the road ahead */
+  .rrwin .rr .rr__pad button, .rrwin .rr .rr__jump, .rrwin .rr .rr__fire { width: 54px !important; height: 54px !important; }
+  .rrwin .rr .rr__pad { gap: 8px; }
+  .rrwin .rr .rr__touch { padding: 0 6px 6px; }
+  .rrwin .rr .rr__jump { right: 68px; bottom: 6px; }
+  .rrwin .rr .rr__fire { right: 6px; bottom: 6px; }
+  .rrwin .rr .rr__fire span { font-size: 11px; }
+  .rrwin .rr .rr__hud { padding: 3px 6px; }
+}
+/* iOS Safari zooms into inputs under 16px; keep leaderboard name fields at 16px on touch phones */
+@media (pointer: coarse) and (max-width: 1100px) {
+  .btv__in input, .rr__save input.rr__in, .br__save input.br__in { font-size: 16px !important; }
+}
+@media (pointer: coarse) {
+  html.p269-rr-open, html.p269-rr-open body { overflow: hidden !important; overscroll-behavior: none; }
+}

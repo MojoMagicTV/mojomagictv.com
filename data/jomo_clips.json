@@ -1,0 +1,174 @@
+{
+ "_readme": "Jomo on stream: clip hub (batch 31, scripts/build_hubs_31.py). One object per post; add more any time. thumb = local file in /public; watch = canonical URL(s) opening in a new tab. All links are MojoMagicTV's own posts. b37: sorted by views (Twitch GQL / YouTube / TikTok public pages, no login, read 2026-10-31); views + desc per item.",
+ "updated": "2026-10-31",
+ "title": "Jomo on stream",
+ "items": [
+  {
+   "id": "tt7098111535767113003",
+   "kind": "TikTok",
+   "title": "Watch Jomo break his kill bersonal record in Warzone",
+   "date": "2022-05-15",
+   "vertical": true,
+   "watch": {
+    "tiktok": "https://www.tiktok.com/@mojomagictv/video/7098111535767113003"
+   },
+   "thumb": "/hub/jomo/tt7098111535767113003.webp",
+   "views": 460,
+   "desc": "The Warzone kill record, on TikTok."
+  },
+  {
+   "id": "tt7043906372051897647",
+   "kind": "TikTok",
+   "title": "This is JoMo! He hacked all of Mojo's socials",
+   "date": "2021-12-20",
+   "vertical": true,
+   "watch": {
+    "tiktok": "https://www.tiktok.com/@mojomagictv/video/7043906372051897647"
+   },
+   "thumb": "/hub/jomo/tt7043906372051897647.webp",
+   "views": 377,
+   "desc": "The origin story: Jomo takes over all of Mojo's socials."
+  },
+  {
+   "id": "CJx4fltVEh4",
+   "kind": "Short",
+   "title": "Jomo broke his WZ BR",
+   "date": "2022-05-16",
+   "vertical": true,
+   "watch": {
+    "youtube": "https://www.youtube.com/shorts/CJx4fltVEh4"
+   },
+   "desc": "The Warzone \"bersonal record\", as a YouTube Short.",
+   "thumb": "/hub/jomo/CJx4fltVEh4.webp",
+   "views": 130
+  },
+  {
+   "id": "DelightfulModernDragonflyMcaT",
+   "kind": "Twitch clip",
+   "title": "Jomo EXPOSED!",
+   "date": "2022-01-09",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/DelightfulModernDragonflyMcaT-0XKlGpu95sdPVgYn"
+   },
+   "thumb": "/hub/jomo/DelightfulModernDragonflyMcaT.webp",
+   "vertical": false,
+   "views": 52,
+   "desc": "Jomo gets exposed live on stream."
+  },
+  {
+   "id": "abi07pDvKPY",
+   "kind": "Short",
+   "title": "Jomo's Bersonal Record in Warzone",
+   "date": "2022-05-15",
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=abi07pDvKPY"
+   },
+   "thumb": "/hub/jomo/abi07pDvKPY.webp",
+   "vertical": false,
+   "views": 27,
+   "desc": "Jomo's \"bersonal\" record in Warzone, as a Short."
+  },
+  {
+   "id": "AmazonianRelatedMageHassaanChop",
+   "kind": "Twitch clip",
+   "title": "Jomo is a Duck.",
+   "date": "2022-06-15",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/AmazonianRelatedMageHassaanChop-NXdHmdiGyE1A2R0I"
+   },
+   "thumb": "/hub/jomo/AmazonianRelatedMageHassaanChop.webp",
+   "vertical": false,
+   "views": 19,
+   "desc": "Jomo is a duck. That is the whole clip."
+  },
+  {
+   "id": "SeductiveAbnegateKaleTheRinger",
+   "kind": "Twitch clip",
+   "title": "Jomo Gets Mcdonalds",
+   "date": "2022-06-15",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/SeductiveAbnegateKaleTheRinger-vPd26XXQJM9FEBcb"
+   },
+   "thumb": "/hub/jomo/SeductiveAbnegateKaleTheRinger.webp",
+   "vertical": false,
+   "views": 13,
+   "desc": "A McDonald's run, Jomo style."
+  },
+  {
+   "id": "RelievedPiliableAirGuitarDBstyle",
+   "kind": "Twitch clip",
+   "title": "Jomo turned out just fine",
+   "date": "2023-05-07",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/RelievedPiliableAirGuitarDBstyle-DlZ6AsB7dDr8fytO"
+   },
+   "thumb": "/hub/jomo/RelievedPiliableAirGuitarDBstyle.webp",
+   "vertical": false,
+   "views": 11,
+   "desc": "Proof that Jomo turned out just fine."
+  },
+  {
+   "id": "v1484666504",
+   "kind": "Twitch highlight",
+   "title": "Jomo's Bersonal Record",
+   "date": "2022-05-15",
+   "watch": {
+    "twitch": "https://www.twitch.tv/videos/1484666504"
+   },
+   "desc": "The full Warzone run behind the record, as a stream highlight.",
+   "thumb": "/hub/jomo/v1484666504.webp",
+   "views": 7
+  },
+  {
+   "id": "v1534518070",
+   "kind": "Twitch highlight",
+   "title": "Jomo New PR",
+   "date": "2022-07-17",
+   "watch": {
+    "twitch": "https://www.twitch.tv/videos/1534518070"
+   },
+   "thumb": "/hub/jomo/v1534518070.webp",
+   "vertical": false,
+   "views": 4,
+   "desc": "Jomo sets a new PR, as a stream highlight."
+  },
+  {
+   "id": "v1609608754",
+   "kind": "Twitch highlight",
+   "title": "Jomo framed by the Mob",
+   "date": "2022-10-05",
+   "watch": {
+    "twitch": "https://www.twitch.tv/videos/1609608754"
+   },
+   "thumb": "/hub/jomo/v1609608754.webp",
+   "vertical": false,
+   "views": 4,
+   "desc": "Jomo gets framed by the Mob."
+  },
+  {
+   "id": "v2043351653",
+   "kind": "Twitch highlight",
+   "title": "Warzone solos: AI Jomo is here (part 1)",
+   "date": "2024-01-25",
+   "watch": {
+    "twitch": "https://www.twitch.tv/videos/2043351653"
+   },
+   "desc": "Warzone solos with \"AI Jomo\" in the title. The first of two highlights.",
+   "thumb": "/hub/jomo/v2043351653.webp",
+   "views": 1
+  },
+  {
+   "id": "v2047672741",
+   "kind": "Twitch highlight",
+   "title": "Warzone solos: AI Jomo is here (part 2)",
+   "date": "2024-01-30",
+   "watch": {
+    "twitch": "https://www.twitch.tv/videos/2047672741"
+   },
+   "thumb": "/hub/jomo/v2047672741.webp",
+   "vertical": false,
+   "views": 0,
+   "desc": "Warzone solos with \"AI Jomo\". Clips over wins."
+  }
+ ]
+}

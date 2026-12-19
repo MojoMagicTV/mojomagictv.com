@@ -1,0 +1,285 @@
+{
+  "idle": {
+    "kind": "video",
+    "src": "/dj_ghosty/video/idle_skyline.webm",
+    "poster": "/dj_ghosty/deck_poster.webp",
+    "note": "Idle CRT loop: promo 8.9\u201311.3 s skyline drive (same window as deck_loop.mp4), muted."
+  },
+  "clips": [
+    {
+      "id": "gh_fast",
+      "kind": "video",
+      "src": "/dj_ghosty/video/gh_fast.webm",
+      "label": "Fast cars",
+      "note": "Drkghosty GTA VI promo (ghosty_v11_1080p.mp4) 0.20\u20131.10 s, full frame, muted. Vocal stem lag 0.",
+      "gap": false
+    },
+    {
+      "id": "gh_money",
+      "kind": "video",
+      "src": "/dj_ghosty/video/gh_money.webm",
+      "label": "Money",
+      "note": "Promo 2.05\u20133.60 s, full frame, muted.",
+      "gap": false
+    },
+    {
+      "id": "gh_bitches",
+      "kind": "video",
+      "src": "/dj_ghosty/video/gh_bitches.webm",
+      "label": "Bitches",
+      "note": "Promo 3.84\u20134.90 s (and the three chops of the same line), full frame, muted.",
+      "gap": false
+    },
+    {
+      "id": "gh_and_bitches",
+      "kind": "video",
+      "src": "/dj_ghosty/video/gh_bitches.webm",
+      "label": "Bitches",
+      "note": "Promo 3.84\u20134.90 s (and the three chops of the same line), full frame, muted.",
+      "gap": false
+    },
+    {
+      "id": "gh_bi_roll",
+      "kind": "video",
+      "src": "/dj_ghosty/video/gh_bitches.webm",
+      "label": "Bitches",
+      "note": "Promo 3.84\u20134.90 s (and the three chops of the same line), full frame, muted.",
+      "gap": false
+    },
+    {
+      "id": "gh_bi",
+      "kind": "video",
+      "src": "/dj_ghosty/video/gh_bitches.webm",
+      "label": "Bitches",
+      "note": "Promo 3.84\u20134.90 s (and the three chops of the same line), full frame, muted.",
+      "gap": false
+    },
+    {
+      "id": "gh_miami",
+      "kind": "video",
+      "src": "/dj_ghosty/video/gh_miami.webm",
+      "label": "We're in Miami, Vice City",
+      "note": "Promo 6.45\u20139.00 s, full frame, muted.",
+      "gap": false
+    },
+    {
+      "id": "gh_vice",
+      "kind": "video",
+      "src": "/dj_ghosty/video/gh_vice.webm",
+      "label": "Vice City",
+      "note": "Promo 7.85\u20139.00 s, full frame, muted.",
+      "gap": false
+    },
+    {
+      "id": "an_full",
+      "kind": "video",
+      "src": "/dj_ghosty/video/an_endcard.webm",
+      "label": "GTA VI Live on DRKGhosty",
+      "note": "Promo end card 11.9\u201318.1 s (\u201cGTA VI LIVE on DRKGhosty / twitch.tv/DRKGhosty\u201d), full frame, muted. Matches the announcer / event lines.",
+      "gap": false
+    },
+    {
+      "id": "an_gta",
+      "kind": "video",
+      "src": "/dj_ghosty/video/an_endcard.webm",
+      "label": "GTA VI Live on DRKGhosty",
+      "note": "Promo end card 11.9\u201318.1 s (\u201cGTA VI LIVE on DRKGhosty / twitch.tv/DRKGhosty\u201d), full frame, muted. Matches the announcer / event lines.",
+      "gap": false
+    },
+    {
+      "id": "an_twitch",
+      "kind": "video",
+      "src": "/dj_ghosty/video/an_endcard.webm",
+      "label": "GTA VI Live on DRKGhosty",
+      "note": "Promo end card 11.9\u201318.1 s (\u201cGTA VI LIVE on DRKGhosty / twitch.tv/DRKGhosty\u201d), full frame, muted. Matches the announcer / event lines.",
+      "gap": false
+    },
+    {
+      "id": "vl_bushi",
+      "kind": "video",
+      "src": "/dj_ghosty/video/yoshi_costume.webm",
+      "label": "Dr. Yoshi",
+      "note": "Site footage: /video/yoshi_samurai/yoshi_change_costume, first 4 s, muted, full frame. No hard crop.",
+      "gap": false
+    },
+    {
+      "id": "vl_bushi1",
+      "kind": "video",
+      "src": "/dj_ghosty/video/yoshi_costume.webm",
+      "label": "Dr. Yoshi",
+      "note": "Site footage: /video/yoshi_samurai/yoshi_change_costume, first 4 s, muted, full frame. No hard crop.",
+      "gap": false
+    },
+    {
+      "id": "vl_bushi2",
+      "kind": "video",
+      "src": "/dj_ghosty/video/yoshi_costume.webm",
+      "label": "Dr. Yoshi",
+      "note": "Site footage: /video/yoshi_samurai/yoshi_change_costume, first 4 s, muted, full frame. No hard crop.",
+      "gap": false
+    },
+    {
+      "id": "vl_bushi_roll",
+      "kind": "video",
+      "src": "/dj_ghosty/video/yoshi_costume.webm",
+      "label": "Dr. Yoshi",
+      "note": "Site footage: /video/yoshi_samurai/yoshi_change_costume, first 4 s, muted, full frame. No hard crop.",
+      "gap": false
+    },
+    {
+      "id": "vl_suki",
+      "kind": "video",
+      "src": "/dj_ghosty/video/yoshi_costume.webm",
+      "label": "Dr. Yoshi",
+      "note": "Site footage: /video/yoshi_samurai/yoshi_change_costume, first 4 s, muted, full frame. No hard crop.",
+      "gap": false
+    },
+    {
+      "id": "vl_squawk",
+      "kind": "video",
+      "src": "/dj_ghosty/video/yoshi_costume.webm",
+      "label": "Dr. Yoshi",
+      "note": "Site footage: /video/yoshi_samurai/yoshi_change_costume, first 4 s, muted, full frame. No hard crop.",
+      "gap": false
+    },
+    {
+      "id": "vl_katana",
+      "kind": "video",
+      "src": "/dj_ghosty/video/yoshi_katana.webm",
+      "label": "Dr. Yoshi \u2014 katana",
+      "note": "Site footage: /video/yoshi_samurai/yoshi_katana, first 4 s, muted, full frame.",
+      "gap": false
+    },
+    {
+      "id": "fx_blade",
+      "kind": "video",
+      "src": "/dj_ghosty/video/yoshi_katana.webm",
+      "label": "Dr. Yoshi \u2014 katana",
+      "note": "Site footage: /video/yoshi_samurai/yoshi_katana, first 4 s, muted, full frame.",
+      "gap": false
+    },
+    {
+      "id": "vl_bojo_bbbb",
+      "kind": "video",
+      "src": "/dj_ghosty/video/bojo_stutter.webm",
+      "label": "Bojo stutter",
+      "note": "Site footage: /img/sfx/bojo-please-stutter-1.webm, muted, full frame.",
+      "gap": false
+    },
+    {
+      "id": "vl_fealty",
+      "kind": "still",
+      "src": "/dj_ghosty/stills/bojo.webp",
+      "label": "Bojo",
+      "note": "No fealty-line footage on the box. Temporary still: existing site character art (bojo.webp) with CRT effect until VODtoCLIP.",
+      "gap": true
+    },
+    {
+      "id": "vl_bbbot",
+      "kind": "still",
+      "src": "/dj_ghosty/stills/bbbot.gif",
+      "label": "BbbBOT",
+      "note": "No BBBOT footage on the box. Temporary still: official site/Twitch emote art (bbbot.gif) with CRT effect until VODtoCLIP.",
+      "gap": true
+    },
+    {
+      "id": "vl_bbbot_roll",
+      "kind": "still",
+      "src": "/dj_ghosty/stills/bbbot.gif",
+      "label": "BbbBOT",
+      "note": "No BBBOT footage on the box. Temporary still: official site/Twitch emote art (bbbot.gif) with CRT effect until VODtoCLIP.",
+      "gap": true
+    },
+    {
+      "id": "vl_bbbot_b",
+      "kind": "still",
+      "src": "/dj_ghosty/stills/bbbot.gif",
+      "label": "BbbBOT",
+      "note": "No BBBOT footage on the box. Temporary still: official site/Twitch emote art (bbbot.gif) with CRT effect until VODtoCLIP.",
+      "gap": true
+    },
+    {
+      "id": "vl_bbbot_bot",
+      "kind": "still",
+      "src": "/dj_ghosty/stills/bbbot.gif",
+      "label": "BbbBOT",
+      "note": "No BBBOT footage on the box. Temporary still: official site/Twitch emote art (bbbot.gif) with CRT effect until VODtoCLIP.",
+      "gap": true
+    },
+    {
+      "id": "st_car",
+      "kind": "video",
+      "src": "/dj_ghosty/video/gh_fast.webm",
+      "label": "Fast cars",
+      "note": "Promo tunnel driving (same cut as \u201cFast cars\u201d), muted, as a matching event clip for car/rev street hits.",
+      "gap": false
+    },
+    {
+      "id": "st_rev",
+      "kind": "video",
+      "src": "/dj_ghosty/video/gh_fast.webm",
+      "label": "Fast cars",
+      "note": "Promo tunnel driving (same cut as \u201cFast cars\u201d), muted, as a matching event clip for car/rev street hits.",
+      "gap": false
+    },
+    {
+      "id": "st_siren",
+      "kind": "video",
+      "src": "/dj_ghosty/video/gh_vice.webm",
+      "label": "Vice City",
+      "note": "Promo Vice City driving, muted, as a matching event clip for siren/horn.",
+      "gap": false
+    },
+    {
+      "id": "st_horn",
+      "kind": "video",
+      "src": "/dj_ghosty/video/gh_vice.webm",
+      "label": "Vice City",
+      "note": "Promo Vice City driving, muted, as a matching event clip for siren/horn.",
+      "gap": false
+    },
+    {
+      "id": "st_waves",
+      "kind": "video",
+      "src": "/dj_ghosty/video/idle_skyline.webm",
+      "label": "Vice skyline",
+      "note": "Promo skyline drive (8.9\u201311.3 s), muted, as a matching event clip for gull/waves atmosphere.",
+      "gap": false
+    },
+    {
+      "id": "st_gull",
+      "kind": "video",
+      "src": "/dj_ghosty/video/idle_skyline.webm",
+      "label": "Vice skyline",
+      "note": "Promo skyline drive (8.9\u201311.3 s), muted, as a matching event clip for gull/waves atmosphere.",
+      "gap": false
+    },
+    {
+      "id": "st_crowd",
+      "kind": "video",
+      "src": "/dj_ghosty/video/an_endcard.webm",
+      "label": "Vice city night",
+      "note": "Promo end-card city drive, muted, as a loose event clip for crowd cheer.",
+      "gap": false
+    }
+  ],
+  "unmapped": [
+    "fx_riser",
+    "fx_impact",
+    "fx_down",
+    "fx_revcrash",
+    "fx_rewind",
+    "fx_stab",
+    "st_scratch",
+    "st_scratch4",
+    "st_stop",
+    "st_cash"
+  ],
+  "gaps_summary": [
+    "Tater (vl_tater, \"I got you now, Bojo\") was unlisted from the board, drawer and screen in t1072; audio files are kept.",
+    "vl_fealty (Bojo still only)",
+    "vl_bbbot* (emote still only)",
+    "Habibi: no voiceline pad on the board (habibi_bg footage exists but is unused)",
+    "FX riser/impact/downlifter/reverse crash/rewind/stab and street scratch/record stop/cha-ching: no matching footage; screen stays on the idle loop"
+  ]
+}

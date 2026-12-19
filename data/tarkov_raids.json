@@ -1,0 +1,127 @@
+{
+ "_readme": "Tarkov · raid moments (Twitch clips): clip hub (batch 31, scripts/build_hubs_31.py). One object per post; add more any time. thumb = local file in /public; watch = canonical URL(s) opening in a new tab. All links are MojoMagicTV's own posts.",
+ "updated": "2026-10-31",
+ "title": "Tarkov · raid moments (Twitch clips)",
+ "items": [
+  {
+   "views": 291,
+   "id": "HungryHungryCheesecakePunchTrees",
+   "kind": "Twitch clip",
+   "title": "rip",
+   "date": "2024-03-16",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/HungryHungryCheesecakePunchTrees-YlueyGRbCZrKUBfe"
+   },
+   "thumb": "/hub/tarkov/HungryHungryCheesecakePunchTrees.webp",
+   "vertical": false
+  },
+  {
+   "views": 136,
+   "id": "QuaintDeadSangPoooound",
+   "kind": "Twitch clip",
+   "title": "GOT'EM",
+   "date": "2024-04-21",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/QuaintDeadSangPoooound-QY0U-pk54dMvYz28"
+   },
+   "thumb": "/hub/tarkov/QuaintDeadSangPoooound.webp",
+   "vertical": false
+  },
+  {
+   "views": 73,
+   "id": "CourteousGiantMushroomImGlitch",
+   "kind": "Twitch clip",
+   "title": "Who's The Traitor Scav?",
+   "date": "2024-04-07",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/CourteousGiantMushroomImGlitch-Q6OZYnZG4lfISxfW"
+   },
+   "thumb": "/hub/tarkov/CourteousGiantMushroomImGlitch.webp",
+   "vertical": false
+  },
+  {
+   "views": 41,
+   "id": "PrettiestAmorphousDinosaurDuDudu",
+   "kind": "Twitch clip",
+   "title": "Let me be your friend! Escape From Tarkov",
+   "date": "2024-04-18",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/PrettiestAmorphousDinosaurDuDudu-xAwu9jVWFDcdzvNy"
+   },
+   "thumb": "/hub/tarkov/PrettiestAmorphousDinosaurDuDudu.webp",
+   "vertical": false
+  },
+  {
+   "views": 19,
+   "id": "CorrectColdCrocodilePartyTime",
+   "kind": "Twitch clip",
+   "title": "Fooled'em - LABS Panic",
+   "date": "2025-03-28",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/CorrectColdCrocodilePartyTime-IFlgUEB9ODKkIJUy"
+   },
+   "thumb": "/hub/tarkov/CorrectColdCrocodilePartyTime.webp",
+   "vertical": false
+  },
+  {
+   "views": 17,
+   "id": "DeadSmallVanillaBigBrother",
+   "kind": "Twitch clip",
+   "title": "Degmin gets into a terrible accident on the Streets of Tarkov",
+   "date": "2025-03-15",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/DeadSmallVanillaBigBrother-ZXasRLCvwzGCB-O5"
+   },
+   "thumb": "/hub/tarkov/DeadSmallVanillaBigBrother.webp",
+   "vertical": false
+  },
+  {
+   "views": 13,
+   "id": "PunchyAffluentWaffleBigBrother",
+   "kind": "Twitch clip",
+   "title": "Another Easy Tarkov Jump Scare",
+   "date": "2025-03-28",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/PunchyAffluentWaffleBigBrother-DTAaALiPr6MH5_f5"
+   },
+   "thumb": "/hub/tarkov/PunchyAffluentWaffleBigBrother.webp",
+   "vertical": false
+  },
+  {
+   "views": 9,
+   "id": "CleanInspiringDogSpicyBoy",
+   "kind": "Twitch clip",
+   "title": "MOJO GOT JUMPED",
+   "date": "2024-03-24",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/CleanInspiringDogSpicyBoy-lXaWDZF6KN5xs6zR"
+   },
+   "thumb": "/hub/tarkov/CleanInspiringDogSpicyBoy.webp",
+   "vertical": false
+  },
+  {
+   "views": 15,
+   "id": "StormyStylishSalmonPeteZaroll",
+   "kind": "Twitch clip",
+   "title": "I'm hurting",
+   "date": "2025-05-15",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/StormyStylishSalmonPeteZaroll-YDudDUvRfiRZXIDb"
+   },
+   "thumb": "/hub/tarkov/StormyStylishSalmonPeteZaroll.webp",
+   "vertical": false
+  },
+  {
+   "views": 9,
+   "id": "GorgeousTentativeBatteryYee",
+   "kind": "Twitch clip",
+   "title": "All hail the holy Baja Blast",
+   "date": "2024-03-31",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/GorgeousTentativeBatteryYee-1dElWueP-eJCkfKu"
+   },
+   "thumb": "/hub/tarkov/GorgeousTentativeBatteryYee.webp",
+   "vertical": false
+  }
+ ]
+}

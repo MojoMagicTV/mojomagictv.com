@@ -1,0 +1,171 @@
+{
+  "generated": "2026-11-02",
+  "note": "Opus 56k mono webm + AAC 96k mono m4a, trimmed ends, loudnorm -16 LUFS. Not wired into site.",
+  "sfx": [
+    {
+      "name": "bojo-swear-fealty-to-the-squawk",
+      "files": [
+        "bojo-swear-fealty-to-the-squawk.webm",
+        "bojo-swear-fealty-to-the-squawk.m4a"
+      ],
+      "original": "Bojo.m4a",
+      "character": "Bojo",
+      "transcript": "Whoa, whoa, whoa\u2026 alright, alright! I swear fealty to the Squawk! Don't cut me loose, goddammit.",
+      "transcript_uncertain": false,
+      "duration_s": 7.21,
+      "loudness_lufs": -16,
+      "tags": [
+        "squawk",
+        "fealty",
+        "mild-profanity"
+      ],
+      "crude": false
+    },
+    {
+      "name": "yoshi-petty-bish-good-suki-suki",
+      "files": [
+        "yoshi-petty-bish-good-suki-suki.webm",
+        "yoshi-petty-bish-good-suki-suki.m4a"
+      ],
+      "original": "GoodSukiSuki.m4a",
+      "character": "Dr. Yoshi (likely; unconfirmed)",
+      "transcript": "Petty Bish\u2026 Good Suki Suki. (spelling from filename; mumbled)",
+      "transcript_uncertain": true,
+      "duration_s": 5.81,
+      "loudness_lufs": -16,
+      "tags": [
+        "catchphrase",
+        "crude-mild",
+        "uncertain"
+      ],
+      "crude": false
+    },
+    {
+      "name": "yoshi-petty-bish-bushi-bushi",
+      "files": [
+        "yoshi-petty-bish-bushi-bushi.webm",
+        "yoshi-petty-bish-bushi-bushi.m4a"
+      ],
+      "original": "PettyBish Bushi Bushi.m4a",
+      "character": "Dr. Yoshi (likely; unconfirmed)",
+      "transcript": "Petty Bish-san\u2026 Bushi Bushi. (spelling from filename)",
+      "transcript_uncertain": true,
+      "duration_s": 5.31,
+      "loudness_lufs": -16,
+      "tags": [
+        "catchphrase",
+        "crude-mild",
+        "uncertain"
+      ],
+      "crude": false
+    },
+    {
+      "name": "yoshi-sank-yuh-phat-tits-lady-taiko",
+      "files": [
+        "yoshi-sank-yuh-phat-tits-lady-taiko.webm",
+        "yoshi-sank-yuh-phat-tits-lady-taiko.m4a"
+      ],
+      "original": "SankYuhPhatTitsLady+TAIKO.m4a",
+      "character": "Dr. Yoshi (likely; unconfirmed)",
+      "transcript": "Oh, sank yuh, Phat Tits Lady. (+ taiko drums per filename)",
+      "transcript_uncertain": true,
+      "duration_s": 5.81,
+      "loudness_lufs": -16,
+      "tags": [
+        "crude",
+        "taiko",
+        "opt-in"
+      ],
+      "crude": true
+    },
+    {
+      "name": "yoshi-sank-yuh-phat-tits-lady",
+      "files": [
+        "yoshi-sank-yuh-phat-tits-lady.webm",
+        "yoshi-sank-yuh-phat-tits-lady.m4a"
+      ],
+      "original": "SankYuhPhatTitsLady.m4a",
+      "character": "Dr. Yoshi (likely; unconfirmed)",
+      "transcript": "Sank yuh, Phat Tits Lady.",
+      "transcript_uncertain": true,
+      "duration_s": 4.71,
+      "loudness_lufs": -16,
+      "tags": [
+        "crude",
+        "opt-in"
+      ],
+      "crude": true
+    },
+    {
+      "name": "sfx-katana-sword-unsheathe",
+      "files": [
+        "sfx-katana-sword-unsheathe.webm",
+        "sfx-katana-sword-unsheathe.m4a"
+      ],
+      "original": "Sword Sound Effect.mp3",
+      "character": "SFX (no voice)",
+      "transcript": "[sword unsheathe / shing]",
+      "transcript_uncertain": false,
+      "duration_s": 1.56,
+      "loudness_lufs": -16,
+      "tags": [
+        "sfx",
+        "katana"
+      ],
+      "crude": false
+    },
+    {
+      "name": "yoshi-swear-fealty-or-face-katana",
+      "files": [
+        "yoshi-swear-fealty-or-face-katana.webm",
+        "yoshi-swear-fealty-or-face-katana.m4a"
+      ],
+      "original": "Yoshi.m4a",
+      "character": "Dr. Yoshi",
+      "transcript": "Swear fealty to Squawk, or face katana.",
+      "transcript_uncertain": false,
+      "duration_s": 7.11,
+      "loudness_lufs": -16,
+      "tags": [
+        "squawk",
+        "fealty",
+        "katana"
+      ],
+      "crude": false
+    },
+    {
+      "name": "yoshi-my-life-for-the-squawk-1",
+      "files": [
+        "yoshi-my-life-for-the-squawk-1.webm",
+        "yoshi-my-life-for-the-squawk-1.m4a"
+      ],
+      "original": "Yoshi2.m4a",
+      "character": "Dr. Yoshi",
+      "transcript": "My life for Squawk(a)!",
+      "transcript_uncertain": false,
+      "duration_s": 5.71,
+      "loudness_lufs": -16,
+      "tags": [
+        "squawk"
+      ],
+      "crude": false
+    },
+    {
+      "name": "yoshi-my-life-for-the-squawk-2",
+      "files": [
+        "yoshi-my-life-for-the-squawk-2.webm",
+        "yoshi-my-life-for-the-squawk-2.m4a"
+      ],
+      "original": "Yoshi3.m4a",
+      "character": "Dr. Yoshi",
+      "transcript": "My life for Squawk(a)! (alt take)",
+      "transcript_uncertain": false,
+      "duration_s": 5.01,
+      "loudness_lufs": -16,
+      "tags": [
+        "squawk"
+      ],
+      "crude": false
+    }
+  ]
+}

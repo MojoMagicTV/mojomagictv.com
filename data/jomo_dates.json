@@ -1,0 +1,97 @@
+{
+ "_readme": "Jomontine's Day & Jomo's dates: clip hub (batch 31, scripts/build_hubs_31.py). One object per post; add more any time. thumb = local file in /public; watch = canonical URL(s) opening in a new tab. All links are MojoMagicTV's own posts. b37: sorted by views (Twitch GQL / YouTube / TikTok public pages, no login, read 2026-10-31); views + desc per item.",
+ "updated": "2026-10-31",
+ "title": "Jomontine's Day & Jomo's dates",
+ "items": [
+  {
+   "id": "tt7083243481992514862",
+   "kind": "TikTok",
+   "title": "Jomo was never the same after this date",
+   "date": "2022-04-05",
+   "vertical": true,
+   "watch": {
+    "tiktok": "https://www.tiktok.com/@mojomagictv/video/7083243481992514862"
+   },
+   "thumb": "/hub/jomo/tt7083243481992514862.webp",
+   "views": 640,
+   "desc": "The date that changed Jomo forever."
+  },
+  {
+   "id": "tt7063812230646844718",
+   "kind": "TikTok",
+   "title": "It's JoMontine's day: JoMo speed dates tonight",
+   "date": "2022-02-12",
+   "vertical": false,
+   "watch": {
+    "tiktok": "https://www.tiktok.com/@mojomagictv/video/7063812230646844718"
+   },
+   "thumb": "/hub/jomo/tt7063812230646844718.webp",
+   "views": 319,
+   "desc": "The JoMontine's Day speed-date night is announced."
+  },
+  {
+   "id": "tt7064626114655735087",
+   "kind": "TikTok",
+   "title": "JoMo found his Jomontine!",
+   "date": "2022-02-14",
+   "vertical": false,
+   "watch": {
+    "tiktok": "https://www.tiktok.com/@mojomagictv/video/7064626114655735087"
+   },
+   "thumb": "/hub/jomo/tt7064626114655735087.webp",
+   "views": 276,
+   "desc": "JoMo finds his Jomontine."
+  },
+  {
+   "id": "Vr-mT-P5Scg",
+   "kind": "Short",
+   "title": "Jomo learns about FCD",
+   "date": "2022-04-05",
+   "vertical": true,
+   "watch": {
+    "youtube": "https://www.youtube.com/shorts/Vr-mT-P5Scg"
+   },
+   "desc": "A dating-show moment, as a YouTube Short.",
+   "thumb": "/hub/jomo/Vr-mT-P5Scg.webp",
+   "views": 25
+  },
+  {
+   "id": "SolidCoweringButterPhilosoraptor",
+   "kind": "Twitch clip",
+   "title": "Jomo call",
+   "date": "2022-02-13",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/SolidCoweringButterPhilosoraptor-Trds4lFtjmF4ryFP"
+   },
+   "thumb": "/hub/jomo/SolidCoweringButterPhilosoraptor.webp",
+   "vertical": false,
+   "views": 15,
+   "desc": "Jomo takes a call."
+  },
+  {
+   "id": "AliveEnchantingBasenjiPanicBasket",
+   "kind": "Twitch clip",
+   "title": "JoMontine's Day Speed Date Special",
+   "date": "2022-02-13",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/AliveEnchantingBasenjiPanicBasket-a-S5mDSwqGDtCPyk"
+   },
+   "thumb": "/hub/jomo/AliveEnchantingBasenjiPanicBasket.webp",
+   "vertical": false,
+   "views": 6,
+   "desc": "The JoMontine's Day speed-date special, live."
+  },
+  {
+   "id": "v1814419469",
+   "kind": "Twitch highlight",
+   "title": "Jomo goes on an AmOnlyCans date",
+   "date": "2023-05-08",
+   "watch": {
+    "twitch": "https://www.twitch.tv/videos/1814419469"
+   },
+   "desc": "Another date for Jomo, as a stream highlight.",
+   "thumb": "/hub/jomo/v1814419469.webp",
+   "views": 2
+  }
+ ]
+}

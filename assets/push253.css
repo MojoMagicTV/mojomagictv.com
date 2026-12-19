@@ -1,0 +1,6 @@
+/* push253: DJ Ghosty booth fits the viewport with no vertical scrollbar; lane mixer removed */
+.djh[data-ux="3"][data-ui="g"] .djh__mixer{display:none!important}
+@media (width>=761px) and (height>=501px){
+  .djh[data-ux="3"][data-ui="g"] .djh__in{height:min(96vh,calc(100dvh - 16px));max-height:min(96vh,calc(100dvh - 16px));overflow:hidden;grid-template-rows:auto minmax(0,.8fr) minmax(0,1.7fr) minmax(0,1.05fr)}
+  .djh[data-ux="3"][data-ui="g"] .djh__bay,.djh[data-ux="3"][data-ui="g"] .djh__lane.is-setA,.djh[data-ux="3"][data-ui="g"] .djh__lane.is-setB,.djh[data-ux="3"][data-ui="g"] .djh__ctl{min-height:0;overflow:hidden}
+}

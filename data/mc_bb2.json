@@ -1,0 +1,73 @@
+{
+ "_readme": "Minecraft · Build Battle 2 (Mar 2022): clip hub (batch 31, scripts/build_hubs_31.py). One object per post; add more any time. thumb = local file in /public; watch = canonical URL(s) opening in a new tab. All links are MojoMagicTV's own posts.",
+ "updated": "2026-10-31",
+ "title": "Minecraft · Build Battle 2 (Mar 2022)",
+ "items": [
+  {
+   "id": "tt7071616560577711402",
+   "kind": "TikTok",
+   "title": "The biggest stage in the metaverse, live tonight",
+   "date": "2022-03-05",
+   "vertical": false,
+   "watch": {
+    "tiktok": "https://www.tiktok.com/@mojomagictv/video/7071616560577711402"
+   },
+   "thumb": "/hub/minecraft/tt7071616560577711402.webp"
+  },
+  {
+   "id": "HonorableFriendlyMacaroniUncleNox",
+   "kind": "Twitch clip",
+   "title": "Build Battles II - Halftime show featuring MusicByAlxndr",
+   "date": "2022-03-05",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/HonorableFriendlyMacaroniUncleNox-1_1XL7myCsgatqUz"
+   },
+   "thumb": "/hub/minecraft/HonorableFriendlyMacaroniUncleNox.webp",
+   "vertical": false
+  },
+  {
+   "id": "TawdryWimpyMonitorJonCarnage",
+   "kind": "Twitch clip",
+   "title": "HALF TIME SHOW",
+   "date": "2022-03-06",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/TawdryWimpyMonitorJonCarnage-OUhaweyLuosPOsnR"
+   },
+   "thumb": "/hub/minecraft/TawdryWimpyMonitorJonCarnage.webp",
+   "vertical": false
+  },
+  {
+   "id": "ScaryHeartlessNoodleKevinTurtle",
+   "kind": "Twitch clip",
+   "title": "MusicByALXNDR DJ! MOJO!",
+   "date": "2022-03-06",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/ScaryHeartlessNoodleKevinTurtle-Qi4fWeKUIPG_1x99"
+   },
+   "thumb": "/hub/minecraft/ScaryHeartlessNoodleKevinTurtle.webp",
+   "vertical": false
+  },
+  {
+   "id": "TastyEphemeralDelicataSeemsGood",
+   "kind": "Twitch clip",
+   "title": "THATS THE MOTTO! MusicByALXNDR! MOJO!",
+   "date": "2022-03-06",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/TastyEphemeralDelicataSeemsGood-KvA7ZqY0pi7e3uj6"
+   },
+   "thumb": "/hub/minecraft/TastyEphemeralDelicataSeemsGood.webp",
+   "vertical": false
+  },
+  {
+   "id": "UgliestInterestingCurryPipeHype",
+   "kind": "Twitch clip",
+   "title": "Trippyflow New Theme Song",
+   "date": "2022-03-06",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/UgliestInterestingCurryPipeHype-OBoHEMw6dro49dnD"
+   },
+   "thumb": "/hub/minecraft/UgliestInterestingCurryPipeHype.webp",
+   "vertical": false
+  }
+ ]
+}

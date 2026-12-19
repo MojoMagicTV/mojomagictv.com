@@ -1,0 +1,2 @@
+/* push262 (MOJ-118): remove the PERSONAL PHOTOS header (title + subtitle) on Off Camera so the shelf starts right under OFF CAMERA. */
+.offpage.offov [data-offphotos] > .memlane__head { display: none !important; }

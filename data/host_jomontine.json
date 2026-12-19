@@ -1,0 +1,20 @@
+{
+ "_readme": "Game Shows · JoMontine's Day, live: clip hub (batch 43, scripts/build_hubs_43_host.py). All links are MojoMagicTV's own posts; views as shown on the platform on 2026-10-31.",
+ "updated": "2026-10-31",
+ "title": "Game Shows · JoMontine's Day, live",
+ "items": [
+  {
+   "views": 5,
+   "id": "CuriousExquisiteKaleWholeWheat",
+   "kind": "Twitch clip",
+   "title": "JoMontine's Day Speed Date Special (later clip)",
+   "date": "2022-02-12",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/CuriousExquisiteKaleWholeWheat-CEBRUChWFBPMAK-9"
+   },
+   "desc": "Clipped live, later the same night.",
+   "thumb": "/hub/host/CuriousExquisiteKaleWholeWheat.webp",
+   "vertical": false
+  }
+ ]
+}

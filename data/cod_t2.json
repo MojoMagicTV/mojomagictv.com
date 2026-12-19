@@ -1,0 +1,40 @@
+{
+ "_readme": "CoD Tourney 2 · 1v1 Kill Race Tournament (Jun 2022): clip hub (batch 31, scripts/build_hubs_31.py). One object per post; add more any time. thumb = local file in /public; watch = canonical URL(s) opening in a new tab. All links are MojoMagicTV's own posts.",
+ "updated": "2026-10-31",
+ "title": "CoD Tourney 2 · 1v1 Kill Race Tournament (Jun 2022)",
+ "items": [
+  {
+   "id": "pkX0H-5Fyh8",
+   "kind": "Short",
+   "title": "1v1 Kill Race Tournament in Call of Duty Warzone",
+   "date": "2022-06-17",
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=pkX0H-5Fyh8"
+   },
+   "thumb": "/hub/cod/pkX0H-5Fyh8.webp",
+   "vertical": false
+  },
+  {
+   "id": "a0e6HBk0Qek",
+   "kind": "Short",
+   "title": "1v1 Kill Race Tournament FINALS: player reveal",
+   "date": "2022-06-18",
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=a0e6HBk0Qek"
+   },
+   "thumb": "/hub/cod/a0e6HBk0Qek.webp",
+   "vertical": false
+  },
+  {
+   "id": "ReliableFamousMarjoramPanicVis",
+   "kind": "Twitch clip",
+   "title": "Demon vs Demon: 1v1 Kill Race Tournament",
+   "date": "2022-06-19",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/ReliableFamousMarjoramPanicVis-ScMQfsmFyVRe5xXg"
+   },
+   "thumb": "/hub/cod/ReliableFamousMarjoramPanicVis.webp",
+   "vertical": false
+  }
+ ]
+}

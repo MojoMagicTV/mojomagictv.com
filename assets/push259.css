@@ -1,0 +1,30 @@
+/* push259 (MOJ-116): Off Camera reorder (Personal Photos + SX-70 on top, Professional / Bookings below),
+   SX-70 toy 30% smaller than push257, and a transparent Off Camera window over the dimmed/blurred backdrop. */
+.offpage.offov .offpage__in { display: flex; flex-direction: column; }
+.offpage.offov .offcam.offcam--page { display: contents; }
+.offpage.offov .offcam--page > .offcam__head { order: 0; }
+.offpage.offov .offpage__in > [data-offphotos] { order: 1; margin-top: 10px; }
+.offpage.offov .offpage__in > [data-tc22] { order: 2; }
+.offpage.offov .offcam--page > .offcam__wall { order: 3; margin-top: 30px; }
+.offpage.offov .offpage__in > .myride { order: 4; }
+
+/* transparent window: the dimmed/blurred .offpage.offov backdrop shows through */
+.offpage.offov .offov__win { background: transparent; background-image: none;
+  border-color: rgba(236, 232, 223, .16); box-shadow: 0 24px 70px rgba(0, 0, 0, .38); }
+
+/* SX-70 30% smaller: desktop 330px -> 231px, flow 230px -> 161px; caption scales with it */
+@media (min-width: 1024px) {
+  .sx70p257[data-mode="desk"] { top: 0; bottom: auto; right: 2.2%; width: 231px; }
+  .sx70p257[data-mode="desk"] .sx70p257__label { font-size: 14px; margin-top: 0; }
+  .sx70p257[data-mode="desk"] .sx70p257__hint { font-size: 10.5px; }
+  .sx70p257[data-mode="desk"] .sx70p257__credit { width: 250px; font-size: 9px; margin-top: 4px; }
+  .offpage.offov [data-offphotos] > .ppb { margin-top: 236px; }
+}
+@media (max-width: 1023px) {
+  .sx70p257[data-mode="flow"] { width: min(161px, 50%); }
+  .sx70p257[data-mode="flow"] .sx70p257__label { font-size: 13px; }
+  .sx70p257[data-mode="flow"] .sx70p257__hint { font-size: 10.5px; }
+}
+@media (max-width: 760px) {
+  .sx70p257[data-mode="flow"] .sx70p257__credit { max-width: 250px; }
+}

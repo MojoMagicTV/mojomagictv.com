@@ -1,0 +1,59 @@
+{
+ "_readme": "Habibi · Becker: clip hub (b75b DRAFT, scripts/build_hubs_75b.py). One object per post; thumb = local file in /public; watch = canonical URL opening in a new tab. All links are MojoMagicTV's own posts.",
+ "updated": "2026-11-01",
+ "title": "Habibi · Becker",
+ "items": [
+  {
+   "views": 19,
+   "id": "KindBetterAppleMau5",
+   "kind": "Twitch clip",
+   "title": "BECKER!! OH SHOOT! NOOOOOO!!!!! RIP BECKER",
+   "date": "2023-01-29",
+   "desc": "One second Becker is riding shotgun. The next, Habibi is screaming his name down the street.",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/KindBetterAppleMau5-tdWBA2ldfSsCcJYj"
+   },
+   "thumb": "/hub/habibi/KindBetterAppleMau5.webp",
+   "vertical": false
+  },
+  {
+   "views": 17,
+   "id": "RealBadPonyHoneyBadger",
+   "kind": "Twitch clip",
+   "title": "MOJO Rooster Got Attacked",
+   "date": "2022-12-12",
+   "desc": "Somebody laid hands on the rooster. Habibi takes it personally.",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/RealBadPonyHoneyBadger-7hG1VdQLl5s_6Bvl"
+   },
+   "thumb": "/hub/habibi/RealBadPonyHoneyBadger.webp",
+   "vertical": false
+  },
+  {
+   "views": 13,
+   "id": "FrailEvilChipmunkAMPEnergyCherry",
+   "kind": "Twitch clip",
+   "title": "chicken gets in the car",
+   "date": "2023-01-29",
+   "desc": "Becker calls shotgun. Nobody argues with Becker.",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/FrailEvilChipmunkAMPEnergyCherry-j-0fvn6dpRSpX_4-"
+   },
+   "thumb": "/hub/habibi/FrailEvilChipmunkAMPEnergyCherry.webp",
+   "vertical": false
+  },
+  {
+   "views": 111,
+   "id": "SmilingCogentTurtlePastaThat",
+   "kind": "Twitch clip",
+   "title": "My C**k is Gone",
+   "date": "2023-01-25",
+   "desc": "Becker goes missing and Habibi grieves the only way he knows: a song.",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/SmilingCogentTurtlePastaThat-YTpeDptfMNmqzv2I"
+   },
+   "thumb": "/hub/habibi/SmilingCogentTurtlePastaThat.webp",
+   "vertical": false
+  }
+ ]
+}

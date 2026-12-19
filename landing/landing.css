@@ -1,0 +1,34 @@
+/* t907u DRAFT landing: retro TV in an all-white room. Original CSS only, no reference footage/art. */
+*{box-sizing:border-box}html,body{margin:0;height:100%}
+body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#2b2b2d;background:radial-gradient(120% 80% at 50% 38%,#fff 0%,#f7f6f3 55%,#ecebe7 100%)}
+.lr{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(18px,3vh,34px);padding:24px}
+.lr__sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.tv{margin:0;width:min(78vw,640px);position:relative;z-index:1}
+.tv__body{display:grid;grid-template-columns:1fr 18%;gap:4%;padding:5.5%;border-radius:22px;background:linear-gradient(160deg,#3b3c3f 0%,#2a2b2e 45%,#1d1e20 100%);box-shadow:inset 0 2px 0 rgba(255,255,255,.08),inset 0 -6px 14px rgba(0,0,0,.45),0 30px 50px -28px rgba(0,0,0,.35)}
+.tv__screen{position:relative;aspect-ratio:4/3;border-radius:14%/18%;overflow:hidden;background:#0b0c0d;box-shadow:inset 0 0 0 6px #141517,inset 0 0 40px rgba(0,0,0,.9)}
+.tv__video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:url(#crt-bleed) saturate(1.08) contrast(1.06) brightness(.96)} /* t929u: object-fit cover on the 4:3 screen = the 960x720 montage exactly (no crop) */
+.tv__empty{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;color:#cfd3d6;font-size:clamp(12px,2.2vw,17px);text-align:center;letter-spacing:.04em}
+.tv__empty-k{font-size:.72em;letter-spacing:.22em;text-transform:uppercase;opacity:.6}
+.tv__lines{position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(0,0,0,.22) 0 1px,transparent 1px 3px);mix-blend-mode:multiply;opacity:.85} /* t929u: readable dark scanlines, static (no roll/flicker) */
+.tv__glare{position:absolute;inset:0;pointer-events:none;border-radius:inherit;background:radial-gradient(120% 90% at 30% 18%,rgba(255,255,255,.12),transparent 42%),radial-gradient(115% 105% at 50% 50%,transparent 58%,rgba(0,0,0,.42) 86%,rgba(0,0,0,.78) 100%);box-shadow:inset 0 0 28px 6px rgba(0,0,0,.65),inset 0 0 3px 1px rgba(0,0,0,.9)} /* t929u: curved-glass edge falloff + corner shading */
+.tv__glow{position:absolute;inset:0;pointer-events:none;background:radial-gradient(80% 70% at 50% 50%,rgba(150,200,255,.06),transparent 70%);mix-blend-mode:screen} /* t929u: faint phosphor sheen */
+.tv__static{position:absolute;inset:-20%;pointer-events:none;opacity:0;background:repeating-radial-gradient(circle at 37% 61%,rgba(255,255,255,.5) 0 1px,transparent 1px 3px),repeating-radial-gradient(circle at 71% 23%,rgba(0,0,0,.6) 0 1px,transparent 1px 2px)}
+.tv__screen.is-cut .tv__static{opacity:.4}
+.tv__screen.is-glitch .tv__static{opacity:.22} /* t929u: restrained 180 ms static on montage cuts; no brightness flash */
+html.motion-on .tv__screen.is-glitch .tv__static{animation:tvStatic .18s steps(3) both}
+html.motion-on .tv__screen.is-glitch .tv__video{transform:translateX(.6%)} /* tiny horizontal tear, one step */
+html.motion-off .tv__screen.is-glitch .tv__static,html.motion-off .tv__static{display:none}
+html.motion-on .tv__screen.is-cut .tv__static{animation:tvStatic .32s steps(4) both}
+@keyframes tvStatic{0%{transform:translate(0,0)}25%{transform:translate(-3%,2%)}50%{transform:translate(2%,-3%)}75%{transform:translate(-2%,-1%)}100%{transform:translate(0,0);opacity:0}}
+.tv__panel{display:flex;flex-direction:column;align-items:center;gap:12%;padding-top:10%}
+.tv__knob{width:62%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#5a5b5f,#1a1b1d 70%);box-shadow:0 2px 3px rgba(0,0,0,.5)}
+.tv__knob--s{width:44%}
+.tv__grille{flex:1;width:70%;min-height:40px;border-radius:6px;background:repeating-linear-gradient(0deg,#111214 0 3px,#2c2d30 3px 6px)}
+.tv__feet{display:flex;justify-content:space-between;padding:0 14%}.tv__feet span{width:9%;height:12px;border-radius:0 0 6px 6px;background:#1e1f21}
+.lr__shadow{width:min(70vw,560px);height:26px;margin-top:calc(-1 * clamp(18px,3vh,34px) - 10px);border-radius:50%;background:radial-gradient(closest-side,rgba(0,0,0,.22),transparent);filter:blur(4px)}
+.lr__acts{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.lr__btn{display:inline-flex;align-items:center;height:44px;padding:0 22px;border-radius:999px;border:1px solid #2b2b2d;background:#2b2b2d;color:#fff;font:600 15px/1 inherit;letter-spacing:.03em;text-decoration:none;cursor:pointer}
+.lr__btn--ghost{background:transparent;color:#2b2b2d}
+.lr__btn[disabled]{opacity:.45;cursor:default}
+.lr__btn:focus-visible{outline:3px solid #2b2b2d;outline-offset:3px}
+@media (prefers-reduced-motion: reduce){.tv__screen.is-cut .tv__static,.tv__screen.is-glitch .tv__static{animation:none!important;opacity:0!important}.tv__screen.is-glitch .tv__video{transform:none!important}}

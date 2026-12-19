@@ -1,0 +1,84 @@
+{
+ "_readme": "MojoSCARS · Edition 1 (Jan 2022): clip hub (batch 31, scripts/build_hubs_31.py). One object per post; add more any time. thumb = local file in /public; watch = canonical URL(s) opening in a new tab. All links are MojoMagicTV's own posts.",
+ "updated": "2026-10-31",
+ "title": "MojoSCARS · Edition 1 (Jan 2022)",
+ "items": [
+  {
+   "id": "igCZJ_v-7IcRI",
+   "kind": "Instagram video",
+   "title": "Announcement: our first annual MojoSCARS this Saturday",
+   "date": "2022-01-25",
+   "vertical": false,
+   "watch": {
+    "instagram": "https://www.instagram.com/p/CZJ_v-7IcRI/"
+   },
+   "thumb": "/hub/mojoscars/igCZJ_v-7IcRI.webp"
+  },
+  {
+   "id": "igCZNlMyLIQBP",
+   "kind": "Instagram video",
+   "title": "MojoSCARS custom promo video: \"Bring your movie love\"",
+   "date": "2022-01-27",
+   "vertical": false,
+   "watch": {
+    "instagram": "https://www.instagram.com/p/CZNlMyLIQBP/"
+   },
+   "thumb": "/hub/mojoscars/igCZNlMyLIQBP.webp"
+  },
+  {
+   "id": "igCZUPZNLLYBy",
+   "kind": "Instagram",
+   "title": "MojoSCARS title card",
+   "date": "2022-01-29",
+   "vertical": false,
+   "watch": {
+    "instagram": "https://www.instagram.com/p/CZUPZNLLYBy/"
+   },
+   "thumb": "/hub/mojoscars/igCZUPZNLLYBy.webp"
+  },
+  {
+   "id": "igCZUtorvJUxh",
+   "kind": "Instagram",
+   "title": "The nominees: Action category",
+   "date": "2022-01-29",
+   "vertical": false,
+   "watch": {
+    "instagram": "https://www.instagram.com/p/CZUtorvJUxh/"
+   },
+   "thumb": "/hub/mojoscars/igCZUtorvJUxh.webp"
+  },
+  {
+   "id": "igCZUwrloJWti",
+   "kind": "Instagram",
+   "title": "The nominees: Drama category",
+   "date": "2022-01-29",
+   "vertical": false,
+   "watch": {
+    "instagram": "https://www.instagram.com/p/CZUwrloJWti/"
+   },
+   "thumb": "/hub/mojoscars/igCZUwrloJWti.webp"
+  },
+  {
+   "id": "igCZU3_7ip_3_",
+   "kind": "Instagram",
+   "title": "The nominees: Comedy category",
+   "date": "2022-01-29",
+   "vertical": false,
+   "watch": {
+    "instagram": "https://www.instagram.com/p/CZU3_7ip_3_/"
+   },
+   "thumb": "/hub/mojoscars/igCZU3_7ip_3_.webp"
+  },
+  {
+   "id": "igCZcme6WIotf",
+   "kind": "Instagram video",
+   "title": "One of the most embarrassing moments on stream",
+   "date": "2022-02-01",
+   "vertical": false,
+   "watch": {
+    "instagram": "https://www.instagram.com/p/CZcme6WIotf/"
+   },
+   "thumb": "/hub/mojoscars/igCZcme6WIotf.webp"
+  }
+ ]
+}

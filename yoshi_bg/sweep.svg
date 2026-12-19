@@ -1,0 +1,2 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="120" viewBox="0 0 900 120"><defs><filter id="d"><feTurbulence type="fractalNoise" baseFrequency=".9 .04" numOctaves="2" seed="3"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.4 1.7"/><feComposite in="SourceGraphic" operator="in"/></filter></defs>
+<path filter="url(#d)" d="M18 74 C120 40 300 30 480 40 C640 48 780 58 884 44 C800 70 650 84 470 82 C300 80 150 88 30 98 C14 94 8 82 18 74 Z" fill="#e8dcc4"/></svg>

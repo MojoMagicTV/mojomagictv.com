@@ -1,0 +1,112 @@
+{
+  "_readme": "Dr. Yoshi + Dr. Tripp, CONFIRMED content only (moj54 draft). Every item has Dr. Yoshi and Dr. Tripp together in the scene (title/caption, transcript or frame check). The old 38-item list is kept untouched at /data/yoshi_tripp.json. layout 'story' = the redesigned gallery (hero, intro, featured stream with jump-in times, clips in date order).",
+  "updated": "2026-12-12",
+  "layout": "story",
+  "title": "Dr. Yoshi + Dr. Tripp",
+  "hero": {
+    "src": "/hub/yoshi_tripp_confirmed/hero_day29.webp",
+    "width": 1200,
+    "height": 675,
+    "alt": "Dr. Tripp in a brown hat and red vest faces Dr. Yoshi, who is seen from behind in his bowler hat, on a lawn.",
+    "kicker": "Day 29, Aug 24, 2025",
+    "caption": "Dr. Tripp (front) faces Dr. Yoshi (back to us, bowler hat)."
+  },
+  "intro": [
+    "Dr. Tripp is the county's Chief Medical Officer, played by Samurai_Genetics. He gears Dr. Yoshi up for the frontier, then becomes his test subject.",
+    "Dr. Yoshi (Dr. Nagai Nagayoshi) arrived in August 2025. This page keeps only the moments where the two doctors are on screen together."
+  ],
+  "facts": [
+    [
+      "Played by",
+      "Samurai_Genetics"
+    ],
+    [
+      "Role",
+      "Chief Medical Officer"
+    ],
+    [
+      "Partner",
+      "Dr. Yoshi (Dr. Nagai Nagayoshi)"
+    ]
+  ],
+  "items": [
+    {
+      "id": "tw2579419924",
+      "kind": "Stream highlight",
+      "featured": true,
+      "date": "2025-08-24",
+      "vertical": false,
+      "title": "Day 29: Dr. Yoshi and Dr. Tripp",
+      "desc": "The long stream: Tripp's dance, a shellfish experiment, the mushroom pie, a $75 bill and a $5 bet.",
+      "thumb": "/hub/yoshi_tripp_confirmed/day29_vod.webp",
+      "watch": {
+        "twitch": "https://www.twitch.tv/videos/2579419924"
+      },
+      "chapters": [
+        {
+          "t": 8940,
+          "label": "2:29:00",
+          "title": "Tripp's new dance"
+        },
+        {
+          "t": 9180,
+          "label": "2:33:00",
+          "title": "The shellfish experiment"
+        },
+        {
+          "t": 9811,
+          "label": "2:43:31",
+          "title": "The mushroom pie. Tripp speaks Japanese"
+        },
+        {
+          "t": 11618,
+          "label": "3:13:38",
+          "title": "Throwing knives, then the $75 bill"
+        },
+        {
+          "t": 13161,
+          "label": "3:39:21",
+          "title": "The $5 bet"
+        }
+      ]
+    },
+    {
+      "id": "tt7546324430767574327",
+      "kind": "TikTok",
+      "date": "2025-09-04",
+      "vertical": true,
+      "views": 42600,
+      "title": "Dr. Tripp and Dr. Nagai Find Themselves in a Sticky Situation",
+      "thumb": "/hub/yoshi/tt7546324430767574327.webp",
+      "watch": {
+        "tiktok": "https://www.tiktok.com/@mojomagictv/video/7546324430767574327"
+      }
+    },
+    {
+      "id": "o3PmugLQI4s",
+      "kind": "Short",
+      "date": "2025-10-28",
+      "vertical": true,
+      "title": "Dr. Tripp Performs a New Dance, \"A Doctor Thing\". Dr. Yoshi Has Questions!",
+      "from": "From Day 29, 2:29:00",
+      "thumb": "/hub/yoshi_tripp/o3PmugLQI4s.webp",
+      "watch": {
+        "youtube": "https://www.youtube.com/shorts/o3PmugLQI4s",
+        "tiktok": "https://www.tiktok.com/@mojomagictv/video/7566309912251256078"
+      }
+    },
+    {
+      "id": "0R0h-5-4qwM",
+      "kind": "Short",
+      "date": "2025-10-29",
+      "vertical": true,
+      "title": "Tripp and Yoshi Make a Wild West Kinda Bet!",
+      "from": "From Day 29, 3:39:21",
+      "thumb": "/hub/yoshi_tripp/0R0h-5-4qwM.webp",
+      "watch": {
+        "youtube": "https://www.youtube.com/shorts/0R0h-5-4qwM",
+        "tiktok": "https://www.tiktok.com/@mojomagictv/video/7566752486191598862"
+      }
+    }
+  ]
+}

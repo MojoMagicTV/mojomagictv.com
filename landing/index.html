@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>MojoMagicTV</title>
+<script>try { document.documentElement.classList.add(localStorage.getItem('mojo:motion') === 'off' ? 'motion-off' : 'motion-on'); } catch (e) { document.documentElement.classList.add('motion-on'); }</script>
+<link rel="stylesheet" href="./landing.css" />
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+  <!-- t929u: soft phosphor colour bleed: red shifted 1px left, blue 1px right, recombined; mild blur bloom -->
+  <filter id="crt-bleed" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+    <feColorMatrix in="SourceGraphic" type="matrix" values="1 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0" result="r"/><feOffset in="r" dx="-1" result="r2"/>
+    <feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 0  0 1 0 0 0  0 0 0 0 0  0 0 0 1 0" result="g"/>
+    <feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 1 0 0  0 0 0 1 0" result="b"/><feOffset in="b" dx="1" result="b2"/>
+    <feBlend in="r2" in2="g" mode="screen" result="rg"/><feBlend in="rg" in2="b2" mode="screen" result="rgb"/>
+    <feGaussianBlur in="rgb" stdDeviation="1.6" result="bloom"/><feBlend in="rgb" in2="bloom" mode="screen"/>
+  </filter></defs></svg>
+<main class="lr" aria-labelledby="lr-h">
+  <h1 class="lr__sr" id="lr-h">MojoMagicTV</h1>
+  <figure class="tv" aria-label="Retro TV">
+    <div class="tv__body">
+      <div class="tv__screen" data-screen>
+        <video class="tv__video" data-video muted playsinline preload="metadata" poster="./media/poster.jpg" aria-label="Channel highlight montage" hidden></video>
+        <div class="tv__empty" data-empty><span class="tv__empty-k">Coming soon</span><span>The channel's biggest moments</span></div>
+        <div class="tv__static" aria-hidden="true"></div>
+        <div class="tv__glow" aria-hidden="true"></div>
+        <div class="tv__lines" aria-hidden="true"></div>
+        <div class="tv__glare" aria-hidden="true"></div>
+      </div>
+      <div class="tv__panel" aria-hidden="true"><span class="tv__knob"></span><span class="tv__knob tv__knob--s"></span><span class="tv__grille"></span></div>
+    </div>
+    <div class="tv__feet" aria-hidden="true"><span></span><span></span></div>
+  </figure>
+  <div class="lr__shadow" aria-hidden="true"></div>
+  <div class="lr__acts">
+    <button type="button" class="lr__btn lr__btn--ghost" data-sound aria-pressed="false">Sound: off</button>
+    <a class="lr__btn" href="/#/bojo" data-continue>Meet the players →</a>
+  </div>
+  <p class="lr__sr" data-live aria-live="polite"></p>
+</main>
+<script type="module" src="./landing.js"></script>
+</body>
+</html>

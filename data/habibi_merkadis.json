@@ -1,0 +1,59 @@
+{
+ "_readme": "Habibi · The Merkadis: clip hub (b75b DRAFT, scripts/build_hubs_75b.py). One object per post; thumb = local file in /public; watch = canonical URL opening in a new tab. All links are MojoMagicTV's own posts.",
+ "updated": "2026-11-01",
+ "title": "Habibi · The Merkadis",
+ "items": [
+  {
+   "views": 292,
+   "id": "ZxFXphO1JzA",
+   "kind": "Music video",
+   "title": "Habibi - \"My MerKAdec\" (Official Music Video)",
+   "date": "2023-03-05",
+   "desc": "Habibi wrote his car a love song. It is a Merkadis. He will not be taking questions.",
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=ZxFXphO1JzA"
+   },
+   "thumb": "/hub/habibi/ZxFXphO1JzA.webp",
+   "vertical": false
+  },
+  {
+   "views": 143,
+   "id": "FpXSq_pWmQA",
+   "kind": "Episode",
+   "title": "I Bought a Brand New MerCEdes (Episode 3)",
+   "date": "2023-03-04",
+   "desc": "Brand new car, keys in hand, and not one correct way to say its name.",
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=FpXSq_pWmQA"
+   },
+   "thumb": "/hub/habibi/FpXSq_pWmQA.webp",
+   "vertical": false
+  },
+  {
+   "views": 44,
+   "id": "NrmXeT1JIsU",
+   "kind": "YouTube",
+   "title": "Habibi Gets in a Wild POLICE CHASE in an AMG Mercedes",
+   "date": "2023-03-26",
+   "desc": "The Merkadis was not built for this. Habibi drives it like it was.",
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=NrmXeT1JIsU"
+   },
+   "thumb": "/hub/habibi/NrmXeT1JIsU.webp",
+   "vertical": false
+  },
+  {
+   "views": 1239,
+   "id": "6mD8R6HRm4M",
+   "kind": "Short",
+   "title": "I Bought a Mercedes, Then Ruined It All",
+   "date": "2023-03-06",
+   "desc": "Proud owner to total loss in ten seconds.",
+   "watch": {
+    "youtube": "https://www.youtube.com/shorts/6mD8R6HRm4M"
+   },
+   "thumb": "/hub/habibi/6mD8R6HRm4M.webp",
+   "vertical": true
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+/* push256: MOJ-110 blue_jacket face framing, MOJ-112 DJ Ghosty wheel label alignment, MOJ-113 remove Robot & Repeat R styling */
+
+/* MOJ-110: Frame blue_jacket.webp cleanly around face (hairline to chin) */
+.memlane--photos[data-layout="box"] .memlane__tile[data-id="bluejacket"] .memlane__imgs img,
+.memlane__tile[data-id="bluejacket"] .memlane__imgs img,
+.ppb__pol[data-id="bluejacket"] .ppb__img img {
+  object-position: 50% 42% !important;
+}
+
+/* MOJ-112: Keep DJ Ghosty radial dials strictly 1:1 square so every wedge label sits dead-center inside its wedge */
+.djh[data-ux="3"][data-ui="g"] .djh__bay {
+  place-items: stretch center !important;
+}
+.djh[data-ux="3"][data-ui="g"] .djh__dial {
+  container-type: normal !important;
+  aspect-ratio: 1 / 1 !important;
+  width: auto !important;
+  height: 100% !important;
+  max-width: 100% !important;
+  max-height: 100% !important;
+  justify-self: center !important;
+  align-self: center !important;
+  margin: 0 auto !important;
+}
+.djh[data-ux="3"][data-ui="g"] .djh__dseg {
+  left: calc(50% + cos(var(--mid)) * 38%) !important;
+  top: calc(50% + sin(var(--mid)) * 38%) !important;
+  width: 18% !important;
+  height: 18% !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  transform: translate(-50%, -50%) !important;
+}
+.djh[data-ux="3"][data-ui="g"] .djh__dseg[aria-pressed="true"] {
+  transform: translate(-50%, -50%) scale(1.06) !important;
+}
+.djh[data-ux="3"][data-ui="g"] .djh__dseg-lab {
+  display: block !important;
+  font-size: clamp(8px, 0.72vw, 10.5px) !important;
+  max-width: none !important;
+  overflow: visible !important;
+}
+
+/* MOJ-113: Remove Robot UI completely & style Repeat (R) active state */
+.djh__voice {
+  display: none !important;
+}
+.djh__pr[data-pad-repeat] {
+  color: #a7a39a;
+  background: #0d0f12cc;
+  border: 1px solid #ffffff2e;
+  transition: background 120ms, color 120ms, border-color 120ms, box-shadow 120ms;
+}
+.djh__pr[data-pad-repeat]:hover {
+  color: #ece8df;
+  border-color: #d8c497aa;
+}
+.djh__pr[data-pad-repeat][aria-pressed="true"] {
+  color: #0b0c0e !important;
+  background: #d8c497 !important;
+  border-color: #f3e4bd !important;
+  box-shadow: 0 0 10px #c9a86a99 !important;
+}
+.djh__pw.is-repeat > .djh__pad {
+  border-color: #d8c497 !important;
+  box-shadow: inset 0 0 0 1px #c9a86a66, 0 0 12px #c9a86a55 !important;
+}

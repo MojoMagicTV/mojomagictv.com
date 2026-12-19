@@ -1,0 +1,55 @@
+{
+ "_readme": "Dr. Yoshi · shady dealings (RP): clip hub (batch 31, scripts/build_hubs_31.py). One object per post; add more any time. thumb = local file in /public; watch = canonical URL(s) opening in a new tab. All links are MojoMagicTV's own posts.",
+ "updated": "2026-10-31",
+ "title": "Dr. Yoshi · shady dealings (RP)",
+ "items": [
+  {
+   "views": 8067,
+   "id": "tt7556065561780800782",
+   "kind": "TikTok",
+   "title": "Dr. Yoshi Was a Gangster?",
+   "date": "2025-09-30",
+   "vertical": true,
+   "watch": {
+    "tiktok": "https://www.tiktok.com/@mojomagictv/video/7556065561780800782"
+   },
+   "thumb": "/hub/yoshi/tt7556065561780800782.webp"
+  },
+  {
+   "views": 384,
+   "id": "5wZf7SWy6VM",
+   "kind": "Short",
+   "title": "Dr. Nagayoshi Was a Gangstar?",
+   "date": "2025-08-25",
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=5wZf7SWy6VM"
+   },
+   "thumb": "/hub/yoshi/5wZf7SWy6VM.webp",
+   "vertical": false
+  },
+  {
+   "views": 7,
+   "id": "IntelligentVivaciousTireCoolStoryBro",
+   "kind": "Twitch clip",
+   "title": "Yakuza Yoshi",
+   "date": "2025-10-06",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/IntelligentVivaciousTireCoolStoryBro-KR-CDjEJmn1EvXE8"
+   },
+   "thumb": "/hub/yoshi/IntelligentVivaciousTireCoolStoryBro.webp",
+   "vertical": false
+  },
+  {
+   "views": 11,
+   "id": "UnsightlyWiseFennelDancingBanana",
+   "kind": "Twitch clip",
+   "title": "The demon wants Dr Yoshi dead! #VoodooMamaJuju",
+   "date": "2025-10-30",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/UnsightlyWiseFennelDancingBanana-15WG9LGPnoBt_y0T"
+   },
+   "thumb": "/hub/yoshi/UnsightlyWiseFennelDancingBanana.webp",
+   "vertical": false
+  }
+ ]
+}

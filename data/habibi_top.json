@@ -1,0 +1,103 @@
+{
+ "_readme": "Habibi · top clips: clip hub (batch 31, scripts/build_hubs_31.py). One object per post; add more any time. thumb = local file in /public; watch = canonical URL(s) opening in a new tab. All links are MojoMagicTV's own posts.",
+ "updated": "2026-10-31",
+ "title": "Habibi · top clips",
+ "items": [
+  {
+   "views": 75,
+   "id": "LittleHandsomeFalconFrankerZ",
+   "kind": "Twitch clip",
+   "title": "Habibi gets beat down by Smiley for not taking care of his baby!",
+   "date": "2024-06-27",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/LittleHandsomeFalconFrankerZ-druO_I7c-ws7f0r5"
+   },
+   "thumb": "/hub/habibi/LittleHandsomeFalconFrankerZ.webp",
+   "vertical": false
+  },
+  {
+   "views": 65,
+   "id": "HardWiseBarracudaKlappa",
+   "kind": "Twitch clip",
+   "title": "Habibi Rips Nervous Gas",
+   "date": "2023-09-21",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/HardWiseBarracudaKlappa-ilTu2TUL5ysENYxb"
+   },
+   "thumb": "/hub/habibi/HardWiseBarracudaKlappa.webp",
+   "vertical": false
+  },
+  {
+   "views": 17,
+   "id": "SpikyLitigiousDadSmoocherZ",
+   "kind": "Twitch clip",
+   "title": "Habibi 2: The Revenge of Habibi",
+   "date": "2022-10-12",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/SpikyLitigiousDadSmoocherZ-NuoszsUOeYhl7nQ9"
+   },
+   "thumb": "/hub/habibi/SpikyLitigiousDadSmoocherZ.webp",
+   "vertical": false
+  },
+  {
+   "views": 13,
+   "id": "RacyBusyCroissantTriHard",
+   "kind": "Twitch clip",
+   "title": "Habibi Goes Back To The Middle East. Part II",
+   "date": "2023-01-23",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/RacyBusyCroissantTriHard-biNC8vX5LUMDkRmN"
+   },
+   "thumb": "/hub/habibi/RacyBusyCroissantTriHard.webp",
+   "vertical": false
+  },
+  {
+   "views": 13,
+   "id": "GleamingHonorableRamenKeepo",
+   "kind": "Twitch clip",
+   "title": "A Tale of Habibi: Prince of the Yee-Yees",
+   "date": "2022-09-28",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/GleamingHonorableRamenKeepo-7f3v9A-xc8f368vl"
+   },
+   "thumb": "/hub/habibi/GleamingHonorableRamenKeepo.webp",
+   "vertical": false
+  },
+  {
+   "views": 13,
+   "id": "FrozenAnimatedAntRuleFive",
+   "kind": "Twitch clip",
+   "title": "Habibi gets run over in front of the bolice",
+   "date": "2023-11-05",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/FrozenAnimatedAntRuleFive-Z6G4ZowVXhIvhzcs"
+   },
+   "thumb": "/hub/habibi/FrozenAnimatedAntRuleFive.webp",
+   "vertical": false
+  },
+  {
+   "views": 9,
+   "id": "CrackyTalentedHedgehogSoBayed",
+   "kind": "Twitch clip",
+   "title": "Lonely Habibi",
+   "date": "2022-09-24",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/CrackyTalentedHedgehogSoBayed-93LIRdBwjevXhWz9"
+   },
+   "thumb": "/hub/habibi/CrackyTalentedHedgehogSoBayed.webp",
+   "vertical": false
+  },
+  {
+   "views": 9,
+   "id": "AmazonianBlushingStapleKappaWealth",
+   "kind": "Twitch clip",
+   "title": "Lost little Habibi got scared",
+   "date": "2023-10-29",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/AmazonianBlushingStapleKappaWealth-jKpYYXhhBIYeK13Z"
+   },
+   "thumb": "/hub/habibi/AmazonianBlushingStapleKappaWealth.webp",
+   "vertical": false
+  }
+ ]
+}

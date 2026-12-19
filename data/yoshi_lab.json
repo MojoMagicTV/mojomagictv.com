@@ -1,0 +1,79 @@
+{
+ "_readme": "Dr. Yoshi · Lab Work: clip hub (batch 31, scripts/build_hubs_31.py). One object per post; add more any time. thumb = local file in /public; watch = canonical URL(s) opening in a new tab. All links are MojoMagicTV's own posts.",
+ "updated": "2026-10-31",
+ "title": "Dr. Yoshi · Lab Work",
+ "items": [
+  {
+   "views": 3352,
+   "id": "tt7556384216234216717",
+   "kind": "TikTok",
+   "title": "Dr. Yoshi Meets an Itchy Hobo, Offers Japanese Medicine!",
+   "date": "2025-10-01",
+   "vertical": true,
+   "watch": {
+    "tiktok": "https://www.tiktok.com/@mojomagictv/video/7556384216234216717"
+   },
+   "thumb": "/hub/yoshi/tt7556384216234216717.webp"
+  },
+  {
+   "views": 802,
+   "id": "tt7542581460197330231",
+   "kind": "TikTok",
+   "title": "Dr. Nagayoshi Hits a Power Up 長井 長義",
+   "date": "2025-08-25",
+   "vertical": true,
+   "watch": {
+    "tiktok": "https://www.tiktok.com/@mojomagictv/video/7542581460197330231"
+   },
+   "thumb": "/hub/yoshi/tt7542581460197330231.webp"
+  },
+  {
+   "views": 7,
+   "id": "EnthusiasticConcernedSalsifyBatChest",
+   "kind": "Twitch clip",
+   "title": "Drugs are bad, mmkay?",
+   "date": "2025-09-26",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/EnthusiasticConcernedSalsifyBatChest-bExcPmWq80G7SAxY"
+   },
+   "thumb": "/hub/yoshi/EnthusiasticConcernedSalsifyBatChest.webp",
+   "vertical": false
+  },
+  {
+   "views": 21,
+   "id": "KnottyAdorableWoodpeckerPanicBasket",
+   "kind": "Twitch clip",
+   "title": "Methamphetamine Psychosis (Bojo Sees Some Weird Stuff)",
+   "date": "2025-09-28",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/KnottyAdorableWoodpeckerPanicBasket-kB6y6xJ0UOmzVqrp"
+   },
+   "thumb": "/hub/yoshi/KnottyAdorableWoodpeckerPanicBasket.webp",
+   "vertical": false
+  },
+  {
+   "views": 7,
+   "id": "PlainFaintWasabiMoreCowbell",
+   "kind": "Twitch clip",
+   "title": "Dr. Yoshi is not all he seems...",
+   "date": "2025-09-25",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/PlainFaintWasabiMoreCowbell-Mj4giG9AZUjevHm6"
+   },
+   "thumb": "/hub/yoshi/PlainFaintWasabiMoreCowbell.webp",
+   "vertical": false
+  },
+  {
+   "views": 5,
+   "id": "SuccessfulImportantAlbatrossKeepo",
+   "kind": "Twitch clip",
+   "title": "Inspector Yoshi",
+   "date": "2025-10-18",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/SuccessfulImportantAlbatrossKeepo-Ot2jND75bDnbaK1U"
+   },
+   "thumb": "/hub/yoshi/SuccessfulImportantAlbatrossKeepo.webp",
+   "vertical": false
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "_readme": "Minecraft · Build Battle 1 (Feb 2022): clip hub (batch 31, scripts/build_hubs_31.py). One object per post; add more any time. thumb = local file in /public; watch = canonical URL(s) opening in a new tab. All links are MojoMagicTV's own posts.",
+ "updated": "2026-10-31",
+ "title": "Minecraft · Build Battle 1 (Feb 2022)",
+ "items": [
+  {
+   "id": "igCZd8zN-IEUJ",
+   "kind": "Instagram video",
+   "title": "Villager News: Build Battle promo (made with friends from the community)",
+   "date": "2022-02-02",
+   "vertical": false,
+   "watch": {
+    "instagram": "https://www.instagram.com/p/CZd8zN-IEUJ/"
+   },
+   "thumb": "/hub/minecraft/igCZd8zN-IEUJ.webp"
+  },
+  {
+   "id": "tt7060321313977814319",
+   "kind": "TikTok",
+   "title": "Sign up NOW for the build battle",
+   "date": "2022-02-02",
+   "vertical": false,
+   "watch": {
+    "tiktok": "https://www.tiktok.com/@mojomagictv/video/7060321313977814319"
+   },
+   "thumb": "/hub/minecraft/tt7060321313977814319.webp"
+  },
+  {
+   "id": "tt7060490151524371758",
+   "kind": "TikTok",
+   "title": "2 days to sign up for our first build battle",
+   "date": "2022-02-03",
+   "vertical": false,
+   "watch": {
+    "tiktok": "https://www.tiktok.com/@mojomagictv/video/7060490151524371758"
+   },
+   "thumb": "/hub/minecraft/tt7060490151524371758.webp"
+  },
+  {
+   "id": "DiligentResourcefulSushiAMPEnergy",
+   "kind": "Twitch clip",
+   "title": "MOJO BUILD BATTLES",
+   "date": "2022-02-06",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/DiligentResourcefulSushiAMPEnergy-_ctYojEDEdEX7KSE"
+   },
+   "thumb": "/hub/minecraft/DiligentResourcefulSushiAMPEnergy.webp",
+   "vertical": false
+  },
+  {
+   "id": "SquareFamousEchidnaRalpherZ",
+   "kind": "Twitch clip",
+   "title": "Among Us Sus Roller Coaster",
+   "date": "2022-02-06",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/SquareFamousEchidnaRalpherZ-jzIUXTbVhfE7msj0"
+   },
+   "thumb": "/hub/minecraft/SquareFamousEchidnaRalpherZ.webp",
+   "vertical": false
+  },
+  {
+   "id": "HungryDarkDiamondDxAbomb",
+   "kind": "Twitch clip",
+   "title": "WRNG = WARNING",
+   "date": "2022-02-06",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/HungryDarkDiamondDxAbomb-hNCN_FqWAXswK4Pe"
+   },
+   "thumb": "/hub/minecraft/HungryDarkDiamondDxAbomb.webp",
+   "vertical": false
+  },
+  {
+   "id": "RealBashfulTroutPicoMause",
+   "kind": "Twitch clip",
+   "title": "Recap",
+   "date": "2022-02-15",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/RealBashfulTroutPicoMause-bmQAMoX4yIbkBcXY"
+   },
+   "thumb": "/hub/minecraft/RealBashfulTroutPicoMause.webp",
+   "vertical": false
+  }
+ ]
+}

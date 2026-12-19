@@ -1,0 +1,37 @@
+/* push261 (MOJ-118): Off Camera layout - remove top-left header photo, 4-across shelf (3 Polaroid boxes + SX-70),
+   even Professional / Bookings row, unclipped open-state rotate hint. */
+.offpage.offov .offcam__head > .offcam__cam { display: none !important; }
+.offpage.offov .offcam__head { gap: 0; }
+
+@media (min-width: 1024px) {
+  .offpage.offov [data-offphotos] { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+    column-gap: 16px; row-gap: 0; align-items: start; padding: 0 8px; box-sizing: border-box; }
+  .offpage.offov [data-offphotos] > .memlane__head { grid-column: 1 / -1; grid-row: 1; margin-bottom: 14px; }
+  .offpage.offov [data-offphotos] > .ppb,
+  .offpage.offov [data-offphotos] .ppb__boxes { display: contents; }
+  .offpage.offov [data-offphotos] .ppb__col { grid-row: 2; }
+  .offpage.offov [data-offphotos] .ppb__col[data-ppb-col="a"] { grid-column: 1; }
+  .offpage.offov [data-offphotos] .ppb__col[data-ppb-col="b"] { grid-column: 2; }
+  .offpage.offov [data-offphotos] .ppb__col[data-ppb-col="c"] { grid-column: 3; }
+  .offpage.offov [data-offphotos] .ppb__box { width: min(236px, 100%); }
+  .offpage.offov [data-offphotos] .ppb__spread { grid-column: 1 / -1; grid-row: 3; }
+  .offpage.offov [data-offphotos] > .sx70p257[data-mode="desk"] { position: relative; top: auto; right: auto; bottom: auto;
+    grid-column: 4; grid-row: 2; width: min(231px, 100%); justify-self: center; align-self: start; margin: 0; }
+  .offpage.offov [data-offphotos] > .sx70p257[data-mode="desk"] .sx70p257__credit { width: 100%; max-width: 250px; }
+}
+/* open-state rotate hint: wrap inside the toy stage so it never runs past the window edge */
+.offpage .sx70p257 .sx70-toy-hint { white-space: normal !important; width: max-content; max-width: 100% !important;
+  box-sizing: border-box; text-align: center; overflow: visible !important; line-height: 1.25 !important; }
+
+/* Professional + Bookings: even side-by-side across the row */
+@media (min-width: 761px) {
+  .offpage.offov .offcam--page > .offcam__wall.offcam__wall--proonly { grid-template-columns: repeat(2, minmax(0, 1fr));
+    justify-content: stretch; gap: 22px 24px; padding-left: 8px; padding-right: 8px; }
+  .offpage.offov .offcam__wall--proonly .pro--ph { display: grid; grid-template-columns: minmax(0, 240px) minmax(0, 1fr);
+    align-content: center; align-items: center; gap: 8px 26px; padding: 22px 26px; }
+  .offpage.offov .offcam__wall--proonly .pro--ph .pro__ph { grid-row: 1 / span 3; width: 100%; }
+  .offpage.offov .offcam__wall--proonly .pro--ph .pro__ph img { max-height: 250px; }
+  .offpage.offov .offcam__wall--proonly .pro--svc { padding: 22px 26px; }
+}
+/* open-state hint sits below the opened camera so it never covers the lid */
+.offpage .sx70p257.is-open .sx70-toy-hint { top: calc(100% + 62px) !important; }

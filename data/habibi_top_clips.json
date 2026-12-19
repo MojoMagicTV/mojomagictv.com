@@ -1,0 +1,1015 @@
+{
+ "captured_at": "2026-11-02",
+ "ranking": "total_views (YouTube + TikTok + Instagram, same clip summed only on high-confidence matches)",
+ "sources": {
+  "youtube": {
+   "profile_url": "https://www.youtube.com/@HabibiRP",
+   "method": "yt-dlp metadata only (--flat-playlist on /videos and /shorts, then --skip-download -J per top video); no media downloaded",
+   "captured_at": "2026-11-02"
+  },
+  "tiktok": {
+   "profile_url": "https://www.tiktok.com/@habibirp1",
+   "method": "yt-dlp --flat-playlist -J (metadata only, no media); browser read was captcha-blocked",
+   "posts_read": 50,
+   "captured_at": "2026-11-02"
+  },
+  "instagram": {
+   "profile_url": "https://www.instagram.com/habibiroleplay/",
+   "method": "public profile reel grid view counts (top 10 reels; Co70go-JKM8 skipped, unclear count)",
+   "captured_at": "2026-11-02"
+  }
+ },
+ "platforms_present": [
+  "youtube",
+  "tiktok",
+  "instagram"
+ ],
+ "matches": [
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@habibirp1/video/7217610415755545902",
+   "matched_to": "https://www.youtube.com/shorts/94NV_11M6AM",
+   "confidence": "high",
+   "signals": {
+    "title_jaccard": 0.67,
+    "duration_diff_s": 1,
+    "date_diff_days": 3
+   },
+   "merged": true
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@habibirp1/video/7216468816295988522",
+   "matched_to": "https://www.youtube.com/shorts/Uy4hDRm_CSc",
+   "confidence": "high",
+   "signals": {
+    "title_jaccard": 0.5,
+    "duration_diff_s": 0,
+    "date_diff_days": 3
+   },
+   "merged": true
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@habibirp1/video/7214865272996498731",
+   "matched_to": "https://www.youtube.com/shorts/CLVfUFRB8uM",
+   "confidence": "high",
+   "signals": {
+    "title_jaccard": 0.5,
+    "duration_diff_s": 1,
+    "date_diff_days": 1
+   },
+   "merged": true
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@habibirp1/video/7212445657867488554",
+   "matched_to": "https://www.youtube.com/shorts/RuRMahPUy6k",
+   "confidence": "high",
+   "signals": {
+    "title_jaccard": 1.0,
+    "duration_diff_s": 1,
+    "date_diff_days": 1
+   },
+   "merged": true
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@habibirp1/video/7211682064217804078",
+   "matched_to": "https://www.youtube.com/shorts/rITmqxLelP0",
+   "confidence": "high",
+   "signals": {
+    "title_jaccard": 0.75,
+    "duration_diff_s": 1,
+    "date_diff_days": 1
+   },
+   "merged": true
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@habibirp1/video/7209596431085178155",
+   "matched_to": "https://www.youtube.com/shorts/bZWmEKJFN0I",
+   "confidence": "high",
+   "signals": {
+    "title_jaccard": 1.0,
+    "duration_diff_s": 1,
+    "date_diff_days": 1
+   },
+   "merged": true
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@habibirp1/video/7209152143972912426",
+   "matched_to": "https://www.youtube.com/shorts/9pj6qeq6q9Y",
+   "confidence": "high",
+   "signals": {
+    "title_jaccard": 0.6,
+    "duration_diff_s": 0,
+    "date_diff_days": 1
+   },
+   "merged": true
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@habibirp1/video/7208626777063787819",
+   "matched_to": "https://www.youtube.com/shorts/eYOZjOf-Suk",
+   "confidence": "high",
+   "signals": {
+    "title_jaccard": 1.0,
+    "duration_diff_s": 0,
+    "date_diff_days": 1
+   },
+   "merged": true
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@habibirp1/video/7206840548890578218",
+   "matched_to": "https://www.youtube.com/shorts/1RM4u_xhP94",
+   "confidence": "high",
+   "signals": {
+    "title_jaccard": 0.75,
+    "duration_diff_s": 1,
+    "date_diff_days": 0
+   },
+   "merged": true
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@habibirp1/video/7205568174979403050",
+   "matched_to": "https://www.youtube.com/shorts/eMQQxa88DL0",
+   "confidence": "high",
+   "signals": {
+    "title_jaccard": 0.6,
+    "duration_diff_s": 1,
+    "date_diff_days": 2
+   },
+   "merged": true
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@habibirp1/video/7204971907559542059",
+   "matched_to": "https://www.youtube.com/shorts/Kb4GEk05-1I",
+   "confidence": "high",
+   "signals": {
+    "title_jaccard": 0.5,
+    "duration_diff_s": 1,
+    "date_diff_days": 1
+   },
+   "merged": true
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@habibirp1/video/7204433851769326894",
+   "matched_to": "https://www.youtube.com/shorts/VWTNF2jVRcU",
+   "confidence": "high",
+   "signals": {
+    "title_jaccard": 1.0,
+    "duration_diff_s": 1,
+    "date_diff_days": 1
+   },
+   "merged": true
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@habibirp1/video/7204236286356458794",
+   "matched_to": "https://www.youtube.com/shorts/qnNQbxRHb0M",
+   "confidence": "high",
+   "signals": {
+    "title_jaccard": 1.0,
+    "duration_diff_s": 1,
+    "date_diff_days": 0
+   },
+   "merged": true
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@habibirp1/video/7202678921094122795",
+   "matched_to": "https://www.youtube.com/shorts/S7JCTCGPI6g",
+   "confidence": "high",
+   "signals": {
+    "title_jaccard": 0.8,
+    "duration_diff_s": 0,
+    "date_diff_days": 0
+   },
+   "merged": true
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@habibirp1/video/7201986027806854443",
+   "matched_to": "https://www.youtube.com/shorts/hua0Wq18cjw",
+   "confidence": "high",
+   "signals": {
+    "title_jaccard": 1.0,
+    "duration_diff_s": 1,
+    "date_diff_days": 0
+   },
+   "merged": true
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@habibirp1/video/7201553478131551534",
+   "matched_to": "https://www.youtube.com/shorts/NLp76oPIKac",
+   "confidence": "high",
+   "signals": {
+    "title_jaccard": 1.0,
+    "duration_diff_s": 1,
+    "date_diff_days": 0
+   },
+   "merged": true
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@habibirp1/video/7201310679695920426",
+   "matched_to": "https://www.youtube.com/shorts/LZ2Uj-qMzX8",
+   "confidence": "high",
+   "signals": {
+    "title_jaccard": 0.5,
+    "duration_diff_s": 1,
+    "date_diff_days": 0
+   },
+   "merged": true
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/habibiroleplay/reel/CpGKanUJXg5/",
+   "matched_to": "https://www.tiktok.com/@habibirp1/video/7204169391100103982",
+   "confidence": "high",
+   "signals": {
+    "title_jaccard": 1.0,
+    "duration_diff_s": null,
+    "date_diff_days": 0
+   },
+   "merged": true
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/habibiroleplay/reel/CpK5StdPlqP/",
+   "matched_to": "https://www.youtube.com/shorts/Kb4GEk05-1I",
+   "confidence": "high",
+   "signals": {
+    "title_jaccard": 0.5,
+    "duration_diff_s": null,
+    "date_diff_days": 1
+   },
+   "merged": true
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/habibiroleplay/reel/CpRboeeMGGq/",
+   "matched_to": "https://www.tiktok.com/@habibirp1/video/7205793866853764398",
+   "confidence": "high",
+   "signals": {
+    "title_jaccard": 1.0,
+    "duration_diff_s": null,
+    "date_diff_days": 1
+   },
+   "merged": true
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/habibiroleplay/reel/Co2uxGcJcgV/",
+   "matched_to": "https://www.youtube.com/shorts/hua0Wq18cjw",
+   "confidence": "high",
+   "signals": {
+    "title_jaccard": 1.0,
+    "duration_diff_s": null,
+    "date_diff_days": 0
+   },
+   "merged": true
+  },
+  {
+   "platform": "instagram",
+   "url": "https://www.instagram.com/habibiroleplay/reel/CpokQmlvt0o/",
+   "matched_to": "https://www.youtube.com/shorts/9pj6qeq6q9Y",
+   "confidence": "high",
+   "signals": {
+    "title_jaccard": 0.5,
+    "duration_diff_s": null,
+    "date_diff_days": 0
+   },
+   "merged": true
+  }
+ ],
+ "uncertain_matches": [
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@habibirp1/video/7220636338712857899",
+   "caption": "GTA 5 NPC Road Rage",
+   "possible_match": "https://www.youtube.com/shorts/tFFPqulKXP8",
+   "possible_title": "NPC Karate \ud83e\udd4b in GTA 5 RP",
+   "confidence": "medium",
+   "signals": {
+    "title_jaccard": 0.25,
+    "duration_diff_s": 0,
+    "date_diff_days": 0
+   },
+   "merged": false
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@habibirp1/video/7220516371984239918",
+   "caption": "Bet you Can\u2019t hit me with a Follow pt2",
+   "possible_match": "https://www.youtube.com/shorts/eK3Bn4KBqtk",
+   "possible_title": "Grandpa is a Menace \ud83d\ude31 in GTA 5 RP",
+   "confidence": "medium",
+   "signals": {
+    "title_jaccard": 0.0,
+    "duration_diff_s": 1,
+    "date_diff_days": 1
+   },
+   "merged": false
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@habibirp1/video/7216667460362079531",
+   "caption": "Catch Me If You Can",
+   "possible_match": "https://www.youtube.com/shorts/worAITs7Vmo",
+   "possible_title": "This GTA COP ruined my Christmas Eve, so I wrote this song",
+   "confidence": "medium",
+   "signals": {
+    "title_jaccard": 0.0,
+    "duration_diff_s": 1,
+    "date_diff_days": 4
+   },
+   "merged": false
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@habibirp1/video/7214443257588108590",
+   "caption": "This Cop came back for more",
+   "possible_match": "https://www.youtube.com/shorts/vywrLh3hdbM",
+   "possible_title": "I got in a High Speed Pursuit with the GTA 5 RP police \ud83d\udc6e\u200d\u2642\ufe0f",
+   "confidence": "medium",
+   "signals": {
+    "title_jaccard": 0.0,
+    "duration_diff_s": 1,
+    "date_diff_days": 2
+   },
+   "merged": false
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@habibirp1/video/7213909922898201902",
+   "caption": "I got in a HighSpeed chase with the GTA RP Police \ud83d\udc6e\u200d\u2642\ufe0f",
+   "possible_match": "https://www.youtube.com/shorts/4gKIaRwUlro",
+   "possible_title": "I got caught by the Police Robbing an ATM in GTA 5 RP",
+   "confidence": "medium",
+   "signals": {
+    "title_jaccard": 0.14,
+    "duration_diff_s": 0,
+    "date_diff_days": 4
+   },
+   "merged": false
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@habibirp1/video/7213713963492609322",
+   "caption": "Dumb ways to kivk it in GTA 5 RP",
+   "possible_match": "https://www.youtube.com/shorts/NVP63fEu-jU",
+   "possible_title": "\u201cKicking the Bucket\u201d in GTA 5 RP",
+   "confidence": "medium",
+   "signals": {
+    "title_jaccard": 0.0,
+    "duration_diff_s": 1,
+    "date_diff_days": 2
+   },
+   "merged": false
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@habibirp1/video/7212850305430555946",
+   "caption": "I trolled this police officer in GTA 5 RP, he wasn\u2019t very happy ...",
+   "possible_match": "https://www.youtube.com/shorts/JM-wBNT6Kuo",
+   "possible_title": "Trolling a Cop in GTA 5 RP",
+   "confidence": "medium",
+   "signals": {
+    "title_jaccard": 0.17,
+    "duration_diff_s": 0,
+    "date_diff_days": 1
+   },
+   "merged": false
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@habibirp1/video/7212066706578033963",
+   "caption": "",
+   "possible_match": "https://www.youtube.com/shorts/JvypXoBcDFk",
+   "possible_title": "Grandpa Likes them Thic! and Nothing Could Stop Him",
+   "confidence": "medium",
+   "signals": {
+    "title_jaccard": 0.0,
+    "duration_diff_s": 2,
+    "date_diff_days": 4
+   },
+   "merged": false
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@habibirp1/video/7211310039364029738",
+   "caption": "Grandpa\u2019s side hustle will blow your mind \ud83e\udd2f ...",
+   "possible_match": "https://www.youtube.com/shorts/JM-wBNT6Kuo",
+   "possible_title": "Trolling a Cop in GTA 5 RP",
+   "confidence": "medium",
+   "signals": {
+    "title_jaccard": 0.0,
+    "duration_diff_s": 2,
+    "date_diff_days": 3
+   },
+   "merged": false
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@habibirp1/video/7211071369432567086",
+   "caption": "Grandpa Likes them big!",
+   "possible_match": "https://www.youtube.com/shorts/JvypXoBcDFk",
+   "possible_title": "Grandpa Likes them Thic! and Nothing Could Stop Him",
+   "confidence": "medium",
+   "signals": {
+    "title_jaccard": 0.33,
+    "duration_diff_s": 0,
+    "date_diff_days": 1
+   },
+   "merged": false
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@habibirp1/video/7210722027496312110",
+   "caption": "Chat asked me to do it",
+   "possible_match": "https://www.youtube.com/shorts/IFhJINAi_U4",
+   "possible_title": "GTA 5 RP: Chat Wanted me to Punch Him, So I did \ud83d\udca5",
+   "confidence": "medium",
+   "signals": {
+    "title_jaccard": 0.17,
+    "duration_diff_s": 1,
+    "date_diff_days": 1
+   },
+   "merged": false
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@habibirp1/video/7210413051588201774",
+   "caption": "Got Fried Chicken?",
+   "possible_match": "https://www.youtube.com/shorts/wc0ZGj-bYRQ",
+   "possible_title": "GTA 5 RP Moments | Craving some Fried Chicken \ud83d\udc14",
+   "confidence": "medium",
+   "signals": {
+    "title_jaccard": 0.4,
+    "duration_diff_s": 1,
+    "date_diff_days": 1
+   },
+   "merged": false
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@habibirp1/video/7208875307812523310",
+   "caption": "He put a bounty on me",
+   "possible_match": "https://www.youtube.com/shorts/U06V3lmoKQY",
+   "possible_title": "Sliding on Opps in GTA V RP \ud83d\ude02 Pt 2",
+   "confidence": "medium",
+   "signals": {
+    "title_jaccard": 0.0,
+    "duration_diff_s": 1,
+    "date_diff_days": 1
+   },
+   "merged": false
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@habibirp1/video/7208519936413633834",
+   "caption": "Sliding on Opps in GTA V RP",
+   "possible_match": "https://www.youtube.com/shorts/qO-FuU5iv7A",
+   "possible_title": "GTA 5 RP : Don't Mess With Me - I'll Throw You Into the Water!",
+   "confidence": "medium",
+   "signals": {
+    "title_jaccard": 0.0,
+    "duration_diff_s": 1,
+    "date_diff_days": 1
+   },
+   "merged": false
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@habibirp1/video/7208148453447273774",
+   "caption": "Yala Habibi GTA 5 RP",
+   "possible_match": "https://www.youtube.com/shorts/6mD8R6HRm4M",
+   "possible_title": "I Bought a Mercedes, Then Ruined It All in GTA 5 RP",
+   "confidence": "medium",
+   "signals": {
+    "title_jaccard": 0.0,
+    "duration_diff_s": 0,
+    "date_diff_days": 2
+   },
+   "merged": false
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@habibirp1/video/7207611420161199402",
+   "caption": "Dumb ways to die",
+   "possible_match": "https://www.youtube.com/shorts/6mD8R6HRm4M",
+   "possible_title": "I Bought a Mercedes, Then Ruined It All in GTA 5 RP",
+   "confidence": "medium",
+   "signals": {
+    "title_jaccard": 0.0,
+    "duration_diff_s": 1,
+    "date_diff_days": 1
+   },
+   "merged": false
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@habibirp1/video/7207459159934029102",
+   "caption": "I\u2019m a very cool berson",
+   "possible_match": "https://www.youtube.com/shorts/pTpwAn7KtD0",
+   "possible_title": "GTA 5 RP Habibi Moments",
+   "confidence": "medium",
+   "signals": {
+    "title_jaccard": 0.0,
+    "duration_diff_s": 1,
+    "date_diff_days": 4
+   },
+   "merged": false
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@habibirp1/video/7206500114616093995",
+   "caption": "Episode 3 teaser. Tune in Saturday March 4th, link in bio ...",
+   "possible_match": "https://www.youtube.com/shorts/6mD8R6HRm4M",
+   "possible_title": "I Bought a Mercedes, Then Ruined It All in GTA 5 RP",
+   "confidence": "medium",
+   "signals": {
+    "title_jaccard": 0.0,
+    "duration_diff_s": 1,
+    "date_diff_days": 2
+   },
+   "merged": false
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@habibirp1/video/7205793866853764398",
+   "caption": "He said what?! \ud83d\udc40",
+   "possible_match": "https://www.youtube.com/shorts/AT5LaZ-ehfY",
+   "possible_title": "Funny GTA RP moments - She want's my money",
+   "confidence": "medium",
+   "signals": {
+    "title_jaccard": 0.0,
+    "duration_diff_s": 1,
+    "date_diff_days": 2
+   },
+   "merged": false
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@habibirp1/video/7205252813436521774",
+   "caption": "Monkey \ud83d\ude48 mask man attacked me!",
+   "possible_match": "https://www.youtube.com/shorts/qnNQbxRHb0M",
+   "possible_title": "NPC Road Rage",
+   "confidence": "medium",
+   "signals": {
+    "title_jaccard": 0.0,
+    "duration_diff_s": 0,
+    "date_diff_days": 3
+   },
+   "merged": false
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@habibirp1/video/7203325909271891246",
+   "caption": "Habibi gets caught with an illegal weapon",
+   "possible_match": "https://www.youtube.com/shorts/pwrOdS_NKro",
+   "possible_title": "I got caught in 4k, serving time \ud83d\ude2c",
+   "confidence": "medium",
+   "signals": {
+    "title_jaccard": 0.12,
+    "duration_diff_s": 1,
+    "date_diff_days": 0
+   },
+   "merged": false
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@habibirp1/video/7203196888118758702",
+   "caption": "She gave me her number",
+   "possible_match": "https://www.youtube.com/shorts/S7JCTCGPI6g",
+   "possible_title": "She hit me with a bat in GTAV",
+   "confidence": "medium",
+   "signals": {
+    "title_jaccard": 0.14,
+    "duration_diff_s": 1,
+    "date_diff_days": 2
+   },
+   "merged": false
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@habibirp1/video/7203008824372923690",
+   "caption": "I got arrested \ud83d\ude94",
+   "possible_match": "https://www.youtube.com/shorts/hua0Wq18cjw",
+   "possible_title": "L or W Rizz? | GTAV RP",
+   "confidence": "medium",
+   "signals": {
+    "title_jaccard": 0.0,
+    "duration_diff_s": 0,
+    "date_diff_days": 3
+   },
+   "merged": false
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@habibirp1/video/7202229408013241643",
+   "caption": "Habibi\u2019s left hook is lethal",
+   "possible_match": "https://www.youtube.com/shorts/pu9swIfsSUo",
+   "possible_title": "Friendly \ud83d\udd25 | GTA RP",
+   "confidence": "medium",
+   "signals": {
+    "title_jaccard": 0.0,
+    "duration_diff_s": 0,
+    "date_diff_days": 0
+   },
+   "merged": false
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@habibirp1/video/7200368499070422318",
+   "caption": "",
+   "possible_match": "https://www.youtube.com/shorts/yC-swNcld8I",
+   "possible_title": "New GTA Roleplay series | Grand Theft Auto 5 RP",
+   "confidence": "medium",
+   "signals": {
+    "title_jaccard": 0.0,
+    "duration_diff_s": 1,
+    "date_diff_days": 0
+   },
+   "merged": false
+  },
+  {
+   "platform": "tiktok",
+   "url": "https://www.tiktok.com/@habibirp1/video/7200112834108263722",
+   "caption": "Brand new GTA RP series! Follow and subscribe on YouTube. don\u2019t miss ...",
+   "possible_match": "https://www.youtube.com/shorts/yOkUSI2EQOE",
+   "possible_title": "New GTA RP Series - HabibiRP coming soon",
+   "confidence": "medium",
+   "signals": {
+    "title_jaccard": 0.18,
+    "duration_diff_s": 0,
+    "date_diff_days": 0
+   },
+   "merged": false
+  }
+ ],
+ "clips": [
+  {
+   "title": "Grandma's Secret Recipe | GTA V RP",
+   "total_views": 11781,
+   "total_likes": 172,
+   "posts": [
+    {
+     "platform": "youtube",
+     "url": "https://www.youtube.com/shorts/rITmqxLelP0",
+     "views": 1481,
+     "likes": 42,
+     "posted": "2023-03-17",
+     "duration_s": 60,
+     "thumbnail": "https://i.ytimg.com/vi/rITmqxLelP0/hqdefault.jpg"
+    },
+    {
+     "platform": "tiktok",
+     "url": "https://www.tiktok.com/@habibirp1/video/7211682064217804078",
+     "views": 10300,
+     "likes": 130,
+     "posted": "2023-03-18",
+     "duration_s": 59,
+     "thumbnail": null
+    }
+   ],
+   "rank": 1
+  },
+  {
+   "title": "Robbing ATMs in GTA 5 RP | Police Showed Up \ud83d\ude31",
+   "total_views": 6184,
+   "total_likes": 152,
+   "posts": [
+    {
+     "platform": "youtube",
+     "url": "https://www.youtube.com/shorts/RuRMahPUy6k",
+     "views": 1516,
+     "likes": 41,
+     "posted": "2023-03-19",
+     "duration_s": 57,
+     "thumbnail": "https://i.ytimg.com/vi/RuRMahPUy6k/hqdefault.jpg"
+    },
+    {
+     "platform": "tiktok",
+     "url": "https://www.tiktok.com/@habibirp1/video/7212445657867488554",
+     "views": 4668,
+     "likes": 111,
+     "posted": "2023-03-20",
+     "duration_s": 56,
+     "thumbnail": null
+    }
+   ],
+   "rank": 2
+  },
+  {
+   "title": "Brand new GTA RP series! Follow and subscribe on YouTube. don\u2019t miss ...",
+   "total_views": 3787,
+   "total_likes": 359,
+   "posts": [
+    {
+     "platform": "tiktok",
+     "url": "https://www.tiktok.com/@habibirp1/video/7200112834108263722",
+     "views": 3787,
+     "likes": 359,
+     "posted": "2023-02-14",
+     "duration_s": 35,
+     "thumbnail": null
+    }
+   ],
+   "rank": 3
+  },
+  {
+   "title": "Habibi Highway Drifting Goes Wrong",
+   "total_views": 3545,
+   "total_likes": 131,
+   "posts": [
+    {
+     "platform": "youtube",
+     "url": "https://www.youtube.com/shorts/bZWmEKJFN0I",
+     "views": 1739,
+     "likes": 55,
+     "posted": "2023-03-11",
+     "duration_s": 12,
+     "thumbnail": "https://i.ytimg.com/vi/bZWmEKJFN0I/hqdefault.jpg"
+    },
+    {
+     "platform": "tiktok",
+     "url": "https://www.tiktok.com/@habibirp1/video/7209596431085178155",
+     "views": 1806,
+     "likes": 76,
+     "posted": "2023-03-12",
+     "duration_s": 11,
+     "thumbnail": null
+    }
+   ],
+   "rank": 4
+  },
+  {
+   "title": "Sliding on Opps in GTA V RP \ud83d\ude02",
+   "total_views": 3417,
+   "total_likes": 203,
+   "posts": [
+    {
+     "platform": "youtube",
+     "url": "https://www.youtube.com/shorts/eYOZjOf-Suk",
+     "views": 2755,
+     "likes": 74,
+     "posted": "2023-03-08",
+     "duration_s": 33,
+     "thumbnail": "https://i.ytimg.com/vi/eYOZjOf-Suk/hqdefault.jpg"
+    },
+    {
+     "platform": "tiktok",
+     "url": "https://www.tiktok.com/@habibirp1/video/7208626777063787819",
+     "views": 662,
+     "likes": 129,
+     "posted": "2023-03-09",
+     "duration_s": 33,
+     "thumbnail": null
+    }
+   ],
+   "rank": 5
+  },
+  {
+   "title": "Trolling a Cop in GTA 5 RP",
+   "total_views": 3059,
+   "total_likes": 126,
+   "posts": [
+    {
+     "platform": "youtube",
+     "url": "https://www.youtube.com/shorts/JM-wBNT6Kuo",
+     "views": 3059,
+     "likes": 126,
+     "posted": "2023-03-20",
+     "duration_s": 42,
+     "thumbnail": "https://i.ytimg.com/vi/JM-wBNT6Kuo/hqdefault.jpg"
+    }
+   ],
+   "rank": 6
+  },
+  {
+   "title": "L or W Rizz? | GTAV RP",
+   "total_views": 3023,
+   "total_likes": 177,
+   "posts": [
+    {
+     "platform": "youtube",
+     "url": "https://www.youtube.com/shorts/hua0Wq18cjw",
+     "views": 2596,
+     "likes": 104,
+     "posted": "2023-02-19",
+     "duration_s": 42,
+     "thumbnail": "https://i.ytimg.com/vi/hua0Wq18cjw/hqdefault.jpg"
+    },
+    {
+     "platform": "tiktok",
+     "url": "https://www.tiktok.com/@habibirp1/video/7201986027806854443",
+     "views": 336,
+     "likes": 73,
+     "posted": "2023-02-19",
+     "duration_s": 41,
+     "thumbnail": null
+    },
+    {
+     "platform": "instagram",
+     "url": "https://www.instagram.com/habibiroleplay/reel/Co2uxGcJcgV/",
+     "views": 91,
+     "likes": null,
+     "posted": "2023-02-19",
+     "duration_s": null,
+     "thumbnail": null
+    }
+   ],
+   "rank": 7
+  },
+  {
+   "title": "She said my **** was cute \ud83d\ude15",
+   "total_views": 2856,
+   "total_likes": 73,
+   "posts": [
+    {
+     "platform": "youtube",
+     "url": "https://www.youtube.com/shorts/LoMCCIoyq3U",
+     "views": 2856,
+     "likes": 73,
+     "posted": "2023-02-26",
+     "duration_s": 16,
+     "thumbnail": "https://i.ytimg.com/vi/LoMCCIoyq3U/hqdefault.jpg"
+    }
+   ],
+   "rank": 8
+  },
+  {
+   "title": "I took my c**k out! \ud83d\ude31",
+   "total_views": 2760,
+   "total_likes": 171,
+   "posts": [
+    {
+     "platform": "youtube",
+     "url": "https://www.youtube.com/shorts/Kb4GEk05-1I",
+     "views": 2190,
+     "likes": 49,
+     "posted": "2023-02-26",
+     "duration_s": 16,
+     "thumbnail": "https://i.ytimg.com/vi/Kb4GEk05-1I/hqdefault.jpg"
+    },
+    {
+     "platform": "tiktok",
+     "url": "https://www.tiktok.com/@habibirp1/video/7204971907559542059",
+     "views": 476,
+     "likes": 122,
+     "posted": "2023-02-27",
+     "duration_s": 17,
+     "thumbnail": null
+    },
+    {
+     "platform": "instagram",
+     "url": "https://www.instagram.com/habibiroleplay/reel/CpK5StdPlqP/",
+     "views": 94,
+     "likes": null,
+     "posted": "2023-02-27",
+     "duration_s": null,
+     "thumbnail": null
+    }
+   ],
+   "rank": 9
+  },
+  {
+   "title": "He hit me, so I took his lunch \ud83c\udf54\ud83d\ude05",
+   "total_views": 2596,
+   "total_likes": 147,
+   "posts": [
+    {
+     "platform": "youtube",
+     "url": "https://www.youtube.com/shorts/VWTNF2jVRcU",
+     "views": 2250,
+     "likes": 62,
+     "posted": "2023-02-25",
+     "duration_s": 23,
+     "thumbnail": "https://i.ytimg.com/vi/VWTNF2jVRcU/hqdefault.jpg"
+    },
+    {
+     "platform": "tiktok",
+     "url": "https://www.tiktok.com/@habibirp1/video/7204433851769326894",
+     "views": 346,
+     "likes": 85,
+     "posted": "2023-02-26",
+     "duration_s": 24,
+     "thumbnail": null
+    }
+   ],
+   "rank": 10
+  },
+  {
+   "title": "I was homeless in GTA 5 RP",
+   "total_views": 2553,
+   "total_likes": 63,
+   "posts": [
+    {
+     "platform": "youtube",
+     "url": "https://www.youtube.com/shorts/Lk-bFRkKrbw",
+     "views": 2553,
+     "likes": 63,
+     "posted": "2023-04-02",
+     "duration_s": 34,
+     "thumbnail": "https://i.ytimg.com/vi/Lk-bFRkKrbw/hqdefault.jpg"
+    }
+   ],
+   "rank": 11
+  },
+  {
+   "title": "\u201cKicking the Bucket\u201d in GTA 5 RP",
+   "total_views": 2408,
+   "total_likes": 61,
+   "posts": [
+    {
+     "platform": "youtube",
+     "url": "https://www.youtube.com/shorts/NVP63fEu-jU",
+     "views": 2408,
+     "likes": 61,
+     "posted": "2023-03-21",
+     "duration_s": 14,
+     "thumbnail": "https://i.ytimg.com/vi/NVP63fEu-jU/hqdefault.jpg"
+    }
+   ],
+   "rank": 12
+  },
+  {
+   "title": "NPC Road Rage",
+   "total_views": 2389,
+   "total_likes": 176,
+   "posts": [
+    {
+     "platform": "youtube",
+     "url": "https://www.youtube.com/shorts/qnNQbxRHb0M",
+     "views": 1909,
+     "likes": 79,
+     "posted": "2023-02-25",
+     "duration_s": 19,
+     "thumbnail": "https://i.ytimg.com/vi/qnNQbxRHb0M/hqdefault.jpg"
+    },
+    {
+     "platform": "tiktok",
+     "url": "https://www.tiktok.com/@habibirp1/video/7204236286356458794",
+     "views": 480,
+     "likes": 97,
+     "posted": "2023-02-25",
+     "duration_s": 20,
+     "thumbnail": null
+    }
+   ],
+   "rank": 13
+  },
+  {
+   "title": "She hit me with a bat in GTAV",
+   "total_views": 2327,
+   "total_likes": 204,
+   "posts": [
+    {
+     "platform": "youtube",
+     "url": "https://www.youtube.com/shorts/S7JCTCGPI6g",
+     "views": 1853,
+     "likes": 99,
+     "posted": "2023-02-21",
+     "duration_s": 58,
+     "thumbnail": "https://i.ytimg.com/vi/S7JCTCGPI6g/hqdefault.jpg"
+    },
+    {
+     "platform": "tiktok",
+     "url": "https://www.tiktok.com/@habibirp1/video/7202678921094122795",
+     "views": 474,
+     "likes": 105,
+     "posted": "2023-02-21",
+     "duration_s": 58,
+     "thumbnail": null
+    }
+   ],
+   "rank": 14
+  },
+  {
+   "title": "I got caught by the Police Robbing an ATM in GTA 5 RP",
+   "total_views": 2271,
+   "total_likes": 87,
+   "posts": [
+    {
+     "platform": "youtube",
+     "url": "https://www.youtube.com/shorts/4gKIaRwUlro",
+     "views": 2271,
+     "likes": 87,
+     "posted": "2023-03-20",
+     "duration_s": 57,
+     "thumbnail": "https://i.ytimg.com/vi/4gKIaRwUlro/hqdefault.jpg"
+    }
+   ],
+   "rank": 15
+  }
+ ]
+}

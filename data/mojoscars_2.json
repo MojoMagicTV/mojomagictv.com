@@ -1,0 +1,29 @@
+{
+ "_readme": "MojoSCARS · Edition 2 (Apr 2022): clip hub (batch 31, scripts/build_hubs_31.py). One object per post; add more any time. thumb = local file in /public; watch = canonical URL(s) opening in a new tab. All links are MojoMagicTV's own posts.",
+ "updated": "2026-10-31",
+ "title": "MojoSCARS · Edition 2 (Apr 2022)",
+ "items": [
+  {
+   "id": "igCb0svrcJgLU",
+   "kind": "Instagram",
+   "title": "MojoSCARS 2: the nominees (Comedy, Action, Drama)",
+   "date": "2022-04-01",
+   "vertical": false,
+   "watch": {
+    "instagram": "https://www.instagram.com/p/Cb0svrcJgLU/"
+   },
+   "thumb": "/hub/mojoscars/igCb0svrcJgLU.webp"
+  },
+  {
+   "id": "igCb2glBkASY2",
+   "kind": "Instagram",
+   "title": "MojoSCARS 2: the statue",
+   "date": "2022-04-02",
+   "vertical": false,
+   "watch": {
+    "instagram": "https://www.instagram.com/p/Cb2glBkASY2/"
+   },
+   "thumb": "/hub/mojoscars/igCb2glBkASY2.webp"
+  }
+ ]
+}

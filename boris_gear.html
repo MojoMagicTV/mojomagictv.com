@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Boris John Reed · Rig</title>
+<!-- push111a (Mojo voice 12:14 AM): Boris John Reed Gear Showcase. Opened from the Boris card (BJR_CARD_URL in src/sfx_eggs.js).
+     Edit the GEAR array below; ph:true = shows the "Placeholder" tag. Only the featured item is real lore. -->
+<style>
+@font-face{font-family:'Bebas Neue';src:url(/gear_fonts/bebas-neue-latin-400-normal.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Inter;font-weight:400;src:url(/gear_fonts/inter-latin-400-normal.woff2) format('woff2');font-display:swap}
+@font-face{font-family:Inter;font-weight:700;src:url(/gear_fonts/inter-latin-700-normal.woff2) format('woff2');font-display:swap}
+:root{--bg:#141210;--card:#1f1b18;--line:rgba(196,160,98,.22);--ink:#e9e1d2;--mute:#a59a88;--gold:#c9a45c}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -10%,#2a1f17 0,var(--bg) 60%);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;min-height:100vh}
+.wrap{max-width:1080px;margin:0 auto;padding:28px 24px 64px}
+.back{color:var(--gold);text-decoration:none;font-size:13px;letter-spacing:.08em;text-transform:uppercase}.back:hover,.back:focus-visible{text-decoration:underline}
+.kick{margin:26px 0 0;color:var(--mute);font-size:12px;letter-spacing:.22em;text-transform:uppercase}
+h1{margin:2px 0 0;font:400 64px/1 'Bebas Neue',sans-serif;letter-spacing:.02em}
+.sub{margin:4px 0 30px;font:400 28px/1 'Bebas Neue',sans-serif;letter-spacing:.06em;color:var(--gold)}
+h2{margin:34px 0 12px;font:400 26px/1 'Bebas Neue',sans-serif;letter-spacing:.05em;color:#d8cdb9;border-bottom:1px solid var(--line);padding-bottom:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 16px 16px;min-height:190px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.card svg{width:84px;height:84px;stroke:#8f846f;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin-bottom:12px}
+.card h3{margin:0;font:400 24px/1.05 'Bebas Neue',sans-serif;letter-spacing:.04em}
+.tag{position:absolute;top:10px;right:10px;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);border:1px solid rgba(165,154,136,.35);border-radius:999px;padding:2px 8px}
+.feat{display:grid;grid-template-columns:200px 1fr;gap:24px;align-items:center;background:linear-gradient(135deg,#2a2219,#1c1815);border:1px solid rgba(201,164,92,.6);box-shadow:0 0 0 1px rgba(201,164,92,.12) inset,0 10px 30px rgba(0,0,0,.35);border-radius:14px;padding:24px 28px}
+.feat svg{width:200px;height:110px;stroke:var(--gold);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.feat h3{margin:0;font:400 40px/1 'Bebas Neue',sans-serif;letter-spacing:.03em}
+.feat p{margin:6px 0 0;color:#d8cdb9}
+.imp{display:inline-block;margin-bottom:10px;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#1a1916;background:var(--gold);border-radius:4px;padding:3px 9px}
+@media (max-width:720px){.wrap{padding:20px 16px 48px}h1{font-size:46px}.sub{font-size:24px}.grid{grid-template-columns:repeat(2,1fr);gap:12px}.card{min-height:160px;padding:16px 10px 12px}.card svg{width:60px;height:60px}.card h3{font-size:20px}
+.feat{grid-template-columns:1fr;justify-items:center;text-align:center;padding:20px 16px;gap:12px}.feat svg{width:180px;height:96px}.feat h3{font-size:34px}}
+</style></head><body><main class="wrap">
+<a class="back" href="/#/bojo/view">&larr; Back to Bojo</a>
+<p class="kick">Bojo's world · 1889</p><h1>Boris John Reed</h1><p class="sub">Rig</p>
+<section class="feat" aria-label="Featured item">
+ <svg viewBox="0 0 200 110" aria-hidden="true"><path d="M8 66h112l14-8h52v10h-48l-16 10H70l-18 22H30l10-22H8z"/><path d="M70 58V48h56v10"/><rect x="74" y="34" width="48" height="12" rx="6"/><path d="M68 40h6M122 40h8"/><path d="M92 80q4 10 14 10"/><path d="M186 58v10"/></svg>
+ <div><span class="imp">Important</span><h3>Rifle with Scope</h3><p>A gift from Dr. Tripp to Bojo</p></div>
+</section>
+<div id="gear"></div>
+</main>
+<script>
+// Edit here. icon: rifle | pistol | boots | hat | gift. ph:true shows the Placeholder tag.
+const GEAR = [
+  { section: 'Weapons', items: [ { label: 'Rifle', icon: 'rifle', ph: true }, { label: 'Pistol', icon: 'pistol', ph: true } ] },
+  { section: 'Apparel', items: [ { label: 'Boots', icon: 'boots', ph: true }, { label: 'Hat', icon: 'hat', ph: true } ] },
+  { section: 'Gifts from Friends', items: [ { label: 'Gift from [name]', icon: 'gift', ph: true }, { label: 'Gift from [name]', icon: 'gift', ph: true }, { label: 'Gift from [name]', icon: 'gift', ph: true } ] },
+];
+const ICONS = {
+  rifle: '<path d="M6 46h50l8-5h28v6H66l-8 6H34l-10 12H14l6-12H6z"/>',
+  pistol: '<path d="M14 34h52v10H40l-4 4v4l-6 18H18l6-18 4-8H14z"/><path d="M36 48q2 6 8 6"/>',
+  boots: '<path d="M30 14h18v38l20 8q6 2 6 10v4H24V60l6-6z"/><path d="M24 74h50"/>',
+  hat: '<path d="M30 46q0-26 20-26t20 26"/><path d="M10 52q40 14 80 0"/><path d="M30 44h40"/>',
+  gift: '<rect x="18" y="36" width="64" height="40" rx="3"/><path d="M14 28h72v10H14zM50 28v48"/><path d="M50 28q-14-16-20-4t20 4q14-16 20-4t-20 4"/>',
+};
+document.getElementById('gear').innerHTML = GEAR.map((s) => `<h2>${s.section}</h2><div class="grid">${s.items.map((it) =>
+  `<div class="card">${it.ph ? '<span class="tag">Placeholder</span>' : ''}<svg viewBox="0 0 100 100" aria-hidden="true">${ICONS[it.icon] || '<rect x="20" y="20" width="60" height="60" rx="6"/>'}</svg><h3>${it.label}</h3></div>`).join('')}</div>`).join('');
+</script></body></html>

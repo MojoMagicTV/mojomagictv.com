@@ -1,0 +1,93 @@
+{
+ "_readme": "Game Shows · Make Me Laugh Challenge: clip hub (batch 43, scripts/build_hubs_43_host.py). All links are MojoMagicTV's own posts; views as shown on the platform on 2026-10-31.",
+ "updated": "2026-10-31",
+ "title": "Game Shows · Make Me Laugh Challenge",
+ "items": [
+  {
+   "id": "ZUCxL347vBM",
+   "kind": "Short",
+   "title": "Make Me Laugh Challenge · Part 1",
+   "date": "2022-01-10",
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=ZUCxL347vBM"
+   },
+   "views": 43,
+   "vertical": false,
+   "thumb": "/hub/host/ZUCxL347vBM.webp"
+  },
+  {
+   "id": "J9xu3b5JnmY",
+   "kind": "Short",
+   "title": "Make Me Laugh Challenge · Part 2",
+   "date": "2022-01-11",
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=J9xu3b5JnmY"
+   },
+   "views": 24,
+   "vertical": false,
+   "thumb": "/hub/host/J9xu3b5JnmY.webp"
+  },
+  {
+   "id": "V81BA-IgiUA",
+   "kind": "Short",
+   "title": "Make Me Laugh Challenge · Part 3",
+   "date": "2022-01-12",
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=V81BA-IgiUA"
+   },
+   "views": 366,
+   "vertical": false,
+   "thumb": "/hub/host/V81BA-IgiUA.webp"
+  },
+  {
+   "id": "nsUzNfTvCKc",
+   "kind": "Short",
+   "title": "Make Me Laugh Challenge · Part 4",
+   "date": "2022-01-14",
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=nsUzNfTvCKc"
+   },
+   "views": 612,
+   "vertical": false,
+   "thumb": "/hub/host/nsUzNfTvCKc.webp"
+  },
+  {
+   "id": "OBWYy8Qcu8s",
+   "kind": "Short",
+   "title": "Make Me Laugh Challenge · Part 5",
+   "date": "2022-01-14",
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=OBWYy8Qcu8s"
+   },
+   "views": 20,
+   "vertical": false,
+   "thumb": "/hub/host/OBWYy8Qcu8s.webp"
+  },
+  {
+   "views": 7,
+   "id": "GleamingSpoopyMallardPicoMause",
+   "kind": "Twitch clip",
+   "title": "Live: Make Me Laugh Challenge",
+   "date": "2022-01-08",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/GleamingSpoopyMallardPicoMause-_XGGlwO9GrbxxYzJ"
+   },
+   "desc": "Clipped live from the \"Win cash!\" stream.",
+   "thumb": "/hub/host/GleamingSpoopyMallardPicoMause.webp",
+   "vertical": false
+  },
+  {
+   "views": 8,
+   "id": "SmoggyInventiveJayDeIlluminati",
+   "kind": "Twitch clip",
+   "title": "Live: Make Me Laugh Challenge (clip 2)",
+   "date": "2022-01-08",
+   "watch": {
+    "twitch": "https://www.twitch.tv/mojomagictv/clip/SmoggyInventiveJayDeIlluminati-5iCOI5WSXezvRzT3"
+   },
+   "desc": "Clipped live from the \"Win cash!\" stream.",
+   "thumb": "/hub/host/SmoggyInventiveJayDeIlluminati.webp",
+   "vertical": false
+  }
+ ]
+}

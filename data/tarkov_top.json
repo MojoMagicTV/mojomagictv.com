@@ -1,0 +1,72 @@
+{
+ "_readme": "Tarkov · top clips: clip hub (batch 31, scripts/build_hubs_31.py). One object per post; add more any time. thumb = local file in /public; watch = canonical URL(s) opening in a new tab. All links are MojoMagicTV's own posts.",
+ "updated": "2026-10-31",
+ "title": "Tarkov · top clips",
+ "items": [
+  {
+   "views": 2520,
+   "desc": "A raid that ends with a vow: never again.",
+   "id": "cu06LX0tP9c",
+   "kind": "Short",
+   "title": "ooo Jucy guy | never again",
+   "date": "2025-07-18",
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=cu06LX0tP9c"
+   },
+   "thumb": "/hub/tarkov/cu06LX0tP9c.webp",
+   "vertical": false
+  },
+  {
+   "views": 1989,
+   "desc": "Trust issues, Tarkov edition: one of the scavs is not what he seems.",
+   "id": "qOzVBCOCqUU",
+   "kind": "Short",
+   "title": "Who's the Traitor Scav?",
+   "date": "2024-04-07",
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=qOzVBCOCqUU"
+   },
+   "thumb": "/hub/tarkov/qOzVBCOCqUU.webp",
+   "vertical": false
+  },
+  {
+   "views": 1511,
+   "desc": "A quick ambush that lands.",
+   "id": "aW1ICaJf7rI",
+   "kind": "Short",
+   "title": "Gochya",
+   "date": "2025-05-15",
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=aW1ICaJf7rI"
+   },
+   "thumb": "/hub/tarkov/aW1ICaJf7rI.webp",
+   "vertical": false
+  },
+  {
+   "views": 710,
+   "desc": "Scavs gang up on him mid-raid.",
+   "id": "Uj2iSwV7PJ8",
+   "kind": "Short",
+   "title": "I Got Jumped by Scav Thugs",
+   "date": "2024-04-18",
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=Uj2iSwV7PJ8"
+   },
+   "thumb": "/hub/tarkov/Uj2iSwV7PJ8.webp",
+   "vertical": false
+  },
+  {
+   "views": 110,
+   "desc": "A friendly approach in the least friendly game.",
+   "id": "VgflnikKhVk",
+   "kind": "Short",
+   "title": "How to Make Friends in Escape From Tarkov",
+   "date": "2024-04-18",
+   "watch": {
+    "youtube": "https://www.youtube.com/watch?v=VgflnikKhVk"
+   },
+   "thumb": "/hub/tarkov/VgflnikKhVk.webp",
+   "vertical": false
+  }
+ ]
+}

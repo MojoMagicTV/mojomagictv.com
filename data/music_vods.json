@@ -1,0 +1,51 @@
+{
+ "source": "Twitch GQL b31: mojomagictv videos (ARCHIVE none; HIGHLIGHT + UPLOAD) with game = Music",
+ "items": [
+  {
+   "title": "The Amouranth Song",
+   "thumb": "/music/vod_1739634637.webp",
+   "watch": {
+    "twitch": "https://www.twitch.tv/videos/1739634637"
+   },
+   "views": 105,
+   "kind": "Twitch",
+   "date": "2023-02-16",
+   "desc": "\"MojoMagic - The Amouranth Song (Live)\": his own song, posted Feb 2023.",
+   "rating": "r",
+   "_rating_note": "b37: behind the 18+ confirm on the Music page (extras.js tile gate)"
+  },
+  {
+   "title": "MusicByAlexander The Motto",
+   "thumb": "/music/vod_1502961320.webp",
+   "watch": {
+    "twitch": "https://www.twitch.tv/videos/1502961320"
+   },
+   "views": 15,
+   "kind": "Twitch",
+   "date": "2022-06-13",
+   "desc": "Music-category highlight from June 2022."
+  },
+  {
+   "title": "The devil takes over Mojammed's body",
+   "thumb": "/music/vod_1491250873.webp",
+   "watch": {
+    "twitch": "https://www.twitch.tv/videos/1491250873"
+   },
+   "views": 25,
+   "kind": "Twitch",
+   "date": "2022-05-22",
+   "desc": "Music-category highlight. Mojammed gets possessed mid-song."
+  },
+  {
+   "title": "Apple Bottom Jeans + some Nasty Snipes",
+   "thumb": "/music/vod_1124397591.webp",
+   "watch": {
+    "twitch": "https://www.twitch.tv/videos/1124397591"
+   },
+   "views": 16,
+   "kind": "Twitch",
+   "date": "2021-08-20",
+   "desc": "Music-category highlight: a sing-along, then back to snipes."
+  }
+ ]
+}

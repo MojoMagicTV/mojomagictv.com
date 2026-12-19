@@ -1,0 +1,29 @@
+{
+ "_readme": "Bojo on Instagram: clip hub (batch 31, scripts/build_hubs_31.py). One object per post; add more any time. thumb = local file in /public; watch = canonical URL(s) opening in a new tab. All links are MojoMagicTV's own posts.",
+ "updated": "2026-10-31",
+ "title": "Bojo on Instagram",
+ "items": [
+  {
+   "id": "igDfFcNs1tOhh",
+   "kind": "Instagram reel",
+   "title": "Bojo gets busted for an empty-gun robbery",
+   "date": "",
+   "vertical": true,
+   "watch": {
+    "instagram": "https://www.instagram.com/p/DfFcNs1tOhh/"
+   },
+   "thumb": "/hub/bojo/igDfFcNs1tOhh.webp"
+  },
+  {
+   "id": "igDfIBDPRhQ4U",
+   "kind": "Instagram reel",
+   "title": "Never roast a man's mustache when you've only got half a head of hair",
+   "date": "",
+   "vertical": true,
+   "watch": {
+    "instagram": "https://www.instagram.com/p/DfIBDPRhQ4U/"
+   },
+   "thumb": "/hub/bojo/igDfIBDPRhQ4U.webp"
+  }
+ ]
+}

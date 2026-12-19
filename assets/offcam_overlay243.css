@@ -1,0 +1,22 @@
+/* offcam243 DRAFT: Off camera as a window on top of the current page */
+.offpage.offov{background:rgba(8,8,9,.58);-webkit-backdrop-filter:blur(6px) brightness(.85);backdrop-filter:blur(6px) brightness(.85);overflow:hidden;display:flex;align-items:center;justify-content:center;padding:40px 76px 40px 44px;box-sizing:border-box}
+.offpage.offov[hidden]{display:none}
+.offpage.offov .offov__win{position:relative;box-sizing:border-box;width:min(1180px,100%);height:100%;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;border:1px solid #34322e;border-radius:14px;background:radial-gradient(120% 70% at 50% 0,#1b1b1d 0%,#101011 60%,#0c0c0d 100%);box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 1px rgba(242,197,0,.08);opacity:0;transform:translateY(14px) scale(.985);transition:opacity .26s var(--ease-out,ease),transform .3s var(--ease-out,ease);scrollbar-width:thin;scrollbar-color:#3a3833 transparent}
+.offpage.offov.is-open .offov__win{opacity:1;transform:none}
+.offpage.offov .offov__win:focus{outline:none}
+.offpage.offov .offpage__in{padding:6px 0 40px}
+body.has-mpcorner .offpage.offov .offpage__in{padding-bottom:40px}
+.offpage.offov .offpage__back{display:none}
+.offov__x{position:sticky;top:12px;float:right;z-index:5;margin:12px 14px -54px 0;width:40px;height:40px;border-radius:999px;border:1px solid #34322e;background:#101011d1;color:#ece8df;font-size:17px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.offov__x:hover,.offov__x:focus-visible{border-color:#b9a35a;color:#f2e6b8;outline:none}
+.offov__x:focus-visible{box-shadow:0 0 0 2px rgba(242,197,0,.45)}
+/* keep the corner sound panel above the backdrop and usable */
+body.offov-open .mplayer{z-index:9200}
+@media (width<=760px){
+  .offpage.offov{padding:max(6px,env(safe-area-inset-top)) 18px max(6px,env(safe-area-inset-bottom)) 18px;align-items:flex-end}
+  .offpage.offov .offov__win{width:100%;height:calc(100% - 10px);border-radius:16px 16px 12px 12px}
+  .offov__x{top:8px;margin:8px 8px -48px 0;width:38px;height:38px}
+}
+@media (prefers-reduced-motion:reduce){.offpage.offov .offov__win{transition:none;transform:none}}
+html.motion-off .offpage.offov .offov__win{transition:none;transform:none}
+body.offov-reduced .offpage.offov .offov__win{transition:none;transform:none}
