@@ -1,0 +1,78 @@
+/* rush-lb285 (Dec 19 2026): Restraining Order Rush WORLD LEADERBOARD. Additive styles. */
+[data-rwlb-hidden] { display: none !important; }
+
+.rwlb__launch { min-height: 0; overflow: auto; }
+.rwlb .rwlb__h, .rwlb__h {
+  margin: 0 0 4px; font-family: var(--display, inherit); font-size: 18px; letter-spacing: .08em; text-transform: uppercase;
+}
+.rwlb__note { margin: 0 0 6px; font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; opacity: .8; }
+.rwlb__empty { margin: 6px 0; font-size: 13px; opacity: .85; }
+.rwlb__list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 3px; }
+.rwlb__list li {
+  display: grid; grid-template-columns: 22px minmax(0, 1fr) auto auto; gap: 6px; align-items: center;
+  padding: 4px 7px; border-radius: 5px; font-size: 13px; line-height: 1.2;
+}
+.rwlb__rk { font-weight: 700; text-align: right; }
+.rwlb__nm { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.rwlb__tm { font-size: 11px; opacity: .75; font-variant-numeric: tabular-nums; }
+.rwlb__sc { font-variant-numeric: tabular-nums; font-weight: 700; }
+
+/* launch screen (dark panel) */
+.rrl__lb[data-rwlb="launch"] .rrl__lbh { color: #f1ede4; }
+.rrl__lb[data-rwlb="launch"] .rrl__lbh span { color: #d6b77a; }
+.rwlb__launch .rwlb__note { color: #d6b77a; }
+.rwlb__launch .rwlb__empty { color: #b9b3a8; }
+.rwlb__launch .rwlb__list li { background: rgba(214,196,150,.07); color: #e4e1da; }
+.rwlb__launch .rwlb__list li:first-child { background: rgba(214,196,150,.16); }
+.rwlb__launch .rwlb__rk { color: #d6c496; }
+.rwlb__launch .rwlb__sc { color: #f3e3c2; }
+
+/* hint under the display-name input (parchment card) */
+.rr__save .rwlb__hint, .rr__layer[data-r="lb"] .rwlb__hint {
+  margin: 1px 0 0; font-size: 11px; line-height: 1.3; letter-spacing: .02em; color: #5a3a22; text-align: center;
+}
+.rr.is-narrow .rr__save .rwlb__hint { font-size: 10px; }
+
+/* docked panel beside the end card (wide windows) */
+.rwlb--dock {
+  position: absolute; z-index: 6; box-sizing: border-box; overflow: auto;
+  padding: 10px 10px 9px; border-radius: 8px;
+  background: rgba(20, 13, 9, .86); border: 1px solid rgba(214, 183, 122, .55);
+  box-shadow: 0 6px 18px rgba(0,0,0,.45), inset 0 0 0 1px rgba(0,0,0,.35);
+  color: #efe3c8; font-family: var(--rr-body, var(--body, inherit));
+  pointer-events: auto;
+}
+.rwlb--dock .rwlb__h { color: #f3d79a; text-align: center; font-size: 17px; }
+.rwlb--dock .rwlb__note { color: #d6b77a; text-align: center; }
+.rwlb--dock .rwlb__list li { background: rgba(214,196,150,.08); }
+.rwlb--dock .rwlb__list li:first-child { background: rgba(214,196,150,.18); }
+.rwlb--dock .rwlb__rk { color: #e2c48e; }
+.rwlb--dock .rwlb__list li.is-me { box-shadow: inset 0 0 0 2px #c4543f; }
+
+/* inline panel under the buttons (narrow windows / phones) */
+.rwlb--inline {
+  width: 100%; max-width: 330px; box-sizing: border-box; margin: 2px 0 0; padding: 4px 6px;
+  border: 1px solid rgba(90, 54, 32, .35); background: rgba(120, 80, 40, .10); color: #3a2416;
+  font-family: var(--rr-body, var(--body, inherit));
+}
+.rwlb--inline .rwlb__h { color: #8a2e1e; text-align: center; font-size: 15px; }
+.rwlb--inline .rwlb__note { color: #5a3a22; text-align: center; }
+.rwlb--inline .rwlb__list { max-height: 110px; overflow: auto; }
+.rwlb--inline .rwlb__list li { background: rgba(120,80,40,.12); padding: 2px 6px; font-size: 12px; }
+.rwlb--inline .rwlb__rk { color: #8a2e1e; }
+.rwlb--inline .rwlb__list li.is-me { box-shadow: inset 0 0 0 2px #9a3226; }
+.rr.is-short .rwlb--inline .rwlb__list { max-height: 70px; }
+
+/* in-game leaderboard layer */
+.rwlb__layer .rwlb__note { color: #5a3a22; text-align: center; }
+.rwlb__layer .rwlb__empty { color: #5a3a22; text-align: center; }
+.rwlb__layer .rwlb__list { max-height: 240px; overflow: auto; }
+.rwlb__layer .rwlb__list li { background: rgba(120,80,40,.14); color: #3a2416; }
+.rwlb__layer .rwlb__rk, .rwlb__layer .rwlb__sc { color: #8a2e1e; }
+.rwlb__layer .rwlb__list li.is-me { background: rgba(154,50,38,.22); box-shadow: inset 0 0 0 2px #9a3226; }
+
+/* push270 already adds the same hint after form.rr__save; keep exactly one visible hint */
+.rr__layer[data-r="end"]:has(.rwlb__hint) > .p270-pii-hint { display: none !important; }
+/* the game's save message is cream (#f1dcb2), unreadable on the parchment end card: make it legible */
+.rr__layer[data-r="end"] .rr__save .rr__msg { color: #5a3a22 !important; font-weight: 600; }
+.rr__layer[data-r="end"] .rr__save .rr__msg.is-ok { color: #2f5d2a !important; }
