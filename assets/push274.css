@@ -634,3 +634,6 @@ ul.offcam__wall:has(> .m-dot--wall) { padding-bottom: 40px; }
   .m-dot--credit { right: 0; }
   .m-dot--end { right: 6px !important; bottom: 6px !important; }
 }
+
+/* hotfix284: keep clicks targeting the fragment button directly */
+.m-dot span { pointer-events: none; }
