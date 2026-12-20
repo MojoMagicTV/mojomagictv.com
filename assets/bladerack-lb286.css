@@ -1,0 +1,59 @@
+/* bladerack-lb286 (Dec 19 2026): Blade Rack WORLD LEADERBOARD. Additive styles, Dr. Yoshi parchment / brass / ink palette. */
+[data-bwlb-hidden] { display: none !important; }
+
+.bwlb { box-sizing: border-box; color: #f1e8d4; font-family: var(--br-body, Georgia, serif); text-align: left; }
+.bwlb .bwlb__h {
+  margin: 0 0 3px; font: 400 15px/1.1 var(--br-head, Georgia, serif); letter-spacing: .12em; text-transform: uppercase;
+  color: #f4d98a; text-align: center; text-shadow: 0 1px 3px rgba(0,0,0,.9);
+}
+.bwlb__note { margin: 0 0 4px; font-size: 10px; letter-spacing: .12em; text-transform: uppercase; color: #d9c9a4; text-align: center; }
+.bwlb__empty { margin: 4px 0; font-size: 12px; line-height: 1.3; color: #efe6d2; text-align: center; }
+.bwlb__list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 2px; }
+.bwlb__list li {
+  display: grid; grid-template-columns: 18px minmax(0, 1fr) auto; gap: 6px; align-items: center;
+  padding: 2px 6px; border-radius: 3px; background: rgba(228,216,188,.12); font-size: 13px; line-height: 1.25; color: #f3ecdc;
+}
+.bwlb__rk { color: #d9c9a4; text-align: center; font-variant-numeric: tabular-nums; }
+.bwlb__list li.is-top .bwlb__rk { color: #f4d98a; }
+.bwlb__nm { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bwlb__sc { font-variant-numeric: tabular-nums; color: #f4d98a; }
+
+/* side panels (wide stages): dark ink card with brass edge */
+.bwlb--side {
+  position: absolute; z-index: 3; transform: translateY(-50%);
+  padding: 7px 7px 6px; border-radius: 5px; overflow: hidden;
+  background: rgba(14, 11, 9, .82); border: 1px solid rgba(203, 176, 122, .7);
+  box-shadow: 0 4px 14px rgba(0,0,0,.45);
+  pointer-events: none;
+}
+.bwlb--side .bwlb__list li.is-me { background: rgba(200,69,47,.45); box-shadow: inset 0 0 0 1.5px #f0c46a; }
+
+/* start screen, narrow: compact strip under the leaderboard button */
+.bwlb--strip {
+  width: 100%; max-width: 300px; margin: 2px auto 0; padding: 4px 8px 5px; border-radius: 4px;
+  background: rgba(14, 11, 9, .72); border: 1px solid rgba(203, 176, 122, .55);
+}
+.bwlb--strip .bwlb__h { font-size: 13px; }
+.bwlb--strip .bwlb__list li { font-size: 12px; padding: 1px 6px; }
+
+/* round over, narrow: inline under the buttons; the end card scrolls */
+.bwlb--inline {
+  width: 100%; max-width: 300px; margin: 2px auto 0; padding: 5px 8px 6px; border-radius: 4px;
+  background: rgba(14, 11, 9, .78); border: 1px solid rgba(203, 176, 122, .6);
+}
+.bwlb--inline .bwlb__list li.is-me { background: rgba(200,69,47,.45); box-shadow: inset 0 0 0 1.5px #f0c46a; }
+.br .br__card[data-r="end"]:has(> .bwlb--inline) { justify-content: flex-start; }
+
+/* in-game leaderboard card */
+.bwlb__layer { width: 100%; max-width: 560px; min-height: 0; overflow-y: auto; }
+.bwlb__layer .bwlb__list li { min-height: 26px; font-size: 15px; background: rgba(228,216,188,.1); }
+.bwlb__layer .bwlb__list li.is-me { background: rgba(200,69,47,.45); box-shadow: inset 0 0 0 1.5px #f0c46a; }
+.br.is-narrow .bwlb__layer .bwlb__list li { font-size: 13px; }
+
+/* round over side panel is narrow (space beside the centred buttons): rank + score on the first line, full name under it */
+.bwlb--side[data-bwlb="end"] .bwlb__list li { grid-template-columns: auto minmax(0, 1fr) auto; gap: 0 4px; padding: 2px 5px 3px; font-size: 12px; }
+.bwlb--side[data-bwlb="end"] .bwlb__rk { grid-column: 1; grid-row: 1; text-align: left; }
+.bwlb--side[data-bwlb="end"] .bwlb__sc { grid-column: 3; grid-row: 1; }
+.bwlb--side[data-bwlb="end"] .bwlb__nm { grid-column: 1 / -1; grid-row: 2; white-space: normal; overflow-wrap: break-word; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; line-height: 1.15; }
+.bwlb--side[data-bwlb="end"] .bwlb__h { font-size: 14px; }
+.bwlb--side[data-bwlb="end"] .bwlb__note { font-size: 9px; }
