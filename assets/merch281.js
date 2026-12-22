@@ -21,9 +21,9 @@
     { k: 'combo', n: 'Sticker Packs' }
   ];
   var ITEMS = [
-    { c: 'bojo', t: 'Bojo Runs Everything \u2014 1889 Tee', p: '$25.00', u: SHOP, i: 'bojo_1889_tee' },
-    { c: 'bojo', t: 'Bojo Runs Everything \u2014 1889 Hoodie', p: '$35.00', u: SHOP, i: 'bojo_1889_hoodie' },
-    { c: 'bojo', t: 'Bojo Runs Everything \u2014 1889 Trucker Hat', p: '$25.00', u: SHOP, i: 'bojo_1889_hat_v3' },
+    { c: 'bojo', t: 'Bojo Runs Everything \u2014 1889 Tee', p: '$25.00', u: 'https://mojo-shop.fourthwall.com/products/bojo-runs-everything-1889-tee', i: 'bojo_1889_tee' },
+    { c: 'bojo', t: 'Bojo Runs Everything \u2014 1889 Hoodie', p: '$35.00', u: 'https://mojo-shop.fourthwall.com/products/bojo-runs-everything-1889-hoodie', i: 'bojo_1889_hoodie' },
+    { c: 'bojo', t: 'Bojo Runs Everything \u2014 1889 Trucker Hat', p: '$25.00', u: 'https://mojo-shop.fourthwall.com/products/bojo-runs-everything-1889-trucker-hat', i: 'bojo_1889_hat_v3' },
     { c: 'hob', t: 'House of Baghdaddy Tee', p: '$25.00', u: 'https://mojo-shop.fourthwall.com/products/house-of-baghdaddy-tee', i: 'hob_v5_tee' },
     { c: 'hob', t: 'House of Baghdaddy Hoodie', p: '$35.00', u: 'https://mojo-shop.fourthwall.com/products/house-of-baghdaddy-hoodie', i: 'hob_v5_hoodie' },
     { c: 'hob', t: 'House of Baghdaddy Chest Tee', p: '$25.00', u: 'https://mojo-shop.fourthwall.com/products/house-of-baghdaddy-chest-tee', i: 'hob_v5_chest_tee' },
