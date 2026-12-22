@@ -14,7 +14,7 @@
     { k: 'tiktok',    n: 'TikTok',      s: 'tiktok.com/@mojomagictv',               u: 'https://www.tiktok.com/@mojomagictv' },
     { k: 'instagram', n: 'Instagram',   s: 'instagram.com/mojomagictv',             u: 'https://www.instagram.com/mojomagictv/' },
     { k: 'linkedin',  n: 'LinkedIn',    s: 'linkedin.com/in/mahmoud-qasim-agha',    u: 'https://www.linkedin.com/in/mahmoud-qasim-agha/' },
-    { k: 'merch',     n: 'Merch Store', s: 'mojo-shop.fourthwall.com',              u: 'https://mojo-shop.fourthwall.com' }
+    { k: 'merch',     n: 'Merch Store', s: 'mojo-shop.fourthwall.com',              u: 'https://mojo-shop.fourthwall.com/collections/site-drop' }
   ];
   var ICON = {
     twitch: '<path d="M4 3h17v11l-4 4h-4l-3 3H8v-3H4V3zm4 4v5m5-5v5"/>',
