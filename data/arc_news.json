@@ -1,125 +1,190 @@
 {
-  "updated": "2026-11-17",
-  "updatedLabel": "Updated Nov 17, 2026",
-  "game": "ARC Raiders",
-  "note": "Refresh by hand or with a periodic check of arcraiders.com/news. Only verified items with dates and a source link go in here.",
-  "patch": {
-    "name": "Live Update 2.6.0",
-    "date": "2026-11-17",
-    "url": "https://arcraiders.com/news/live-update-2-6-0",
-    "source": "arcraiders.com",
-    "summary": "A big round of fixes and improvements, plus a new Stencil set for your weapons. Cold Snap is back in the Major Map Condition rotation.",
-    "changes": [
-      "Cold Snap returns to the Major Map Condition rotation; a new project arrives next week.",
-      "Beachcombing removed from Riven Tides: the Dockmaster's Detector now finds buried items on all maps except Pendola Pass (still the Mountaineer's Detector).",
-      "Lighting and exposure improved on Spaceport and Buried City for better visibility in dark interiors.",
-      "You can now drop items by dragging them outside your inventory.",
-      "Stiletto weight reduced from 7 to 6.",
-      "Fixed vaulting draining jump-stamina; the Vaults on Vaults on Vaults skill no longer drains any stamina.",
-      "Fixed enemies being able to knock out a player right after a defibrillator revive."
-    ],
-    "followUp": {
-      "name": "Store Update 2.5.0",
-      "date": "2026-11-10",
-      "url": "https://arcraiders.com/news/store-update-2-5-0",
-      "text": "Adds two new colour variants for the Vanguard Set (Orange and Black/White). No restart needed."
-    }
-  },
-  "news": [
-    {
-      "title": "Live Update 2.3.0",
-      "date": "2026-10-27",
-      "url": "https://arcraiders.com/news/live-update-2-3-0",
-      "source": "arcraiders.com",
-      "text": "The Noxious Set, the Souls Offering player project, Heavy Shield and Flame Spray buffs, and a long list of fixes."
-    },
-    {
-      "title": "Hotfix 2.4.1",
-      "date": "2026-11-05",
-      "url": "https://arcraiders.com/news/hotfix-2-4-1",
-      "source": "arcraiders.com",
-      "text": "Fixes entering a closed Seed Vault extract, players turning invisible after exiting the Ballistic Gondola, invisible collisions in residential buildings, and several Xbox crashes. Adds Ukrainian. Restart required."
-    },
-    {
-      "title": "One year of ARC Raiders",
-      "date": "2026-10-30",
-      "url": "https://arcraiders.com/news/one-year-anniversary",
-      "source": "arcraiders.com",
-      "text": "The team marks the game's first anniversary and says it is already at work on what comes after Frozen Trail."
-    },
-    {
-      "title": "PvE matchmaking toggle test: results due in November",
-      "date": "2026-10-20",
-      "url": "https://arcraiders.com/news/pve-test-thanks-for-playing",
-      "source": "arcraiders.com",
-      "text": "More than 30 million PvE rounds were played in the limited test. Embark expects to follow up with what it means in November."
-    },
-    {
-      "title": "Trials Season 6: Frozen Trials",
-      "date": "2026-10-12",
-      "url": "https://arcraiders.com/news/trials-season-6",
-      "source": "arcraiders.com",
-      "text": "Runs Oct 8, 2026 to Jan 12, 2027. The grand prize is the Maestro Outfit, with new Skulker and Bully challenges."
-    }
+ "updated": "2026-12-22",
+ "updatedLabel": "Updated Dec 22, 2026",
+ "game": "ARC Raiders",
+ "note": "Refresh by hand or with a periodic check of arcraiders.com/news. Only verified items with dates and a source link go in here.",
+ "patch": {
+  "name": "Live Update 2.9.0",
+  "date": "2026-12-08",
+  "url": "https://arcraiders.com/news/live-update-2-9-0",
+  "source": "arcraiders.com",
+  "summary": "Part Two of the Flickering Flames project, two new map conditions, a new reward pass, and a number of improvements and fixes.",
+  "changes": [
+   "Raider Project, Flickering Flames Part Two: available to Raiders who have completed Part 1. Complete favors for the Contrada representatives to progress and earn rewards.",
+   "Map Condition, Snowblind (exclusive to Pendola Pass): milder cold than Cold Snap, but lower visibility and strong winds. Override keys lost in the snow open the locked Storm Huts, which hold high value loot.",
+   "Map Condition, Ceasefire: players cannot deal damage to each other and the ARC threat is more dangerous. A major map condition on all maps, with one Ceasefire always active.",
+   "Flickering Flames Reward Pass: the free pass runs until December 28, 2026 and includes the base Ragno outfit. The Premium Pass (500 Raider Tokens) adds Ragno toggles, a Renegade weapon stencil, a Scrappy helmet and a new emote.",
+   "New ARC stun system: damaged enemies are more vulnerable to stuns, and multiple stun sources can contribute together.",
+   "Firefly: fewer spawns, slightly slower while attacking, its canister is easier to hit, but standing in the fire deals more damage. Comet armor plates have less health; the Hydra has less health and armor but slightly more damage.",
+   "Hullcracker and Rascal hit registration improved against moving ARC; Dolabra hit registration improved against Raiders moving quickly on ziplines.",
+   "Crash Pad reworked: it now completely protects from fall damage at heights of up to 24m.",
+   "Cold Snap added to Riven Tides' Map Condition rotation; Shredders and Sentinels removed there and overall ARC presence slightly lowered."
   ],
-  "meta": {
-    "asOf": "Live Update 2.6.0 (Nov 17, 2026) changes the Stiletto's weight only; no gun damage changes",
-    "context": "No gun damage changes since Frozen Trail 2.0 (Oct 8, 2026), so the 2.0 weapon meta still holds. LFCarry and the skill-tree guide were rechecked Nov 17, 2026.",
-    "groups": [
-      {
-        "title": "Against Raiders",
-        "lines": [
-          "Anvil: still the safest pick overall, even after Frozen Trail moved it up to Rare and removed its Tech Mod slot.",
-          "Vulcano: semi-auto shotgun burst that wins room fights.",
-          "Dolabra: energy shotgun that both current lists still place among the top overall picks.",
-          "Tempest and Bobcat: the go-to rifle and SMG for mid-range and close-range duels.",
-          "Renegade: lever-action long-range pick with a big headshot multiplier."
-        ]
-      },
-      {
-        "title": "Against ARC",
-        "lines": [
-          "Hullcracker: Frozen Trail gave explosives over 50% more damage against armour plates (about 30% less on fragile parts).",
-          "Equalizer: armour-piercing beam built for heavy ARC and bosses.",
-          "Jupiter: stronger against armour since the 2.0 double-damage fix, a little weaker on weak spots."
-        ]
-      },
-      {
-        "title": "Builds & strategy",
-        "lines": [
-          "PvP build (76 points): 41 Mobility, 24 Conditioning, 11 Survival, aiming for In the Flow and Sprinting on Fumes.",
-          "Loot build: 14 / 31 / 31. Security Breach now sits at 30 points in Conditioning, not Survival.",
-          "Pair a cheap budget gun (Ferro, Stitcher or Kettle) with a shield, and use Loaded Arms to halve your equipped weapon's weight.",
-          "Heavy Shield got another buff in 2.3.0. It's worth a look if you get caught in long fights."
-        ]
-      }
-    ],
-    "sources": [
-      {
-        "label": "Frozen Trail 2.0 notes (Oct 8, 2026)",
-        "url": "https://arcraiders.com/news/frozen-trail-2-0-update",
-        "kind": "Official"
-      },
-      {
-        "label": "LFCarry weapon tier list (2.3.0, updated Oct 31, 2026)",
-        "url": "https://lfcarry.com/guides/arc-raiders-weapon-tier-list",
-        "kind": "Community"
-      },
-      {
-        "label": "Skill tree builds for 2.0 (rechecked Nov 17, 2026)",
-        "url": "https://thearcraiders.com/guides/skill-tree/",
-        "kind": "Community"
-      }
-    ]
+  "followUp": {
+   "name": "Store Update 2.11.0",
+   "date": "2026-12-22",
+   "url": "https://arcraiders.com/news/store-update-2-11-0",
+   "text": "Adds the Anchor Beard. No restart required. 2.11.0 marks the end of the one-week Console-Only Crossplay test, so the toggle is now disabled. Known issue: players below level 25 cannot see the Envoy Calendar offers."
+  }
+ },
+ "news": [
+  {
+   "title": "Store Update 2.11.0",
+   "date": "2026-12-22",
+   "url": "https://arcraiders.com/news/store-update-2-11-0",
+   "source": "arcraiders.com",
+   "text": "Adds the Anchor Beard. No restart required. Ends the one-week Console-Only Crossplay test."
   },
-  "links": [
-    {
-      "label": "All official news",
-      "url": "https://arcraiders.com/news"
-    },
-    {
-      "label": "Steam news",
-      "url": "https://store.steampowered.com/news/app/1808500"
-    }
+  {
+   "title": "Store Update 2.10.0",
+   "date": "2026-12-15",
+   "url": "https://arcraiders.com/news/store-update-2-10-0",
+   "source": "arcraiders.com",
+   "text": "Adds the Remnant Stencil Set, a few fixes and several matchmaking improvements, including a Console-Only Crossplay option for EU console players. Recovery rolls on heavy landings can now be steered on impact. Restart required."
+  },
+  {
+   "title": "Gear Up for 2.9: Reward Pass & Shepherd Set DLC",
+   "date": "2026-12-09",
+   "url": "https://arcraiders.com/news/29-reward-pass-and-dlc",
+   "source": "arcraiders.com",
+   "text": "Breakdown of the Flickering Flames Reward Pass and The Shepherd Set DLC: The Shepherd outfit in 4 colours, the Bell Bearer Raider Tool, the Caesar Cut hair style and the Straw Ram backpack attachment, for 2400 Raider Tokens."
+  },
+  {
+   "title": "PvE is returning to Topside: Ceasefire map condition",
+   "date": "2026-11-30",
+   "url": "https://arcraiders.com/news/pve-returns-as-map-condition",
+   "source": "arcraiders.com",
+   "text": "PvE returns on December 8th as Ceasefire, a major map condition that is always live on at least one map. Classic PvPvE stays the main focus."
+  },
+  {
+   "title": "Live Update 2.6.0",
+   "date": "2026-11-17",
+   "url": "https://arcraiders.com/news/live-update-2-6-0",
+   "source": "arcraiders.com",
+   "text": "A big round of fixes and improvements, plus a new Stencil set for weapons. Cold Snap returned to the Major Map Condition rotation, and the Stiletto's weight dropped from 7 to 6."
+  },
+  {
+   "title": "Store Update 2.8.0",
+   "date": "2026-12-01",
+   "url": "https://arcraiders.com/news/store-update-2-8-0",
+   "source": "arcraiders.com",
+   "text": "Two new colour variants for the Rachetta Outfit (Dark Blue and Cyan Pink), unlocked automatically if you own it. No restart required."
+  },
+  {
+   "title": "Store Update 2.7.0 - Flickering Flames",
+   "date": "2026-11-24",
+   "url": "https://arcraiders.com/news/store-update-2-7-0",
+   "source": "arcraiders.com",
+   "text": "Brings a new Raider Project and the Nessuno Set. No restart required."
+  },
+  {
+   "title": "ARC Raiders Black Friday 2026",
+   "date": "2026-11-20",
+   "url": "https://arcraiders.com/news/black-friday-sale",
+   "source": "arcraiders.com",
+   "text": "50% off across major platforms, with store windows running into early December."
+  },
+  {
+   "title": "Store Update 2.5.0",
+   "date": "2026-11-10",
+   "url": "https://arcraiders.com/news/store-update-2-5-0",
+   "source": "arcraiders.com",
+   "text": "Adds two new colour variants for the Vanguard Set (Orange and Black/White). No restart needed."
+  },
+  {
+   "title": "Live Update 2.3.0",
+   "date": "2026-10-27",
+   "url": "https://arcraiders.com/news/live-update-2-3-0",
+   "source": "arcraiders.com",
+   "text": "The Noxious Set, the Souls Offering player project, Heavy Shield and Flame Spray buffs, and a long list of fixes."
+  },
+  {
+   "title": "Hotfix 2.4.1",
+   "date": "2026-11-05",
+   "url": "https://arcraiders.com/news/hotfix-2-4-1",
+   "source": "arcraiders.com",
+   "text": "Fixes entering a closed Seed Vault extract, players turning invisible after exiting the Ballistic Gondola, invisible collisions in residential buildings, and several Xbox crashes. Adds Ukrainian. Restart required."
+  },
+  {
+   "title": "One year of ARC Raiders",
+   "date": "2026-10-30",
+   "url": "https://arcraiders.com/news/one-year-anniversary",
+   "source": "arcraiders.com",
+   "text": "The team marks the game's first anniversary and says it is already at work on what comes after Frozen Trail."
+  },
+  {
+   "title": "PvE matchmaking toggle test: results due in November",
+   "date": "2026-10-20",
+   "url": "https://arcraiders.com/news/pve-test-thanks-for-playing",
+   "source": "arcraiders.com",
+   "text": "More than 30 million PvE rounds were played in the limited test. Embark expects to follow up with what it means in November."
+  },
+  {
+   "title": "Trials Season 6: Frozen Trials",
+   "date": "2026-10-12",
+   "url": "https://arcraiders.com/news/trials-season-6",
+   "source": "arcraiders.com",
+   "text": "Runs Oct 8, 2026 to Jan 12, 2027. The grand prize is the Maestro Outfit, with new Skulker and Bully challenges."
+  }
+ ],
+ "meta": {
+  "asOf": "Live Update 2.9.0 (Dec 8, 2026): no gun damage changes; it improved Hullcracker and Rascal hit registration against moving ARC and Dolabra hit registration against Raiders on ziplines",
+  "context": "No gun damage changes since Frozen Trail 2.0 (Oct 8, 2026), so the 2.0 weapon meta still holds. Store Update 2.10.0 (Dec 15, 2026) lets you steer recovery rolls on heavy landings. LFCarry and the skill-tree guide were rechecked Dec 22, 2026.",
+  "groups": [
+   {
+    "title": "Against Raiders",
+    "lines": [
+     "Anvil: still the safest pick overall, even after Frozen Trail moved it up to Rare and removed its Tech Mod slot.",
+     "Vulcano: semi-auto shotgun burst that wins room fights.",
+     "Dolabra: energy shotgun that the LFCarry tier list still places among the top overall picks.",
+     "Tempest and Bobcat: the go-to rifle and SMG for mid-range and close-range duels.",
+     "Renegade: lever-action long-range pick with a big headshot multiplier."
+    ]
+   },
+   {
+    "title": "Against ARC",
+    "lines": [
+     "Hullcracker: Frozen Trail gave explosives over 50% more damage against armour plates (about 30% less on fragile parts).",
+     "Equalizer: armour-piercing beam built for heavy ARC and bosses.",
+     "Jupiter: stronger against armour since the 2.0 double-damage fix, a little weaker on weak spots."
+    ]
+   },
+   {
+    "title": "Builds & strategy",
+    "lines": [
+     "PvP build (76 points): 41 Mobility, 24 Conditioning, 11 Survival, aiming for In the Flow and Sprinting on Fumes.",
+     "Loot build: 14 / 31 / 31. Security Breach now sits at 30 points in Conditioning, not Survival.",
+     "Pair a cheap budget gun (Ferro, Stitcher or Kettle) with a shield, and use Loaded Arms to halve your equipped weapon's weight.",
+     "Heavy Shield got another buff in 2.3.0. It's worth a look if you get caught in long fights."
+    ]
+   }
+  ],
+  "sources": [
+   {
+    "label": "Frozen Trail 2.0 notes (Oct 8, 2026)",
+    "url": "https://arcraiders.com/news/frozen-trail-2-0-update",
+    "kind": "Official"
+   },
+   {
+    "label": "LFCarry weapon tier list (2.3.0, updated Oct 31, 2026; rechecked Dec 22, 2026)",
+    "url": "https://lfcarry.com/guides/arc-raiders-weapon-tier-list",
+    "kind": "Community"
+   },
+   {
+    "label": "Skill tree builds for 2.0 (rechecked Dec 22, 2026)",
+    "url": "https://thearcraiders.com/guides/skill-tree/",
+    "kind": "Community"
+   }
   ]
+ },
+ "links": [
+  {
+   "label": "All official news",
+   "url": "https://arcraiders.com/news"
+  },
+  {
+   "label": "Steam news",
+   "url": "https://store.steampowered.com/news/app/1808500"
+  }
+ ]
 }
