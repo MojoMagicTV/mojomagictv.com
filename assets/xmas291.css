@@ -43,13 +43,52 @@ header.top { position: relative; }
 .xmas291-greet__rule { width: 34px; height: 1px; flex: none; background: linear-gradient(90deg, rgba(212,162,76,0), rgba(212,162,76,.7)); }
 .xmas291-greet__rule--r { background: linear-gradient(90deg, rgba(212,162,76,.7), rgba(212,162,76,0)); }
 
+/* ---- xmas292: static snow (no animation, zero extra CPU) ---- */
+.xmas291-frost {
+  position: fixed; top: 0; left: 0; width: 100%; height: 72px;
+  z-index: 268; opacity: 1; visibility: visible;
+  background: linear-gradient(180deg, rgba(236, 242, 250, .13) 0%, rgba(226, 234, 246, .06) 38%, rgba(226, 234, 246, 0) 100%);
+  transition: opacity .35s ease, visibility 0s linear 0s;
+}
+.xmas291-field {
+  position: fixed; inset: 0; width: 100%; height: 100%;
+  z-index: 269; opacity: 1; visibility: visible;
+  transition: opacity .35s ease, visibility 0s linear 0s;
+}
+.xmas291-field svg { display: block; width: 100%; height: 100%; }
+.xmas291-drift {
+  position: fixed; left: 0; bottom: 0; width: 100%; height: 30px;
+  z-index: 266; opacity: 1; visibility: visible; overflow: hidden;
+  transition: opacity .35s ease, visibility 0s linear 0s;
+}
+.xmas291-drift svg { display: block; width: 100%; height: 30px; }
+
+
+/* ---- xmas293: sculpted corner snow piles (static SVG, no animation, zero extra CPU) ---- */
+.xmas291-pile {
+  position: fixed; z-index: 267; opacity: 1; visibility: visible;
+  transition: opacity .35s ease, visibility 0s linear 0s;
+}
+.xmas291-pile svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.xmas291-pile--bl { left: 0; bottom: 0; width: 250px; height: 78px; }
+.xmas291-pile--br { right: 0; bottom: 0; width: 250px; height: 78px; }
+.xmas291-pile--br svg, .xmas291-pile--tr svg { transform: scaleX(-1); }
+.xmas291-pile--tl { left: 0; top: 0; width: 112px; height: 23px; z-index: 279; }
+.xmas291-pile--tr { right: 0; top: 0; width: 112px; height: 23px; z-index: 279; }
+
 /* ---- respectful memorial handling: hide every decoration while the Ban Ezzat tribute is open ---- */
 html.xmas291-tribute .xmas291-top,
 html.xmas291-tribute .xmas291-snow,
-html.xmas291-tribute .xmas291-greet { opacity: 0 !important; visibility: hidden !important; transition: opacity .2s ease, visibility 0s linear .2s; }
+html.xmas291-tribute .xmas291-greet,
+html.xmas291-tribute .xmas291-frost,
+html.xmas291-tribute .xmas291-field,
+html.xmas291-tribute .xmas291-drift,
+html.xmas291-tribute .xmas291-pile { opacity: 0 !important; visibility: hidden !important; transition: opacity .2s ease, visibility 0s linear .2s; }
 
 /* ---- mobile: slimmer strip that stays above the Back to roster / Sound controls ---- */
 @media (max-width: 599px) {
+  .xmas291-frost { height: 48px; }
+  .xmas291-drift, .xmas291-drift svg { height: 24px; }
   .xmas291-top, .xmas291-top svg { height: 15px; }
   .xmas291-corner, .xmas291-corner svg { height: 15px; width: 64px; }
   .xmas291-greet { top: 131px; height: 14px; font-size: 9px; letter-spacing: .3em; gap: 7px; }
@@ -59,4 +98,8 @@ html.xmas291-tribute .xmas291-greet { opacity: 0 !important; visibility: hidden 
 
 @media (prefers-reduced-motion: reduce) {
   .xmas291-bulb { animation: none !important; opacity: .92; }
+}
+@media (max-width: 599px) {
+  .xmas291-pile--bl, .xmas291-pile--br { width: 146px; height: 48px; }
+  .xmas291-pile--tl, .xmas291-pile--tr { width: 58px; height: 12px; }
 }
