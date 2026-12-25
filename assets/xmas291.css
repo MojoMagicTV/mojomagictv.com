@@ -1,0 +1,62 @@
+/* xmas291 - MojoMagicTV Christmas decorations overlay (Dec 24 2026).
+   Additive + self-contained: remove the two [data-xmas291] tags from index.html to take it down.
+   Everything is pointer-events:none and never changes page layout. */
+.xmas291 { pointer-events: none !important; }
+
+/* ---- top-edge warm string lights + corner pine/holly ---- */
+.xmas291-top {
+  position: fixed; top: 0; left: 0; width: 100%; height: 32px;
+  z-index: 280; overflow: hidden; opacity: 1; visibility: visible;
+  transition: opacity .35s ease, visibility 0s linear 0s;
+}
+.xmas291-top svg { display: block; width: 100%; height: 32px; }
+.xmas291-corner { position: absolute; top: 0; height: 32px; width: 150px; }
+.xmas291-corner svg { width: 150px; height: 32px; }
+.xmas291-corner--l { left: 0; }
+.xmas291-corner--r { right: 0; transform: scaleX(-1); }
+
+.xmas291-bulb { transform-box: fill-box; transform-origin: center; animation: xmas291-tw 3.6s ease-in-out infinite; }
+.xmas291-bulb--b { animation-duration: 4.4s; animation-delay: -1.3s; }
+.xmas291-bulb--c { animation-duration: 5.1s; animation-delay: -2.6s; }
+@keyframes xmas291-tw { 0%, 100% { opacity: 1; } 50% { opacity: .55; } }
+
+/* ---- gentle snowfall ---- */
+.xmas291-snow {
+  position: fixed; inset: 0; width: 100%; height: 100%;
+  z-index: 270; opacity: 1; visibility: visible;
+  transition: opacity .35s ease, visibility 0s linear 0s;
+}
+
+/* ---- roster holiday note (absolutely placed inside header.top: no layout shift) ---- */
+header.top { position: relative; }
+.xmas291-greet {
+  position: absolute; left: 0; right: 0; top: 138px; height: 18px;
+  display: none; align-items: center; justify-content: center; gap: 9px;
+  z-index: 3; white-space: nowrap;
+  font: 600 10.5px/1 Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  letter-spacing: .34em; text-indent: .34em; text-transform: uppercase;
+  color: #dcb86a; opacity: .92;
+  text-shadow: 0 0 10px rgba(212, 162, 76, .28);
+}
+.xmas291-greet.is-on { display: flex; }
+.xmas291-greet__flake { width: 11px; height: 11px; flex: none; opacity: .85; text-indent: 0; }
+.xmas291-greet__rule { width: 34px; height: 1px; flex: none; background: linear-gradient(90deg, rgba(212,162,76,0), rgba(212,162,76,.7)); }
+.xmas291-greet__rule--r { background: linear-gradient(90deg, rgba(212,162,76,.7), rgba(212,162,76,0)); }
+
+/* ---- respectful memorial handling: hide every decoration while the Ban Ezzat tribute is open ---- */
+html.xmas291-tribute .xmas291-top,
+html.xmas291-tribute .xmas291-snow,
+html.xmas291-tribute .xmas291-greet { opacity: 0 !important; visibility: hidden !important; transition: opacity .2s ease, visibility 0s linear .2s; }
+
+/* ---- mobile: slimmer strip that stays above the Back to roster / Sound controls ---- */
+@media (max-width: 599px) {
+  .xmas291-top, .xmas291-top svg { height: 15px; }
+  .xmas291-corner, .xmas291-corner svg { height: 15px; width: 64px; }
+  .xmas291-greet { top: 131px; height: 14px; font-size: 9px; letter-spacing: .3em; gap: 7px; }
+  .xmas291-greet__flake { width: 9px; height: 9px; }
+  .xmas291-greet__rule { width: 22px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .xmas291-bulb { animation: none !important; opacity: .92; }
+}
